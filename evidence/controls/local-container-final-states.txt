@@ -1,0 +1,34 @@
+﻿=== LOCAL CONTAINER FINAL STATES ===
+Collected at: 2026-12-04T18:21:56.0027890+03:00
+
+=== VERSION 1 CONTAINER ===
+Container ID: 7e9d2f88ea0bd42ad4ac4e3e8f1ff41eca879b7b257b606651dff3454b499f24
+Image ID: sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d
+
+
+Status     : exited
+Running    : False
+OOMKilled  : False
+ExitCode   : 137
+Error      : 
+StartedAt  : 2026-12-04T15:14:43.68578565Z
+FinishedAt : 2026-12-04T15:17:14.378251294Z
+
+
+
+
+=== VERSION 2 CONTAINER ===
+Container ID: 950cd89e8f2084da930168dc1785e5f28e046425a910742ff01490c699609b11
+Image ID: sha256:92a4a434f840d648351689100fa64b2e36f324517c2bec655b4f9dd7dd0b5fb0
+
+
+Status     : exited
+Running    : False
+OOMKilled  : False
+ExitCode   : 137
+Error      : 
+StartedAt  : 2026-12-04T15:17:27.544596265Z
+FinishedAt : 2026-12-04T15:20:59.342029447Z
+
+
+

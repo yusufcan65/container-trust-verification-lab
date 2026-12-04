@@ -1,0 +1,126 @@
+﻿=== LOCAL IMAGE COMPARISON ===
+Collected at: 2026-12-04T18:21:49.3539548+03:00
+
+=== SOURCE FILE HASHES ===
+
+
+Algorithm : SHA256
+Hash      : 66158C5949D7E1DCC8E7727DE9DAF350A10BE156D7154B77023C3F0274B9D437
+Path      : C:\Users\EXCALIBUR\Research\container-trust-verification-lab\app\main.py
+
+Algorithm : SHA256
+Hash      : ACFF9A55B508B677F4C0BC9FADFB410B581B5885374876CD31B578811801A315
+Path      : C:\Users\EXCALIBUR\Research\container-trust-verification-lab\Dockerfile
+
+Algorithm : SHA256
+Hash      : 778206CCBCF12FD94DEE1E41323C8B7A6FE4C5BA3AC750F5EBFE8F5EFE19697C
+Path      : C:\Users\EXCALIBUR\Research\container-trust-verification-lab\.dockerignore
+
+
+
+
+=== VERSION 1 IMAGE ===
+
+
+Id           : sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d
+Os           : linux
+Architecture : amd64
+Size         : 177559356
+RepoTags     : {container-trust-verification-lab:1.0.0}
+RepoDigests  : {container-trust-verification-lab@sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc4
+               3a8f423d2d4a8c10d}
+
+
+
+{
+    "User":  "10001:10001",
+    "ExposedPorts":  {
+                         "8080/tcp":  {
+
+                                      }
+                     },
+    "Env":  [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHON_VERSION=3.14.5",
+                "PYTHON_SHA256=7e32597b99e5d9a39abed35de4693fa169df3e5850d4c334337ffd6a19a36db6",
+                "APP_VERSION=1.0.0",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONDONTWRITEBYTECODE=1"
+            ],
+    "Cmd":  [
+                "python",
+                "/app/main.py"
+            ],
+    "WorkingDir":  "/app",
+    "Labels":  {
+                   "org.opencontainers.image.source":  "https://github.com/yusufcan65/container-trust-verification-lab",
+                   "org.opencontainers.image.title":  "container-trust-verification-lab",
+                   "org.opencontainers.image.version":  "1.0.0"
+               },
+    "ArgsEscaped":  true
+}
+
+=== VERSION 1 FILESYSTEM LAYERS ===
+sha256:219a998c60509502b47b97f1158067d5dd62640d2d689560d32cfd5594f6bc40
+sha256:8258db9b59a3c0bdb28a9f64841c53636ec5646c60a16867e4e7327b64b69482
+sha256:b86c6a2105b6a72b06d26412cf0384cd2b66262d92491d01ed7f926671bfa267
+sha256:125aadb3053d553a269e3dda1ac4b88a734825c319ac5c4e68c14afb49776906
+sha256:8b22de826f51029d7e2fe8850ec0fad35c6dcc6567fa3fa7533fd27f0649109e
+sha256:fc290e74d910e118ceab4da60e3a486843568d04d1c058ab05ca59caf543ab5a
+
+=== VERSION 2 IMAGE ===
+
+
+Id           : sha256:92a4a434f840d648351689100fa64b2e36f324517c2bec655b4f9dd7dd0b5fb0
+Os           : linux
+Architecture : amd64
+Size         : 177559356
+RepoTags     : {container-trust-verification-lab:2.0.0}
+RepoDigests  : {container-trust-verification-lab@sha256:92a4a434f840d648351689100fa64b2e36f324517c2bec6
+               55b4f9dd7dd0b5fb0}
+
+
+
+{
+    "User":  "10001:10001",
+    "ExposedPorts":  {
+                         "8080/tcp":  {
+
+                                      }
+                     },
+    "Env":  [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHON_VERSION=3.14.5",
+                "PYTHON_SHA256=7e32597b99e5d9a39abed35de4693fa169df3e5850d4c334337ffd6a19a36db6",
+                "APP_VERSION=2.0.0",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONDONTWRITEBYTECODE=1"
+            ],
+    "Cmd":  [
+                "python",
+                "/app/main.py"
+            ],
+    "WorkingDir":  "/app",
+    "Labels":  {
+                   "org.opencontainers.image.source":  "https://github.com/yusufcan65/container-trust-verification-lab",
+                   "org.opencontainers.image.title":  "container-trust-verification-lab",
+                   "org.opencontainers.image.version":  "2.0.0"
+               },
+    "ArgsEscaped":  true
+}
+
+=== VERSION 2 FILESYSTEM LAYERS ===
+sha256:219a998c60509502b47b97f1158067d5dd62640d2d689560d32cfd5594f6bc40
+sha256:8258db9b59a3c0bdb28a9f64841c53636ec5646c60a16867e4e7327b64b69482
+sha256:b86c6a2105b6a72b06d26412cf0384cd2b66262d92491d01ed7f926671bfa267
+sha256:125aadb3053d553a269e3dda1ac4b88a734825c319ac5c4e68c14afb49776906
+sha256:8b22de826f51029d7e2fe8850ec0fad35c6dcc6567fa3fa7533fd27f0649109e
+sha256:fc290e74d910e118ceab4da60e3a486843568d04d1c058ab05ca59caf543ab5a
+
+=== COMPARISON RESULTS ===
+Different image IDs: True
+Same OS: True
+Same architecture: True
+Same user: True
+Same size: True
+Same filesystem layers: True

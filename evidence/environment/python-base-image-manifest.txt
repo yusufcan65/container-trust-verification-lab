@@ -1,0 +1,172 @@
+﻿Name:      docker.io/library/python:3.14.5-slim
+MediaType: application/vnd.oci.image.index.v1+json
+Digest:    sha256:c845af9399020c7e562969a13689e929074a10fd057acd1b1fad06a2fb068e97
+           
+Manifests: 
+  Name:        docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/amd64
+  Annotations: 
+    org.opencontainers.image.created:         2026-05-19T23:39:51Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: amd64
+    org.opencontainers.image.base.digest:     sha256:ed8750007edb5cb6c6e69d930d3fe3f1af60e759f05de5362be014d498d5f25f
+    org.opencontainers.image.base.name:       debian:trixie-slim
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:286cc6179d6d398a7a3498e8fa3f8441b1031a39f7d56302d1e05bb9130af9d3
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: amd64
+    vnd.docker.reference.digest:              sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:93c874e63c41200950f5a0d47a0d169250e489a0caccf3ec082a8994839734cb
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm/v5
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: arm32v5
+    org.opencontainers.image.base.digest:     sha256:8952bd70dacb03cfc4b80acb3f90b01340ea29c921dbe9c8e68e3d2610fa4278
+    org.opencontainers.image.base.name:       debian:trixie-slim
+    org.opencontainers.image.created:         2026-05-20T00:12:47Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:9ca965bd5460eb003c3435bb52d27a5691d9d547bc6571c98682800e0a7450c8
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: arm32v5
+    vnd.docker.reference.digest:              sha256:93c874e63c41200950f5a0d47a0d169250e489a0caccf3ec082a8994839734cb
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:8c5ca0b503ffebd787a89ee4853e8d168c41aed3fd2567998adfc48622f0f271
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm/v7
+  Annotations: 
+    org.opencontainers.image.base.name:       debian:trixie-slim
+    org.opencontainers.image.created:         2026-05-20T00:48:21Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: arm32v7
+    org.opencontainers.image.base.digest:     sha256:df4cc3f428d2cfc5da441d04eebd6225bba76ed228bbf56ef245291c56bddcd7
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:08ffe42aa65841f7b1e03abbdab76f992449449d468c242f2ebfd4e4bb883373
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: arm32v7
+    vnd.docker.reference.digest:              sha256:8c5ca0b503ffebd787a89ee4853e8d168c41aed3fd2567998adfc48622f0f271
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:4701f9885ba369bf50a80ae4b5e1f637be3aa961dbb9b676d295e98fb2c01075
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/arm64/v8
+  Annotations: 
+    org.opencontainers.image.created:         2026-05-19T23:43:57Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: arm64v8
+    org.opencontainers.image.base.digest:     sha256:a8ab6c3f66805ff5d9524e9cdc1ead9a78979a41f63f9f6e3d6aeaec7a7f2066
+    org.opencontainers.image.base.name:       debian:trixie-slim
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:814d0e44f9bd4090bcf1aee7e951a11f6d92e888222a10efe2289a0e8054d616
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: arm64v8
+    vnd.docker.reference.digest:              sha256:4701f9885ba369bf50a80ae4b5e1f637be3aa961dbb9b676d295e98fb2c01075
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:660a960dcb31c8700dad22fbad44f8ff5b5ef571259c7bda46addb600a03d4bb
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/386
+  Annotations: 
+    org.opencontainers.image.base.digest:     sha256:d12ad4621a9b320dfd51870dc7039bfa4def8dc194053c02f050bef31789e525
+    org.opencontainers.image.base.name:       debian:trixie-slim
+    org.opencontainers.image.created:         2026-05-19T23:35:23Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: i386
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:f7b89ae78a069f17812d68607e2df89a3fe132348fddd255a8b1a26fc8a5df14
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: i386
+    vnd.docker.reference.digest:              sha256:660a960dcb31c8700dad22fbad44f8ff5b5ef571259c7bda46addb600a03d4bb
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:d916631832413c88af48d41b109f38fdb117d6254cb268fbe5dda3c1636cb9d8
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/ppc64le
+  Annotations: 
+    org.opencontainers.image.created:         2026-05-20T03:15:57Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: ppc64le
+    org.opencontainers.image.base.digest:     sha256:8d635a7cc7cbe14a7afdc15c4df2787cff48cc5edad4d43bfeb6e4ce3ad5d691
+    org.opencontainers.image.base.name:       debian:trixie-slim
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:35ea16a061379163d9ebaae70574486827eabc412c05ed7f42ca80abd3d93fb6
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: ppc64le
+    vnd.docker.reference.digest:              sha256:d916631832413c88af48d41b109f38fdb117d6254cb268fbe5dda3c1636cb9d8
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:b177116642cbf4932a8385edd9f7c7d662a0c900fb1cb9080487de3e439fd8ea
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/riscv64
+  Annotations: 
+    org.opencontainers.image.base.name:       debian:trixie-slim
+    org.opencontainers.image.created:         2026-05-22T00:31:56Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: riscv64
+    org.opencontainers.image.base.digest:     sha256:1b59db0f87732d74a00d166f0b855a0fbbd097490b0ebd45f6357848b435c28b
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:d4ee83f91006c0b3cb994ecdea30739334bb4b3291e889548719fa697cb52b56
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: riscv64
+    vnd.docker.reference.digest:              sha256:b177116642cbf4932a8385edd9f7c7d662a0c900fb1cb9080487de3e439fd8ea
+    vnd.docker.reference.type:                attestation-manifest
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:1f5cff25cdd3ad51c448b3cfaba86ac93109ef3b9ece88f792a93c6ac2227e35
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    linux/s390x
+  Annotations: 
+    org.opencontainers.image.source:          https://github.com/docker-library/python.git#078b07840dfee55993c57dada1e5cf99ebd16dce:3.14/slim-trixie
+    org.opencontainers.image.url:             https://hub.docker.com/_/python
+    org.opencontainers.image.version:         3.14.5-slim-trixie
+    com.docker.official-images.bashbrew.arch: s390x
+    org.opencontainers.image.base.digest:     sha256:e380ac9ba4af5d602733d69b928ed6c5a4ba9c51ef0eb4ec45a50094082226e9
+    org.opencontainers.image.base.name:       debian:trixie-slim
+    org.opencontainers.image.created:         2026-05-20T00:57:52Z
+    org.opencontainers.image.revision:        078b07840dfee55993c57dada1e5cf99ebd16dce
+               
+  Name:        docker.io/library/python:3.14.5-slim@sha256:2595385c7f6df829ac0d1d8e8b3e6a9569ffa4eb686f700b28052c2dee282b77
+  MediaType:   application/vnd.oci.image.manifest.v1+json
+  Platform:    unknown/unknown
+  Annotations: 
+    com.docker.official-images.bashbrew.arch: s390x
+    vnd.docker.reference.digest:              sha256:1f5cff25cdd3ad51c448b3cfaba86ac93109ef3b9ece88f792a93c6ac2227e35
+    vnd.docker.reference.type:                attestation-manifest

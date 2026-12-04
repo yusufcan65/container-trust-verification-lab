@@ -1,0 +1,65 @@
+﻿=== LOCAL CONTAINER V1 FUNCTIONAL TEST ===
+Collected at: 2026-12-04T18:16:42.7149354+03:00
+
+=== CONTAINER STATUS ===
+CONTAINER ID   IMAGE                                    COMMAND                 CREATED              STATUS              PORTS                      NAMES
+7e9d2f88ea0b   container-trust-verification-lab:1.0.0   "python /app/main.py"   About a minute ago   Up About a minute   127.0.0.1:8080->8080/tcp   trust-lab-local-v1
+
+=== CONTAINER IDENTITY ===
+7e9d2f88ea0bd42ad4ac4e3e8f1ff41eca879b7b257b606651dff3454b499f24 sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d
+
+=== CONTAINER LOGS ===
+container-trust-verification-lab version 1.0.0 listening on port 8080
+docker : 172.17.0.1 - - [04/Dec/2026 15:14:56] "GET / HTTP/1.1" 200 -
+At line:12 char:5
++     docker logs trust-lab-local-v1 2>&1
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (172.17.0.1 - - ...HTTP/1.1" 200 -:String) [], RemoteExcep 
+   tion
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+172.17.0.1 - - [04/Dec/2026 15:14:56] "GET /health HTTP/1.1" 200 -
+172.17.0.1 - - [04/Dec/2026 15:14:56] "GET /version HTTP/1.1" 200 -
+172.17.0.1 - - [04/Dec/2026 15:14:56] "GET /invalid HTTP/1.1" 404 -
+
+=== RUNTIME USER ===
+uid=10001 gid=10001 groups=10001
+
+=== PYTHON VERSION ===
+Python 3.14.5
+
+=== ROOT ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:16:43 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 92
+
+{"application": "container-trust-verification-lab", "version": "1.0.0", "status": "running"}
+
+=== HEALTH ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:16:43 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 21
+
+{"status": "healthy"}
+
+=== VERSION ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:16:43 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 20
+
+{"version": "1.0.0"}
+
+=== INVALID ENDPOINT ===
+HTTP/1.0 404 Not Found
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:16:43 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 22
+
+{"error": "Not found"}
