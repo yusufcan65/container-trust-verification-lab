@@ -1,0 +1,94 @@
+{
+    "CollectedAt":  "2026-12-04T19:41:51.7059847+03:00",
+    "Repository":  "yusufcan65/container-trust-verification-lab",
+    "ValidationType":  "Static workflow validation",
+    "ActionlintVersion":  "1.7.12",
+    "ActionlintImage":  "docker.io/rhysd/actionlint@sha256:9d36088643581e728c969f35141f88139fec77280b2be23c1f66f8e40e1025e7",
+    "ActionlintVersionExitCode":  0,
+    "ActionlintExitCode":  0,
+    "WorkflowCount":  4,
+    "BuildEquivalence":  true,
+    "SigningEquivalence":  true,
+    "FailedCheckCount":  0,
+    "FailedChecks":  [
+
+                     ],
+    "WorkflowHashes":  [
+                           {
+                               "File":  "build-alternative.yml",
+                               "SizeBytes":  3004,
+                               "SHA256":  "A882D3AF3DF9E2F7EADFE6BD649E675B370AD6FFC6F3AD413FD1D0D68DA78D95"
+                           },
+                           {
+                               "File":  "build-trusted.yml",
+                               "SizeBytes":  2988,
+                               "SHA256":  "248C4E246A0F96275308829870DF1904EFE72D5450BDC1321DB94F9C76620031"
+                           },
+                           {
+                               "File":  "sign-alternative.yml",
+                               "SizeBytes":  2965,
+                               "SHA256":  "0C125BB409F547526A3D4C17E706E366348033D6B0A68E3F6C08B58AA45ED8E4"
+                           },
+                           {
+                               "File":  "sign-trusted.yml",
+                               "SizeBytes":  2957,
+                               "SHA256":  "ACAEF3C96F4275ACBCE0B333BEA3BA6B4C52D26CDEDA646F902E42012D5B29D8"
+                           }
+                       ],
+    "WorkflowResults":  [
+                            {
+                                "Workflow":  "build-alternative.yml",
+                                "HashValid":  true,
+                                "ManualTrigger":  true,
+                                "ActionCount":  5,
+                                "ActionCountValid":  true,
+                                "ActionPinsValid":  true,
+                                "ContentsRead":  true,
+                                "PackagesWrite":  true,
+                                "OIDCWrite":  true,
+                                "AttestationPermissionValid":  true,
+                                "RunnerValid":  true
+                            },
+                            {
+                                "Workflow":  "build-trusted.yml",
+                                "HashValid":  true,
+                                "ManualTrigger":  true,
+                                "ActionCount":  5,
+                                "ActionCountValid":  true,
+                                "ActionPinsValid":  true,
+                                "ContentsRead":  true,
+                                "PackagesWrite":  true,
+                                "OIDCWrite":  true,
+                                "AttestationPermissionValid":  true,
+                                "RunnerValid":  true
+                            },
+                            {
+                                "Workflow":  "sign-alternative.yml",
+                                "HashValid":  true,
+                                "ManualTrigger":  true,
+                                "ActionCount":  2,
+                                "ActionCountValid":  true,
+                                "ActionPinsValid":  true,
+                                "ContentsRead":  true,
+                                "PackagesWrite":  true,
+                                "OIDCWrite":  true,
+                                "AttestationPermissionValid":  true,
+                                "RunnerValid":  true
+                            },
+                            {
+                                "Workflow":  "sign-trusted.yml",
+                                "HashValid":  true,
+                                "ManualTrigger":  true,
+                                "ActionCount":  2,
+                                "ActionCountValid":  true,
+                                "ActionPinsValid":  true,
+                                "ContentsRead":  true,
+                                "PackagesWrite":  true,
+                                "OIDCWrite":  true,
+                                "AttestationPermissionValid":  true,
+                                "RunnerValid":  true
+                            }
+                        ],
+    "OverallResult":  "PASS",
+    "OperationalValidation":  "Pending"
+}

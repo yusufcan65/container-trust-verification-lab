@@ -1,0 +1,32 @@
+[
+    {
+        "Action":  "actions/checkout",
+        "Version":  "v7.0.1",
+        "CommitSHA":  "3d3c42e5aac5ba805825da76410c181273ba90b1"
+    },
+    {
+        "Action":  "docker/setup-buildx-action",
+        "Version":  "v4.4.1",
+        "CommitSHA":  "f87e5991a6d7451dcb8d9637bfbc97413f497069"
+    },
+    {
+        "Action":  "docker/login-action",
+        "Version":  "v4.8.0",
+        "CommitSHA":  "8aa5831fb8d48d8f76594c7ddde61ae58019f550"
+    },
+    {
+        "Action":  "docker/build-push-action",
+        "Version":  "v7.4.0",
+        "CommitSHA":  "c3c9e263c25d99ce0380d002d59b67737d91b0dc"
+    },
+    {
+        "Action":  "actions/attest",
+        "Version":  "v4.2.2",
+        "CommitSHA":  "1e69f48acb82d1966a394da916b4c1698aa569d6"
+    },
+    {
+        "Action":  "sigstore/cosign-installer",
+        "Version":  "v4.1.4",
+        "CommitSHA":  "881c63bd87e38389154debd8331404ce7ca8a3ab"
+    }
+]

@@ -1,0 +1,103 @@
+=== WORKFLOW STATIC VALIDATION ===
+Collected at: 2026-12-04T19:41:51.7059847+03:00
+Repository: yusufcan65/container-trust-verification-lab
+
+=== VALIDATION TOOL ===
+Actionlint version: 1.7.12
+Image: docker.io/rhysd/actionlint@sha256:9d36088643581e728c969f35141f88139fec77280b2be23c1f66f8e40e1025e7
+Version exit code: 0
+Validation exit code: 0
+
+=== WORKFLOW HASHES ===
+
+
+File      : build-alternative.yml
+SizeBytes : 3004
+SHA256    : A882D3AF3DF9E2F7EADFE6BD649E675B370AD6FFC6F3AD413FD1D0D68DA78D95
+
+File      : build-trusted.yml
+SizeBytes : 2988
+SHA256    : 248C4E246A0F96275308829870DF1904EFE72D5450BDC1321DB94F9C76620031
+
+File      : sign-alternative.yml
+SizeBytes : 2965
+SHA256    : 0C125BB409F547526A3D4C17E706E366348033D6B0A68E3F6C08B58AA45ED8E4
+
+File      : sign-trusted.yml
+SizeBytes : 2957
+SHA256    : ACAEF3C96F4275ACBCE0B333BEA3BA6B4C52D26CDEDA646F902E42012D5B29D8
+
+
+
+
+
+=== STATIC VALIDATION RESULTS ===
+
+
+Workflow                   : build-alternative.yml
+HashValid                  : True
+ManualTrigger              : True
+ActionCount                : 5
+ActionCountValid           : True
+ActionPinsValid            : True
+ContentsRead               : True
+PackagesWrite              : True
+OIDCWrite                  : True
+AttestationPermissionValid : True
+RunnerValid                : True
+
+Workflow                   : build-trusted.yml
+HashValid                  : True
+ManualTrigger              : True
+ActionCount                : 5
+ActionCountValid           : True
+ActionPinsValid            : True
+ContentsRead               : True
+PackagesWrite              : True
+OIDCWrite                  : True
+AttestationPermissionValid : True
+RunnerValid                : True
+
+Workflow                   : sign-alternative.yml
+HashValid                  : True
+ManualTrigger              : True
+ActionCount                : 2
+ActionCountValid           : True
+ActionPinsValid            : True
+ContentsRead               : True
+PackagesWrite              : True
+OIDCWrite                  : True
+AttestationPermissionValid : True
+RunnerValid                : True
+
+Workflow                   : sign-trusted.yml
+HashValid                  : True
+ManualTrigger              : True
+ActionCount                : 2
+ActionCountValid           : True
+ActionPinsValid            : True
+ContentsRead               : True
+PackagesWrite              : True
+OIDCWrite                  : True
+AttestationPermissionValid : True
+RunnerValid                : True
+
+
+
+
+
+=== EQUIVALENCE CHECKS ===
+Build equivalence: True
+Signing equivalence: True
+
+=== FINAL RESULT ===
+Workflow count: 4
+Failed checks: 0
+Overall result: PASS
+
+=== VALIDATION LIMITATIONS ===
+This record summarizes observed static validation results.
+Actionlint container publisher signature was not independently verified.
+Configuration checks are based on textual inspection.
+Operational GitHub Actions execution is pending.
+GHCR access, OIDC signing and provenance compatibility remain unverified.

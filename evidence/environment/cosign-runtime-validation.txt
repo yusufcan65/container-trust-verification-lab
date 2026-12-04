@@ -1,0 +1,60 @@
+=== COSIGN EXPERIMENT ENVIRONMENT ===
+Collected: 2026-12-04T19:28:12.1602736+03:00
+
+=== PINNED IMAGE REFERENCES ===
+Index: ghcr.io/sigstore/cosign/cosign@sha256:7d08ec40d6f6fd9ced81a498c367ee6d4dd90d73218f58a791f78661bdbef769
+Platform manifest: ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e
+
+=== COSIGN IMAGE METADATA ===
+{
+    "Id":  "sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e",
+    "RepoDigests":  [
+                        "ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e"
+                    ],
+    "Os":  "linux",
+    "Architecture":  "amd64",
+    "Size":  220747664
+}
+
+=== COSIGN VERSION ===
+  ______   ______        _______. __    _______ .__   __.
+ /      | /  __  \      /       ||  |  /  _____||  \ |  |
+|  ,----'|  |  |  |    |   (----`|  | |  |  __  |   \|  |
+|  |     |  |  |  |     \   \    |  | |  | |_ | |  . `  |
+|  `----.|  `--'  | .----)   |   |  | |  |__| | |  |\   |
+ \______| \______/  |_______/    |__|  \______| |__| \__|
+cosign: A tool for Container Signing, Verification and Storage in an OCI registry
+
+GitVersion:    v3.1.6
+GitCommit:     252f10a80ba871152a12e5ee324ad1e02c85d079
+GitTreeState:  clean
+BuildDate:     2026-11-25T21:32:12Z
+GoVersion:     go1.27.4
+Compiler:      gc
+Platform:      linux/amd64
+
+Exit code: 0
+
+=== PREVIOUS FUNCTIONAL CONTROL RESULTS ===
+Positive control exit code: 0
+Negative control exit code: 1
+
+=== WINDOWS APPLICATION CONTROL ===
+
+
+VirtualizationBasedSecurityStatus            : 2
+CodeIntegrityPolicyEnforcementStatus         : 2
+UsermodeCodeIntegrityPolicyEnforcementStatus : 2
+
+
+
+
+
+=== WINDOWS AUTHENTICODE STATUS ===
+
+
+Status : NotSigned
+
+
+
+
