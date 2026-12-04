@@ -1,0 +1,2 @@
+﻿NAME   	NAMESPACE	REVISION	UPDATED                             	STATUS  	CHART         	APP VERSION
+kyverno	kyverno  	1       	2026-12-04 20:58:13.456634 +0300 +03	deployed	kyverno-3.10.0	v1.20.0    

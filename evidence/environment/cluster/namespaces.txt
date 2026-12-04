@@ -1,0 +1,10 @@
+﻿NAME                 STATUS   AGE
+default              Active   5m10s
+identity-lab         Active   36s
+kube-node-lease      Active   5m10s
+kube-public          Active   5m10s
+kube-system          Active   5m10s
+kyverno              Active   4m1s
+local-path-storage   Active   5m4s
+provenance-lab       Active   36s
+signature-lab        Active   36s

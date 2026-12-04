@@ -1,0 +1,14 @@
+﻿NAMESPACE            NAME                                                        READY   STATUS    RESTARTS   AGE
+kube-system          coredns-559f6c778d-2gqbb                                    1/1     Running   0          5m
+kube-system          coredns-559f6c778d-rds27                                    1/1     Running   0          5m
+kube-system          etcd-container-trust-lab-control-plane                      1/1     Running   0          5m8s
+kube-system          kindnet-dmxts                                               1/1     Running   0          5m
+kube-system          kube-apiserver-container-trust-lab-control-plane            1/1     Running   0          5m8s
+kube-system          kube-controller-manager-container-trust-lab-control-plane   1/1     Running   0          5m8s
+kube-system          kube-proxy-68tzk                                            1/1     Running   0          5m
+kube-system          kube-scheduler-container-trust-lab-control-plane            1/1     Running   0          5m8s
+kyverno              kyverno-admission-controller-b5f755d76-mw4sh                1/1     Running   0          3m39s
+kyverno              kyverno-background-controller-fbf6dc4b9-w527r               1/1     Running   0          3m39s
+kyverno              kyverno-cleanup-controller-c9cc448b4-ppxfl                  1/1     Running   0          3m39s
+kyverno              kyverno-reports-controller-758c89b484-bp5qx                 1/1     Running   0          3m39s
+local-path-storage   local-path-provisioner-75f7fc7dc5-c5s5h                     1/1     Running   0          5m

@@ -1,0 +1,8 @@
+﻿NAME                                            WEBHOOKS   AGE
+kyverno-cel-exception-validating-webhook-cfg    1          2m42s
+kyverno-cleanup-validating-webhook-cfg          1          3m14s
+kyverno-exception-validating-webhook-cfg        1          2m42s
+kyverno-global-context-validating-webhook-cfg   1          2m42s
+kyverno-policy-validating-webhook-cfg           1          2m42s
+kyverno-resource-validating-webhook-cfg         1          2m42s
+kyverno-ttl-validating-webhook-cfg              1          3m14s
