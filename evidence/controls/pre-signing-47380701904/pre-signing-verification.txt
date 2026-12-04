@@ -1,0 +1,13 @@
+Collected at: 2026-12-04T20:07:02.0227656+03:00
+Target image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Cosign runtime: ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e
+Cosign version: v3.1.6
+Command: cosign verify
+Certificate identity regexp: .+
+Certificate OIDC issuer: https://token.actions.githubusercontent.com
+Expected result: signature verification rejection
+Actual exit code: 1
+
+=== COSIGN VERIFICATION OUTPUT ===
+Error: no matching signatures exist
+error during command execution: no matching signatures exist

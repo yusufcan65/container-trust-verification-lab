@@ -1,0 +1,48 @@
+{
+    "ReviewedAt":  "2026-12-04T20:34:47.6130673+03:00",
+    "Scope":  "A08 experimental evidence publication review",
+    "Repository":  "yusufcan65/container-trust-verification-lab",
+    "RepositoryVisibility":  "public",
+    "OriginalEvidenceFiles":  29,
+    "OriginalEvidenceBytes":  212051,
+    "AutomatedScan":  {
+                          "CollectedAt":  "2026-12-04T20:27:22.5576759+03:00",
+                          "ScannedFiles":  29,
+                          "ScannedBytes":  212051,
+                          "PatternCategories":  10,
+                          "PatternMatches":  0,
+                          "FilesWithMatches":  0,
+                          "ChangedEvidenceFiles":  0,
+                          "SecretValuesDisplayed":  false,
+                          "ManualReviewCompleted":  false,
+                          "PublicationApproved":  false
+                      },
+    "ContentReview":  {
+                          "ReviewedFiles":  29,
+                          "OriginalLogFilesReviewed":  2,
+                          "RemainingFileContentsReviewed":  27,
+                          "ReviewerType":  "AI-assisted content review",
+                          "ExposedCredentialsDetected":  0,
+                          "PrivateKeysDetected":  0,
+                          "UnresolvedFindings":  0,
+                          "ContentReviewCompleted":  true,
+                          "ReviewMethod":  "Original workflow log review and PowerShell-exported evidence content review"
+                      },
+    "IntegrityValidation":  {
+                                "CheckedFiles":  29,
+                                "ChangedFiles":  0,
+                                "AllHashesUnchanged":  true,
+                                "GitBlobVerificationCompleted":  false
+                            },
+    "Limitations":  [
+                        "Pattern-based scanning cannot guarantee absence of all secrets.",
+                        "Content review of 27 files used PowerShell-exported text.",
+                        "Original evidence byte integrity was checked locally using SHA256.",
+                        "PowerShell encoding and stderr representation artifacts were preserved.",
+                        "Publication remains subject to staged Git content review."
+                    ],
+    "EvidenceModificationRequired":  false,
+    "SecurityReviewPassed":  true,
+    "ReadyForStagingReview":  true,
+    "FinalPublicationApproved":  false
+}

@@ -1,0 +1,71 @@
+[
+    {
+        "Id": "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+        "RepoTags": [
+            "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87"
+        ],
+        "RepoDigests": [
+            "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-04T16:52:22.83303056Z",
+        "Config": {
+            "User": "10001:10001",
+            "ExposedPorts": {
+                "8080/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "PYTHON_VERSION=3.14.5",
+                "PYTHON_SHA256=7e32597b99e5d9a39abed35de4693fa169df3e5850d4c334337ffd6a19a36db6",
+                "APP_VERSION=1.0.0",
+                "PYTHONUNBUFFERED=1",
+                "PYTHONDONTWRITEBYTECODE=1"
+            ],
+            "Cmd": [
+                "python",
+                "/app/main.py"
+            ],
+            "WorkingDir": "/app",
+            "Labels": {
+                "lab.build.run-attempt": "1",
+                "lab.build.run-id": "47380701904",
+                "lab.build.workflow": "build-trusted.yml",
+                "org.opencontainers.image.revision": "4c5f8d1a244f66e2ef4f7efe2d6c2d80cf38c6bb",
+                "org.opencontainers.image.source": "https://github.com/yusufcan65/container-trust-verification-lab",
+                "org.opencontainers.image.title": "container-trust-verification-lab",
+                "org.opencontainers.image.version": "1.0.0"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 177559532,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:219a998c60509502b47b97f1158067d5dd62640d2d689560d32cfd5594f6bc40",
+                "sha256:8258db9b59a3c0bdb28a9f64841c53636ec5646c60a16867e4e7327b64b69482",
+                "sha256:b86c6a2105b6a72b06d26412cf0384cd2b66262d92491d01ed7f926671bfa267",
+                "sha256:125aadb3053d553a269e3dda1ac4b88a734825c319ac5c4e68c14afb49776906",
+                "sha256:09c8d15d0185e8a974741774d70a9e8180700d8e0f7545382bea93e5a10fd805",
+                "sha256:8f242cf2d7638e51e66b49c98c77a67c585f9316354aeaa50a0afa1df00817a5"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-04T16:59:29.076525926Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+            "size": 1430
+        },
+        "Identity": {
+            "Pull": [
+                {
+                    "Repository": "ghcr.io/yusufcan65/container-trust-verification-lab"
+                }
+            ]
+        }
+    }
+]

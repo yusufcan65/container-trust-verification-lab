@@ -1,0 +1,10 @@
+Collected at: 2026-12-04T20:03:19.3235419+03:00
+Container: trust-lab-ghcr-trusted-v1
+Image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Docker logs exit code: 0
+
+container-trust-verification-lab version 1.0.0 listening on port 8080
+172.17.0.1 - - [04/Dec/2026 17:03:19] "GET / HTTP/1.1" 200 -
+172.17.0.1 - - [04/Dec/2026 17:03:19] "GET /health HTTP/1.1" 200 -
+172.17.0.1 - - [04/Dec/2026 17:03:19] "GET /version HTTP/1.1" 200 -
+172.17.0.1 - - [04/Dec/2026 17:03:19] "GET /invalid-endpoint HTTP/1.1" 404 -

@@ -1,0 +1,16 @@
+{
+    "RepoDigestMatch":  true,
+    "ApplicationVersionMatch":  true,
+    "PythonVersionMatch":  true,
+    "VersionLabelMatch":  true,
+    "SourceRepositoryMatch":  true,
+    "SourceCommitMatch":  true,
+    "BuildWorkflowMatch":  true,
+    "BuildRunIdMatch":  true,
+    "BuildRunAttemptMatch":  true,
+    "RuntimeUserMatch":  true,
+    "WorkingDirectoryMatch":  true,
+    "CommandMatch":  true,
+    "PlatformMatch":  true,
+    "ExposedPortMatch":  true
+}

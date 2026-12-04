@@ -1,0 +1,12 @@
+{
+    "EvidenceFileCount":  29,
+    "TotalEvidenceBytes":  212051,
+    "AttributeChecks":  29,
+    "FailedAttributeChecks":  0,
+    "ChangedEvidenceFiles":  0,
+    "OriginalManifestDigestMatch":  true,
+    "AnonymousManifestDigestMatch":  true,
+    "GitAttributesSHA256":  "68E520B45C998DE8E556B77317B352F8D424553A71362D4019800787743DDD10",
+    "GitBlobVerificationCompleted":  false,
+    "AllCurrentChecksPassed":  true
+}

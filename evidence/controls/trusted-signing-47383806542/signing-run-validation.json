@@ -1,0 +1,31 @@
+{
+    "CollectedAt":  "2026-12-04T20:12:08.0483894+03:00",
+    "BuildRunId":  "47380701904",
+    "SigningRunId":  "47383806542",
+    "SigningJobId":  "145218671726",
+    "ImageReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ImageDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ExpectedSignerIdentity":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main",
+    "ExpectedOidcIssuer":  "https://token.actions.githubusercontent.com",
+    "ExpectedCosignVersion":  "v3.1.6",
+    "SourceCommit":  "4c5f8d1a244f66e2ef4f7efe2d6c2d80cf38c6bb",
+    "WorkflowConclusion":  "success",
+    "WorkflowWatchExitCode":  0,
+    "MetadataRetrievalExitCode":  0,
+    "LogRetrievalExitCode":  0,
+    "TotalValidationChecks":  9,
+    "FailedValidationChecks":  0,
+    "Checks":  {
+                   "RunIdMatch":  true,
+                   "WorkflowNameMatch":  true,
+                   "EventMatch":  true,
+                   "BranchMatch":  true,
+                   "SourceCommitMatch":  true,
+                   "WorkflowCompleted":  true,
+                   "WorkflowSucceeded":  true,
+                   "WatchSucceeded":  true,
+                   "AllJobsSucceeded":  true
+               },
+    "IndependentVerificationPerformed":  false,
+    "AdmissionControlTested":  false
+}

@@ -1,0 +1,20 @@
+Control ID: CTRL-IDENTITY-01
+Collected at: 2026-12-04T20:15:10.2971271+03:00
+Target image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Cosign runtime: ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e
+Cosign version: v3.1.6
+Command: cosign verify
+Certificate identity: https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main
+Certificate OIDC issuer: https://token.actions.githubusercontent.com
+Expected decision: ACCEPT
+Actual exit code: 0
+
+=== COSIGN VERIFICATION OUTPUT ===
+System.Management.Automation.RemoteException
+Verification for ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87 --
+The following checks were performed on each of these signatures:
+  - The cosign claims were validated
+  - Existence of the claims in the transparency log was verified offline
+  - The code-signing certificate was verified using trusted certificate authority certificates
+
+[{"critical":{"identity":{"docker-reference":"ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87"},"image":{"docker-manifest-digest":"sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87"},"type":"https://sigstore.dev/cosign/sign/v1"},"optional":{}}]

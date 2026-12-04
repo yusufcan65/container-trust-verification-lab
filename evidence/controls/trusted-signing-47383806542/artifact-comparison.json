@@ -1,0 +1,20 @@
+{
+    "CollectedAt":  "2026-12-04T20:13:04.6804469+03:00",
+    "ImageReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ImageDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "BuildRunId":  "47380701904",
+    "SigningRunId":  "47383806542",
+    "OriginalProvenanceArtifactDigest":  "sha256:e7af13339c89dda1d284b1916fe54ed8e0a6f7ad91777995bb1ca9b05e8f9f63",
+    "Checks":  {
+                   "PreSigningTreeSucceeded":  true,
+                   "PostSigningTreeSucceeded":  true,
+                   "PreSigningProvenanceDiscovered":  true,
+                   "PostSigningProvenanceDiscovered":  true,
+                   "OriginalProvenanceDigestStillListed":  true,
+                   "PreSigningSignV1Listed":  false,
+                   "PostSigningSignV1Listed":  true
+               },
+    "Scope":  "Registry artifact discovery",
+    "IndependentSignatureVerificationPerformed":  false,
+    "ProvenanceCryptographicallyVerified":  false
+}

@@ -1,0 +1,58 @@
+{
+    "CollectedAt":  "2026-12-04T20:03:19.0752623+03:00",
+    "ContainerStartedAt":  "2026-12-04T20:02:20.1881110+03:00",
+    "ContainerName":  "trust-lab-ghcr-trusted-v1",
+    "ContainerId":  "3668bcdac9bcb4bf8e72c2584e30c5b1fbc15cc34bacd46d827d24a444596f2b",
+    "ImageReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "DockerRunExitCode":  0,
+    "ExpectedApplicationVersion":  "1.0.0",
+    "TotalTests":  4,
+    "PassedTests":  4,
+    "FailedTests":  0,
+    "Tests":  [
+                  {
+                      "TestId":  "T01",
+                      "Endpoint":  "/",
+                      "ExpectedStatus":  200,
+                      "ActualStatus":  200,
+                      "CurlExitCode":  0,
+                      "ValidJson":  true,
+                      "ContentMatch":  true,
+                      "ResponseBody":  "{\"application\": \"container-trust-verification-lab\", \"version\": \"1.0.0\", \"status\": \"running\"}",
+                      "Passed":  true
+                  },
+                  {
+                      "TestId":  "T02",
+                      "Endpoint":  "/health",
+                      "ExpectedStatus":  200,
+                      "ActualStatus":  200,
+                      "CurlExitCode":  0,
+                      "ValidJson":  true,
+                      "ContentMatch":  true,
+                      "ResponseBody":  "{\"status\": \"healthy\"}",
+                      "Passed":  true
+                  },
+                  {
+                      "TestId":  "T03",
+                      "Endpoint":  "/version",
+                      "ExpectedStatus":  200,
+                      "ActualStatus":  200,
+                      "CurlExitCode":  0,
+                      "ValidJson":  true,
+                      "ContentMatch":  true,
+                      "ResponseBody":  "{\"version\": \"1.0.0\"}",
+                      "Passed":  true
+                  },
+                  {
+                      "TestId":  "T04",
+                      "Endpoint":  "/invalid-endpoint",
+                      "ExpectedStatus":  404,
+                      "ActualStatus":  404,
+                      "CurlExitCode":  0,
+                      "ValidJson":  true,
+                      "ContentMatch":  true,
+                      "ResponseBody":  "{\"error\": \"Not found\"}",
+                      "Passed":  true
+                  }
+              ]
+}

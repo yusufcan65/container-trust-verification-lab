@@ -1,0 +1,25 @@
+Collected at: 2026-12-04T19:59:26.6049246+03:00
+Image reference: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Requested platform: linux/amd64
+Docker configuration: temporary empty auths
+Pull exit code: 0
+
+=== DOCKER PULL OUTPUT ===
+ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87: Pulling from yusufcan65/container-trust-verification-lab
+5b4d6ff92fc4: Pulling fs layer
+ece4c807d49c: Pulling fs layer
+dcf23796d1e8: Pulling fs layer
+99500e0cbdb9: Pulling fs layer
+b83fa8e4dee3: Pulling fs layer
+fdca66a7d512: Pulling fs layer
+5b4d6ff92fc4: Already exists
+dcf23796d1e8: Already exists
+99500e0cbdb9: Already exists
+b83fa8e4dee3: Already exists
+fdca66a7d512: Download complete
+fdca66a7d512: Pull complete
+ece4c807d49c: Download complete
+ece4c807d49c: Pull complete
+Digest: sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Status: Downloaded newer image for ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87

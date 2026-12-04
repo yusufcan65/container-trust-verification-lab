@@ -1,0 +1,18 @@
+Control ID: CTRL-IDENTITY-02
+Collected at: 2026-12-04T20:16:09.2089339+03:00
+Target image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Cosign runtime: ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e
+Cosign version: v3.1.6
+Command: cosign verify
+Actual signer identity: https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main
+Required signer identity: https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main
+Certificate OIDC issuer: https://token.actions.githubusercontent.com
+Expected decision: REJECT
+Expected failure reason: certificate identity mismatch
+Actual exit code: 1
+
+=== COSIGN VERIFICATION OUTPUT ===
+Error: no matching attestations: failed to verify certificate identity: no matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+error during command execution: no matching attestations: failed to verify certificate identity: no matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"

@@ -1,0 +1,167 @@
+{
+    "CollectedAt":  "2026-12-04T20:36:36.7752287+03:00",
+    "Stage":  "A08",
+    "Repository":  "yusufcan65/container-trust-verification-lab",
+    "BuildRunId":  "47380701904",
+    "SigningRunId":  "47383806542",
+    "ImageDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "HashAlgorithm":  "SHA256",
+    "EvidenceFileCount":  29,
+    "TotalEvidenceBytes":  212051,
+    "IntegrityValidationFailures":  0,
+    "AllOriginalEvidenceFilesUnchanged":  true,
+    "Scope":  "Original A08 experimental evidence only",
+    "Exclusions":  [
+                       ".gitattributes",
+                       "Technical documentation",
+                       "Publication review record",
+                       "Inventory and byte preservation records"
+                   ],
+    "Files":  [
+                  {
+                      "RelativePath":  "evidence/controls/ghcr-package-validation/anonymous-registry-manifest.json",
+                      "Length":  1430,
+                      "SHA256":  "F18772FB06D303545FC6D981353FFF7C32DBA4C5364039EEA4EA9699B3268D87"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/ghcr-package-validation/anonymous-registry-validation.json",
+                      "Length":  2044,
+                      "SHA256":  "5C540EA1686F1489657F21E72D90590D10DBEBC58AE52D49D20E0370BF886D95"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/ghcr-package-validation/package-metadata.json",
+                      "Length":  412,
+                      "SHA256":  "6F87554A177730BDA5FA2C1A56996B343D1205D54D91E610E67145C217A3CC19"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/ghcr-package-validation/package-validation.json",
+                      "Length":  1972,
+                      "SHA256":  "F5A6926182F1FA77C6A5BC78684C8D0E990BB2BA6990F46F485BE059F6AD93E4"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/ghcr-package-validation/package-versions.json",
+                      "Length":  1511,
+                      "SHA256":  "EF59F7804DA6F6E6215001DE9E10A120200A357FFE161D77A30FE9F13C20CDBD"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/pre-signing-47380701904/pre-signing-artifact-tree.txt",
+                      "Length":  902,
+                      "SHA256":  "65E434789EB9975E2822EAF0445CFB45CFDBD71398AE3C0C1312B59DCFC563B3"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/pre-signing-47380701904/pre-signing-control-result.json",
+                      "Length":  1676,
+                      "SHA256":  "D536F19D5DD34D50B6C043E86B25370B16A8D8287D1FE1C593A397E6730388E4"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/pre-signing-47380701904/pre-signing-verification.txt",
+                      "Length":  668,
+                      "SHA256":  "A3E386EC519F29475168753B603F7B77B6C7CEB78DA884854847ADE4AB838ED6"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/signature-verification-47383806542/identity-negative-control.txt",
+                      "Length":  2379,
+                      "SHA256":  "2189CB5F193ED85626AB95CFAAEB2BFE41515F9CC4D02BA48836307DB48172F9"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/signature-verification-47383806542/identity-positive-control.txt",
+                      "Length":  1490,
+                      "SHA256":  "92E2DF94F93D71CB3B02037F2BCA4B8787F919FAF3B30E65EB1CCBF562921159"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/signature-verification-47383806542/signature-positive-control.txt",
+                      "Length":  1387,
+                      "SHA256":  "F52702CE377A07915C679A0D28822700759D7090A5906FD01A68642AF02E96D9"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/signature-verification-47383806542/verification-control-summary.json",
+                      "Length":  4513,
+                      "SHA256":  "59F0AB846B618B4B4D255771620A0304674FEE8B8E93AB18AB252D9FE6566E8E"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/anonymous-image-pull.txt",
+                      "Length":  1303,
+                      "SHA256":  "0076AA7C8B462F12AB0C3135321DC5DD4E5D278FF27B52599E641F8D777D1BDD"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/anonymous-manifest.json",
+                      "Length":  3760,
+                      "SHA256":  "94E216F061AA747779CCF2F70E36766C8B0FC3DE7AFC23D0B078968EB7740F68"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/build-job.log",
+                      "Length":  114773,
+                      "SHA256":  "9E43CD4DED12FE6B902147FC2D92EDF7981D7C1B12AB5BCE244A872F5CCC2210"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/image-config-validation.json",
+                      "Length":  469,
+                      "SHA256":  "300B86AA2BE4E65D58B412BBC0B4E6CD5208B47BE92E147B4085CD6D58DAA77A"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/pulled-image-inspect.json",
+                      "Length":  3108,
+                      "SHA256":  "12AF3A9D4FA00527A1B1AFFE684158A212C336070C59EE38A73B75FDCE62BA1B"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/raw-image-manifest.json",
+                      "Length":  1430,
+                      "SHA256":  "F18772FB06D303545FC6D981353FFF7C32DBA4C5364039EEA4EA9699B3268D87"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/run-metadata.json",
+                      "Length":  2779,
+                      "SHA256":  "CD840673D93FA8BC61C210C384377AA4082E62D5061C042195FD56F5399AF361"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/runtime-container-logs.txt",
+                      "Length":  595,
+                      "SHA256":  "7473D4A2350864538B92B0A5BAC8C0FC35357A6B55F21C6BFD7B867D73863B86"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/runtime-final-state.json",
+                      "Length":  1140,
+                      "SHA256":  "7D3B750E5F626C26A5AC476F8BCDEA4B50C7D2842B373342C999641B7AC96846"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/runtime-functional-tests.json",
+                      "Length":  2534,
+                      "SHA256":  "5B1B217B5E811227ABFAC01CE5904539099DEE05446816ABC3D489C79D222A2D"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/tag-digest-comparison.json",
+                      "Length":  682,
+                      "SHA256":  "0403C129CE7E464338A7CE0194561C2773481E5854310D8728DDA5DD89E26B6C"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-build-47380701904/tag-manifest.json",
+                      "Length":  3710,
+                      "SHA256":  "DF280684C97CDBFD2925973D9B470ABA132A446F6D69B43B6E18E18EFC10FA28"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-signing-47383806542/artifact-comparison.json",
+                      "Length":  1095,
+                      "SHA256":  "FA4E20BC16A6DAC2E12AE39790060974685EFE3B0F5C97BD61AD2354B33B1D78"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-signing-47383806542/post-signing-artifact-tree.txt",
+                      "Length":  1196,
+                      "SHA256":  "C6C4CF94C89BE4282B5A35DB9A18E4FEE2C6DDEAAC3B712BA58A510167989017"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-signing-47383806542/run-metadata.json",
+                      "Length":  2284,
+                      "SHA256":  "8B3D80959294D28C5844A534CDE58A4C9DA439D731FB5EA676061C169187A778"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-signing-47383806542/signing-job.log",
+                      "Length":  49315,
+                      "SHA256":  "F7E282FAA0D0C7D467A8089EA84E87C479A23F748FF5EE5D6A8A3EE79219661D"
+                  },
+                  {
+                      "RelativePath":  "evidence/controls/trusted-signing-47383806542/signing-run-validation.json",
+                      "Length":  1494,
+                      "SHA256":  "F5EFC1FB1EE0F7E9258BD178C5B0579DA88D489EEAB3EBBAD904FDFD4CD792D7"
+                  }
+              ]
+}

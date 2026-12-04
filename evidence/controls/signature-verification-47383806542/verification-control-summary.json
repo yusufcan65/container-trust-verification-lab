@@ -1,0 +1,81 @@
+{
+    "CollectedAt":  "2026-12-04T20:17:17.6233692+03:00",
+    "ImageReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ImageDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "BuildRunId":  "47380701904",
+    "SigningRunId":  "47383806542",
+    "CosignVersion":  "v3.1.6",
+    "CosignRuntimeImage":  "ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e",
+    "CertificateOidcIssuer":  "https://token.actions.githubusercontent.com",
+    "AuthorizedSignerIdentity":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main",
+    "AlternativeSignerIdentity":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main",
+    "Controls":  [
+                     {
+                         "ControlId":  "CTRL-PRE-SIGNING-01",
+                         "SigningState":  "Before signing",
+                         "IdentityRequirement":  ".+",
+                         "ExpectedDecision":  "REJECT",
+                         "ObservedDecision":  "REJECT",
+                         "ExitCode":  1,
+                         "Passed":  true
+                     },
+                     {
+                         "ControlId":  "CTRL-SIGNATURE-01",
+                         "SigningState":  "After signing",
+                         "IdentityRequirement":  ".+",
+                         "ExpectedDecision":  "ACCEPT",
+                         "ObservedDecision":  "ACCEPT",
+                         "ExitCode":  0,
+                         "Passed":  true
+                     },
+                     {
+                         "ControlId":  "CTRL-IDENTITY-01",
+                         "SigningState":  "After signing",
+                         "IdentityRequirement":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main",
+                         "ExpectedDecision":  "ACCEPT",
+                         "ObservedDecision":  "ACCEPT",
+                         "ExitCode":  0,
+                         "Passed":  true
+                     },
+                     {
+                         "ControlId":  "CTRL-IDENTITY-02",
+                         "SigningState":  "After signing",
+                         "IdentityRequirement":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@refs/heads/main",
+                         "ExpectedDecision":  "REJECT",
+                         "ObservedDecision":  "REJECT",
+                         "ExitCode":  1,
+                         "Passed":  true
+                     }
+                 ],
+    "Checks":  {
+                   "PreSigningControlPassed":  true,
+                   "PreSigningRejected":  true,
+                   "BroadIdentityAccepted":  true,
+                   "AuthorizedIdentityAccepted":  true,
+                   "IncorrectIdentityRejected":  true,
+                   "BroadIdentityDigestMatch":  true,
+                   "AuthorizedIdentityDigestMatch":  true,
+                   "BroadIdentitySignatureTypeMatch":  true,
+                   "AuthorizedIdentitySignatureTypeMatch":  true,
+                   "IdentityMismatchReasonConfirmed":  true,
+                   "ExpectedSanMismatchConfirmed":  true,
+                   "SameImageReference":  true,
+                   "SameCosignRuntime":  true,
+                   "SameOidcIssuer":  true,
+                   "SameBroadIdentityRequirement":  true,
+                   "DifferentExactIdentityRequirements":  true
+               },
+    "TechnicalObservations":  {
+                                  "BuilderIdentityReportedInNegativeOutput":  true,
+                                  "SignerIdentityReportedInNegativeOutput":  true,
+                                  "NoMatchingAttestationsMessageReported":  true,
+                                  "PowerShellRemoteExceptionReported":  true
+                              },
+    "TotalValidationChecks":  16,
+    "FailedValidationChecks":  0,
+    "AllChecksPassed":  true,
+    "Scope":  "Independent Cosign CLI verification",
+    "AdmissionControlTested":  false,
+    "ProvenanceCryptographicallyVerified":  false,
+    "AttackScenariosExecuted":  false
+}

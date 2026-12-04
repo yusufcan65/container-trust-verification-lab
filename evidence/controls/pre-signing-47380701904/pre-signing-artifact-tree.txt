@@ -1,0 +1,11 @@
+Collected at: 2026-12-04T20:06:05.8088577+03:00
+Target image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+Cosign runtime: ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e
+Cosign version: v3.1.6
+Command: cosign tree
+Exit code: 0
+
+=== COSIGN TREE OUTPUT ===
+­ƒôª Supply Chain Security Related artifacts for an image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+ÔööÔöÇÔöÇ ­ƒöù https://slsa.dev/provenance/v1 artifacts via OCI referrer: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e7af13339c89dda1d284b1916fe54ed8e0a6f7ad91777995bb1ca9b05e8f9f63
+   ÔööÔöÇÔöÇ ­ƒìÆ sha256:779e9836c533edb48cc90eb4ac3747bff6088d965675f61e9285e7c157479e46

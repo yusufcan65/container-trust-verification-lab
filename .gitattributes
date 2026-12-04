@@ -1,0 +1,8 @@
+# Preserve exact bytes of A08 experimental evidence.
+# Disable Git line-ending conversion for these evidence directories.
+
+/evidence/controls/trusted-build-47380701904/** -text
+/evidence/controls/pre-signing-47380701904/** -text
+/evidence/controls/trusted-signing-47383806542/** -text
+/evidence/controls/signature-verification-47383806542/** -text
+/evidence/controls/ghcr-package-validation/** -text

@@ -1,0 +1,11 @@
+{
+    "TagReference":  "ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47380701904-1",
+    "DigestReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ExpectedDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ResolvedTagDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ResolvedDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "TagDigestMatch":  true,
+    "ManifestContentMatch":  true,
+    "ConfigDigestMatch":  true,
+    "PlatformMatch":  true
+}

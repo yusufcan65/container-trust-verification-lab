@@ -1,0 +1,32 @@
+{
+    "ControlId":  "CTRL-PRE-SIGNING-01",
+    "CollectedAt":  "2026-12-04T20:07:02.0227656+03:00",
+    "ClassifiedAt":  "2026-12-04T20:07:58.6626367+03:00",
+    "ControlType":  "Negative signature verification control",
+    "ImageReference":  "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "ImageDigest":  "sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+    "BuildRunId":  "47380701904",
+    "ApplicationVersion":  "1.0.0",
+    "CosignVersion":  "v3.1.6",
+    "CosignRuntimeImage":  "ghcr.io/sigstore/cosign/cosign@sha256:513fd126c4287646111bd8e40c52ec2f49d81e7a1021ee09cef3e456c359812e",
+    "CertificateIdentityRegexp":  ".+",
+    "CertificateOidcIssuer":  "https://token.actions.githubusercontent.com",
+    "ProvenanceArtifactDiscovered":  true,
+    "ProvenancePredicateType":  "https://slsa.dev/provenance/v1",
+    "ProvenanceCryptographicallyVerified":  false,
+    "IndependentImageSigningPerformed":  false,
+    "ExpectedDecision":  "REJECT",
+    "ObservedDecision":  "REJECT",
+    "VerificationExitCode":  1,
+    "VerificationOutput":  "Error: no matching signatures exist\nerror during command execution: no matching signatures exist",
+    "Checks":  {
+                   "ArtifactTreeSucceeded":  true,
+                   "SlsaV1ArtifactDiscovered":  true,
+                   "VerificationRejected":  true,
+                   "ExpectedFailureReasonMatched":  true
+               },
+    "ControlPassed":  true,
+    "Scope":  "Cosign CLI verification only",
+    "AdmissionControlTested":  false,
+    "AttackScenario":  false
+}
