@@ -1,0 +1,38 @@
+﻿=== LOCAL APPLICATION FUNCTIONAL TEST ===
+Collected at: 2026-12-04T17:56:38.2275235+03:00
+
+=== ROOT ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 14:56:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 92
+
+{"application": "container-trust-verification-lab", "version": "1.0.0", "status": "running"}
+
+=== HEALTH ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 14:56:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 21
+
+{"status": "healthy"}
+
+=== VERSION ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 14:56:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 20
+
+{"version": "1.0.0"}
+
+=== INVALID ENDPOINT ===
+HTTP/1.0 404 Not Found
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 14:56:38 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 22
+
+{"error": "Not found"}

@@ -1,0 +1,29 @@
+﻿=== APPLICATION VERSION CHANGE TEST ===
+Collected at: 2026-12-04T18:00:42.2212761+03:00
+
+=== ROOT ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:00:42 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 92
+
+{"application": "container-trust-verification-lab", "version": "2.0.0", "status": "running"}
+
+=== HEALTH ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:00:42 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 21
+
+{"status": "healthy"}
+
+=== VERSION ENDPOINT ===
+HTTP/1.0 200 OK
+Server: BaseHTTP/0.6 Python/3.14.5
+Date: Fri, 04 Dec 2026 15:00:42 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 20
+
+{"version": "2.0.0"}
