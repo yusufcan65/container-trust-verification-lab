@@ -1,0 +1,14 @@
+﻿CollectedAt: 2026-12-04T20:47:19.7623598+03:00
+Image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87
+ExpectedIdentity: https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-alternative.yml@refs/heads/main
+ExitCode: 1
+
+gh : 
+At line:5 char:29
++ ... veProvenanceOutput = gh attestation verify "oci://$trustedImageRef" `
++                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error: verifying with issuer "sigstore.dev"
+
