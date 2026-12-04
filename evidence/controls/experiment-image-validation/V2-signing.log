@@ -1,0 +1,472 @@
+﻿sign	Set up job	´╗┐2026-12-04T17:51:23.9877397Z Current runner version: '2.338.2'
+sign	Set up job	2026-12-04T17:51:23.9902562Z ##[group]Runner Image Provisioner
+sign	Set up job	2026-12-04T17:51:23.9903358Z Hosted Compute Agent
+sign	Set up job	2026-12-04T17:51:23.9903932Z Version: 20261111.635
+sign	Set up job	2026-12-04T17:51:23.9904484Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+sign	Set up job	2026-12-04T17:51:23.9905103Z Build Date: 2026-11-11T01:49:01Z
+sign	Set up job	2026-12-04T17:51:23.9905714Z Worker ID: {788983e1-4594-4051-8ada-1347567e6749}
+sign	Set up job	2026-12-04T17:51:23.9906336Z Region: eastus2
+sign	Set up job	2026-12-04T17:51:23.9906804Z Cloud: Azure
+sign	Set up job	2026-12-04T17:51:23.9907337Z ##[endgroup]
+sign	Set up job	2026-12-04T17:51:23.9908470Z ##[group]Operating System
+sign	Set up job	2026-12-04T17:51:23.9909060Z Ubuntu
+sign	Set up job	2026-12-04T17:51:23.9910036Z 24.04.5
+sign	Set up job	2026-12-04T17:51:23.9910492Z LTS
+sign	Set up job	2026-12-04T17:51:23.9911021Z ##[endgroup]
+sign	Set up job	2026-12-04T17:51:23.9911508Z ##[group]Runner Image
+sign	Set up job	2026-12-04T17:51:23.9912051Z Image: ubuntu-24.04
+sign	Set up job	2026-12-04T17:51:23.9912580Z Version: 20261129.29.1
+sign	Set up job	2026-12-04T17:51:23.9913452Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+sign	Set up job	2026-12-04T17:51:23.9914965Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+sign	Set up job	2026-12-04T17:51:23.9916147Z ##[endgroup]
+sign	Set up job	2026-12-04T17:51:23.9917236Z ##[group]GITHUB_TOKEN Permissions
+sign	Set up job	2026-12-04T17:51:23.9919155Z Contents: read
+sign	Set up job	2026-12-04T17:51:23.9919938Z Metadata: read
+sign	Set up job	2026-12-04T17:51:23.9920459Z Packages: write
+sign	Set up job	2026-12-04T17:51:23.9921047Z ##[endgroup]
+sign	Set up job	2026-12-04T17:51:23.9922840Z Secret source: Actions
+sign	Set up job	2026-12-04T17:51:23.9923705Z Cache mode: write
+sign	Set up job	2026-12-04T17:51:23.9924600Z Prepare workflow directory
+sign	Set up job	2026-12-04T17:51:24.0254031Z Prepare all required actions
+sign	Set up job	2026-12-04T17:51:24.0311162Z Getting action download info
+sign	Set up job	2026-12-04T17:51:24.2476345Z Download action repository 'docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550' (SHA:8aa5831fb8d48d8f76594c7ddde61ae58019f550)
+sign	Set up job	2026-12-04T17:51:24.6205636Z Download action repository 'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab' (SHA:881c63bd87e38389154debd8331404ce7ca8a3ab)
+sign	Set up job	2026-12-04T17:51:24.8285825Z Complete job name: sign
+sign	Validate signing input	´╗┐2026-12-04T17:51:24.8912577Z ##[group]Run set -euo pipefail
+sign	Validate signing input	2026-12-04T17:51:24.8913148Z ^[[36;1mset -euo pipefail^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8913554Z ^[[36;1m^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8913982Z ^[[36;1mif [[ ! "$IMAGE_DIGEST" =~ ^sha256:[a-f0-9]{64}$ ]]; then^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8914528Z ^[[36;1m  echo "Invalid image digest"^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8914948Z ^[[36;1m  exit 1^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8915290Z ^[[36;1mfi^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8915622Z ^[[36;1m^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8916016Z ^[[36;1mif [[ "$GITHUB_REF" != "refs/heads/main" ]]; then^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8916585Z ^[[36;1m  echo "Signing is restricted to the main branch"^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8917067Z ^[[36;1m  exit 1^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8917403Z ^[[36;1mfi^[[0m
+sign	Validate signing input	2026-12-04T17:51:24.8960389Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Validate signing input	2026-12-04T17:51:24.8961148Z env:
+sign	Validate signing input	2026-12-04T17:51:24.8961612Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Validate signing input	2026-12-04T17:51:24.8962399Z   IMAGE_DIGEST: sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Validate signing input	2026-12-04T17:51:24.8963085Z ##[endgroup]
+sign	Authenticate to GHCR	´╗┐2026-12-04T17:51:24.9205874Z ##[group]Run docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9206526Z with:
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9206852Z   registry: ghcr.io
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9207211Z   username: yusufcan65
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9210519Z   password: ***
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9210918Z   logout: true
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9211283Z env:
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9211723Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Authenticate to GHCR	2026-12-04T17:51:24.9212263Z ##[endgroup]
+sign	Authenticate to GHCR	2026-12-04T17:51:25.2860049Z Logging into ghcr.io...
+sign	Authenticate to GHCR	2026-12-04T17:51:25.6990108Z Login Succeeded!
+sign	Install Cosign	´╗┐2026-12-04T17:51:25.7472624Z ##[group]Run sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab
+sign	Install Cosign	2026-12-04T17:51:25.7473099Z with:
+sign	Install Cosign	2026-12-04T17:51:25.7473318Z   cosign-release: v3.1.6
+sign	Install Cosign	2026-12-04T17:51:25.7473573Z   install-dir: $HOME/.cosign
+sign	Install Cosign	2026-12-04T17:51:25.7474027Z   use-sudo: false
+sign	Install Cosign	2026-12-04T17:51:25.7474259Z   curl-retries: 6
+sign	Install Cosign	2026-12-04T17:51:25.7474476Z env:
+sign	Install Cosign	2026-12-04T17:51:25.7474770Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Install Cosign	2026-12-04T17:51:25.7475122Z ##[endgroup]
+sign	Install Cosign	2026-12-04T17:51:25.7525888Z ##[start-action display=Run #!/bin/bash;id=__sigstore_cosign-installer.__run]
+sign	Install Cosign	2026-12-04T17:51:25.7912675Z ##[group]Run #!/bin/bash
+sign	Install Cosign	2026-12-04T17:51:25.7914181Z ^[[36;1m#!/bin/bash^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7914540Z ^[[36;1m# Substitute environment variables in install-dir input^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7914990Z ^[[36;1minstall_dir=$(envsubst <<<"${input_install_dir}")^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7915310Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7915538Z ^[[36;1m# cosign install script^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7915902Z ^[[36;1mshopt -s expand_aliases^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7916186Z ^[[36;1mif [ -z "$NO_COLOR" ]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7916513Z ^[[36;1m  alias log_info="echo -e \"\033[1;32mINFO\033[0m:\""^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7916887Z ^[[36;1m  alias log_error="echo -e \"\033[1;31mERROR\033[0m:\""^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7917224Z ^[[36;1melse^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7917476Z ^[[36;1m  alias log_info="echo \"INFO:\""^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7917786Z ^[[36;1m  alias log_error="echo \"ERROR:\""^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7918067Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7918287Z ^[[36;1mset -e^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7918512Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7918763Z ^[[36;1mCURL_RETRIES="${input_curl_retries:-6}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7919191Z ^[[36;1m# Retry options shared by every release download below. GitHub's release^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7919879Z ^[[36;1m# CDN intermittently returns transient HTTP 504s that can persist for^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7920368Z ^[[36;1m# ~15-20s, outlasting curl's default exponential backoff (~7s across 3^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7920839Z ^[[36;1m# retries). A fixed 5s delay with --retry-all-errors rides out those^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7921313Z ^[[36;1m# windows, while --retry-max-time 120 keeps a failing download bounded.^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7921904Z ^[[36;1mCURL_RETRY_OPTS=(--retry "${CURL_RETRIES}" --retry-delay 5 --retry-all-errors --retry-max-time 120)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7922471Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7922729Z ^[[36;1m# This function helps compare versions.^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7923085Z ^[[36;1m# Returns 0 if version1 >= version2, 1 otherwise.^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7923444Z ^[[36;1m# Usage: is_version_ge "3.0.0" "$version_num"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7923757Z ^[[36;1mis_version_ge() {^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7924069Z ^[[36;1m    [ "$(printf '%s\n' "$1" "$2" | sort -V | head -n1)" == "$1" ]^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7924389Z ^[[36;1m}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7924599Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7924893Z ^[[36;1m# Check for unsupported old versions (anything below v2.0.0)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7925296Z ^[[36;1mif [[ "${input_cosign_release}" != "main" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7925663Z ^[[36;1m  # Extract version without 'v' prefix for comparison^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7926013Z ^[[36;1m  version_num="${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7926324Z ^[[36;1m  version_num="${version_num#v}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7926602Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7926838Z ^[[36;1m  # Check if version is less than v2.0.0^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7927164Z ^[[36;1m  if ! is_version_ge "2.0.0" "$version_num"; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7927555Z ^[[36;1m    log_error "cosign versions below v2.0.0 are no longer supported."^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7927984Z ^[[36;1m    log_error "Requested version: ${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7928361Z ^[[36;1m    log_error "Please use cosign v2.6.0 or later."^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7928854Z ^[[36;1m    log_error "See https://github.com/sigstore/cosign/releases for available versions."^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7929278Z ^[[36;1m    exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7929804Z ^[[36;1m  fi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7930018Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7930223Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7930450Z ^[[36;1mmkdir -p "${install_dir}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7930711Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7931100Z ^[[36;1mif [[ "${input_cosign_release}" == "main" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7931516Z ^[[36;1m  log_info "installing cosign via 'go install' from its main version"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7931894Z ^[[36;1m  GOBIN=$(go env GOPATH)/bin^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7932233Z ^[[36;1m  go install github.com/sigstore/cosign/v3/cmd/cosign@main^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7932614Z ^[[36;1m  ln -s "$GOBIN/cosign" "${install_dir}/cosign"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7932916Z ^[[36;1m  exit 0^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7933132Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7933338Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7933549Z ^[[36;1mshaprog() {^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7933792Z ^[[36;1m  case ${runner_os} in^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7934054Z ^[[36;1m    Linux|linux)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7934322Z ^[[36;1m      sha256sum "$1" | cut -d' ' -f1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7934604Z ^[[36;1m      ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7934829Z ^[[36;1m    macOS|macos)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7935091Z ^[[36;1m      shasum -a256 "$1" | cut -d' ' -f1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7935380Z ^[[36;1m      ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7935608Z ^[[36;1m    Windows|windows)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7936082Z ^[[36;1m      powershell -command "(Get-FileHash \"$1\" -Algorithm SHA256 | Select-Object -ExpandProperty Hash).ToLower()"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7936560Z ^[[36;1m      ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7936773Z ^[[36;1m    *)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7937029Z ^[[36;1m      log_error "unsupported OS ${runner_os}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7937329Z ^[[36;1m      exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7937564Z ^[[36;1m      ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7937780Z ^[[36;1m  esac^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7937992Z ^[[36;1m}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7938208Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7938606Z ^[[36;1m## curl -sL https://github.com/sigstore/cosign/releases/download/v3.1.5/cosign_checksums.txt |\^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7939295Z ^[[36;1m##   gawk 'match($2,/^cosign-([[:alnum:]]+)-([[:alnum:]]+)(\.[[:alnum:]]+)?$/,a){printf "bootstrap_%s_%s_sha=\"%s\"\n",a[1],a[2],$1}' |\^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7939904Z ^[[36;1m##   LANG=C sort^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7940208Z ^[[36;1mbootstrap_version='v3.1.5'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7940690Z ^[[36;1mbootstrap_darwin_amd64_sha="8b6133ebdaf1e5c50df1eb4602d242a0581b63bbcf5fff3883148781cba71403"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7941339Z ^[[36;1mbootstrap_darwin_arm64_sha="35cfceffe68448019f75bcbb2c470045ee2f4264cf5ad6d564f08f327f97d13f"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7941984Z ^[[36;1mbootstrap_linux_amd64_sha="912502def4baf810eaf36b210a4f51e1da214f9f6d664e2a9a2154cfc67ee0d6"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7942628Z ^[[36;1mbootstrap_linux_arm64_sha="516893301e9ec0f2594edfcf8f943ec3b3ba96f3aad2b507eff2b71e644e5fca"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7943256Z ^[[36;1mbootstrap_linux_arm_sha="08ac78271c2429db7d428153908c6d4fda2dde1b6cf800be46c635daead22a33"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7943892Z ^[[36;1mbootstrap_linux_ppc64le_sha="1569f72f4da463dd309c75230d2f7c38e11ce860dd318fc0633b29d90106ba5e"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7944549Z ^[[36;1mbootstrap_linux_riscv64_sha="55afccf3f7a9633aff5f9f76f0bb13e5e74dbc7e80b8d82f5c8fed7388ee352e"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7945199Z ^[[36;1mbootstrap_linux_s390x_sha="b3a3dcb42862037a5c81f641232d5ba99e349ed83e48a5b52142792f019431ac"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7945871Z ^[[36;1mbootstrap_windows_amd64_sha="b7716eaca8d592869feeffbcb4f826963f2feba3c5e72a03019fe024059ad1fc"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7946346Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7946602Z ^[[36;1mcosign_executable_name=cosign^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7946950Z ^[[36;1mbootstrap_executable_name=cosign-bootstrap^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7947275Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7947523Z ^[[36;1mtrap "popd >/dev/null" EXIT^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7947810Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7948063Z ^[[36;1mpushd "${install_dir}" > /dev/null^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7948366Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7948609Z ^[[36;1mcase ${runner_os} in^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7949024Z ^[[36;1m  Linux|linux)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7949302Z ^[[36;1m    case ${runner_arch} in^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7949675Z ^[[36;1m      X64|amd64)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7949987Z ^[[36;1m        bootstrap_filename='cosign-linux-amd64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7950472Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_amd64_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7950865Z ^[[36;1m        desired_cosign_filename='cosign-linux-amd64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7951206Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7951454Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7951697Z ^[[36;1m      ARM|arm)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7952001Z ^[[36;1m        bootstrap_filename='cosign-linux-arm'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7952369Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_arm_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7952743Z ^[[36;1m        desired_cosign_filename='cosign-linux-arm'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7953073Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7953315Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7953553Z ^[[36;1m      ARM64|arm64)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7953877Z ^[[36;1m        bootstrap_filename='cosign-linux-arm64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7954246Z ^[[36;1m        bootstrap_sha=${bootstrap_linux_arm64_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7954631Z ^[[36;1m        desired_cosign_filename='cosign-linux-arm64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7954969Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7955216Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7955446Z ^[[36;1m      *)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7955756Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7956111Z ^[[36;1m        exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7956367Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7956615Z ^[[36;1m    esac^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7956858Z ^[[36;1m    ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7957093Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7957331Z ^[[36;1m  macOS|macos)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7957618Z ^[[36;1m    case ${runner_arch} in^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7957910Z ^[[36;1m      X64|amd64)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7958214Z ^[[36;1m        bootstrap_filename='cosign-darwin-amd64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7958596Z ^[[36;1m        bootstrap_sha=${bootstrap_darwin_amd64_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7958986Z ^[[36;1m        desired_cosign_filename='cosign-darwin-amd64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7959323Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7959661Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7959904Z ^[[36;1m      ARM64|arm64)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7960220Z ^[[36;1m        bootstrap_filename='cosign-darwin-arm64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7960597Z ^[[36;1m        bootstrap_sha=${bootstrap_darwin_arm64_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7960980Z ^[[36;1m        desired_cosign_filename='cosign-darwin-arm64'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7961319Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7961566Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7961797Z ^[[36;1m      *)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7962103Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7962457Z ^[[36;1m        exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7962712Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7962956Z ^[[36;1m    esac^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7963207Z ^[[36;1m    ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7963451Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7963686Z ^[[36;1m  Windows|windows)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7963968Z ^[[36;1m    case ${runner_arch} in^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7964262Z ^[[36;1m      X64|amd64)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7964588Z ^[[36;1m        bootstrap_filename='cosign-windows-amd64.exe'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7964974Z ^[[36;1m        bootstrap_sha=${bootstrap_windows_amd64_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7965380Z ^[[36;1m        desired_cosign_filename='cosign-windows-amd64.exe'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7965767Z ^[[36;1m        cosign_executable_name=cosign.exe^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7966139Z ^[[36;1m        bootstrap_executable_name=cosign-bootstrap.exe^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7966485Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7966730Z ^[[36;1m      *)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7967038Z ^[[36;1m        log_error "unsupported architecture ${runner_arch}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7967392Z ^[[36;1m        exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7967649Z ^[[36;1m        ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7968009Z ^[[36;1m    esac^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7968246Z ^[[36;1m    ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7968485Z ^[[36;1m  *)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7968762Z ^[[36;1m    log_error "unsupported os ${runner_os}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7969081Z ^[[36;1m    exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7969517Z ^[[36;1m    ;;^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7969758Z ^[[36;1mesac^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7969991Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7970218Z ^[[36;1mSUDO=^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7970556Z ^[[36;1mif [[ "${input_use_sudo}" == "true" ]] && command -v sudo >/dev/null; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7970940Z ^[[36;1m  SUDO=sudo^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7971185Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7971412Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7971709Z ^[[36;1mexpected_bootstrap_version_digest=${bootstrap_sha}^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7972556Z ^[[36;1mlog_info "Downloading bootstrap version '${bootstrap_version}' of cosign to verify version to be installed...\n      https://github.com/sigstore/cosign/releases/download/${bootstrap_version}/${bootstrap_filename}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7973735Z ^[[36;1m$SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "https://github.com/sigstore/cosign/releases/download/${bootstrap_version}/${bootstrap_filename}" -o "${bootstrap_executable_name}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7974474Z ^[[36;1mshaBootstrap=$(shaprog "${bootstrap_executable_name}")^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7974935Z ^[[36;1mif [[ "$shaBootstrap" != "${expected_bootstrap_version_digest}" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7975670Z ^[[36;1m  log_error "Unable to validate cosign version: '${input_cosign_release}'"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7976131Z ^[[36;1m  exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7976372Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7976660Z ^[[36;1m$SUDO chmod +x "${bootstrap_executable_name}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7976984Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7977332Z ^[[36;1m# If the bootstrap and specified `cosign` releases are the same, we're done.^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7977820Z ^[[36;1mif [[ "${input_cosign_release}" == "${bootstrap_version}" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7978408Z ^[[36;1m  log_info "bootstrap version successfully verified and matches requested version so nothing else to do"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7979000Z ^[[36;1m  $SUDO mv "${bootstrap_executable_name}" "${cosign_executable_name}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7979494Z ^[[36;1m  exit 0^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7979750Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7979985Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7980283Z ^[[36;1msemver='^v([0-9]+\.){0,2}(\*|[0-9]+)(-?r?c?)(\.[0-9]+)$'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7980676Z ^[[36;1mif [[ "${input_cosign_release}" =~ $semver ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7981117Z ^[[36;1m  log_info "Custom cosign version '${input_cosign_release}' requested"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7981512Z ^[[36;1melse^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7981896Z ^[[36;1m  log_error "Unable to validate requested cosign version: '${input_cosign_release}'"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7982321Z ^[[36;1m  exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7982568Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7982809Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7983057Z ^[[36;1m# Download custom cosign^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7983821Z ^[[36;1mlog_info "Downloading platform-specific version '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${desired_cosign_filename}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7984960Z ^[[36;1m$SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${desired_cosign_filename}" -o "cosign_${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7985717Z ^[[36;1mshaCustom=$(shaprog "cosign_${input_cosign_release}");^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7986078Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7986355Z ^[[36;1m# same hash means it is the same release^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7986718Z ^[[36;1mif [[ "$shaCustom" != "$shaBootstrap" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7987476Z ^[[36;1m  log_info "Downloading cosign public key '${input_cosign_release}' of cosign...\n    https://raw.githubusercontent.com/sigstore/cosign/${input_cosign_release}/release/release-cosign.pub"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7988610Z ^[[36;1m  RELEASE_COSIGN_PUB_KEY=https://raw.githubusercontent.com/sigstore/cosign/${input_cosign_release}/release/release-cosign.pub^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7989443Z ^[[36;1m  RELEASE_COSIGN_PUB_KEY_SHA='f4cea466e5e887a45da5031757fa1d32655d83420639dc1758749b744179f126'^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7990010Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7990320Z ^[[36;1m  log_info "Verifying public key matches expected value"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7990804Z ^[[36;1m  $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSL "$RELEASE_COSIGN_PUB_KEY" -o public.key^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7991253Z ^[[36;1m  sha_fetched_key=$(shaprog public.key)^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7991660Z ^[[36;1m  if [[ "$sha_fetched_key" != "$RELEASE_COSIGN_PUB_KEY_SHA" ]]; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7992147Z ^[[36;1m    log_error "Fetched public key does not match expected digest, exiting"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7992556Z ^[[36;1m    exit 1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7992802Z ^[[36;1m  fi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7993039Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7993341Z ^[[36;1m  if is_version_ge "3.0.1" "$version_num"; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7993765Z ^[[36;1m    # we're trying to get something greater than or equal to v3.0.1^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7994248Z ^[[36;1m    keyless_signature_file=${desired_cosign_filename}.sigstore.json^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7995176Z ^[[36;1m    log_info "Downloading keyless verification bundle for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${keyless_signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7996323Z ^[[36;1m    $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${keyless_signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7996906Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7997298Z ^[[36;1m    log_info "Using bootstrap cosign to verify keyless signature of desired cosign version"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7998391Z ^[[36;1m    "./${bootstrap_executable_name}" verify-blob --certificate-identity=keyless@projectsigstore.iam.gserviceaccount.com --certificate-oidc-issuer=https://accounts.google.com --bundle "${keyless_signature_file}" "cosign_${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7999293Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.7999675Z ^[[36;1m    if is_version_ge "3.0.3" "$version_num"; then^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8000104Z ^[[36;1m      # we're trying to get something greater than or equal to v3.0.3^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8000583Z ^[[36;1m      kms_signature_file=${desired_cosign_filename}-kms.sigstore.json^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8001470Z ^[[36;1m      log_info "Downloading KMS verification bundle for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${kms_signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8002551Z ^[[36;1m      $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${kms_signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8003132Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8003514Z ^[[36;1m      log_info "Using bootstrap cosign to verify signature of desired cosign version"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8004206Z ^[[36;1m      "./${bootstrap_executable_name}" verify-blob --key public.key --bundle "${kms_signature_file}" "cosign_${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8004766Z ^[[36;1m    fi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8005006Z ^[[36;1m  else^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8005303Z ^[[36;1m    signature_file=${desired_cosign_filename}.sig^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8006097Z ^[[36;1m    log_info "Downloading detached signature for platform-specific '${input_cosign_release}' of cosign...\n      https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8007135Z ^[[36;1m    $SUDO curl "${CURL_RETRY_OPTS[@]}" -fsSLO "https://github.com/sigstore/cosign/releases/download/${input_cosign_release}/${signature_file}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8007694Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8008064Z ^[[36;1m    log_info "Using bootstrap cosign to verify signature of desired cosign version"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8008872Z ^[[36;1m    "./${bootstrap_executable_name}" verify-blob --key public.key --signature "${signature_file}" "cosign_${input_cosign_release}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8009489Z ^[[36;1m  fi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8009833Z ^[[36;1m^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8010171Z ^[[36;1m  $SUDO mv "cosign_${input_cosign_release}" "${cosign_executable_name}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8010607Z ^[[36;1m  $SUDO chmod +x "${cosign_executable_name}"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8011072Z ^[[36;1m  # best-effort: on Windows the just-run bootstrap binary may still be locked briefly^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8011734Z ^[[36;1m  $SUDO rm -f "${bootstrap_executable_name}" || log_info "Unable to remove ${bootstrap_executable_name}, leaving it in place"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8012285Z ^[[36;1m  log_info "Installation complete!"^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8012592Z ^[[36;1mfi^[[0m
+sign	Install Cosign	2026-12-04T17:51:25.8052386Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Install Cosign	2026-12-04T17:51:25.8052765Z env:
+sign	Install Cosign	2026-12-04T17:51:25.8053115Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Install Cosign	2026-12-04T17:51:25.8053507Z   input_cosign_release: v3.1.6
+sign	Install Cosign	2026-12-04T17:51:25.8053809Z   input_install_dir: $HOME/.cosign
+sign	Install Cosign	2026-12-04T17:51:25.8054098Z   input_use_sudo: false
+sign	Install Cosign	2026-12-04T17:51:25.8054384Z   input_curl_retries: 6
+sign	Install Cosign	2026-12-04T17:51:25.8054638Z   runner_arch: X64
+sign	Install Cosign	2026-12-04T17:51:25.8054886Z   runner_os: Linux
+sign	Install Cosign	2026-12-04T17:51:25.8055131Z ##[endgroup]
+sign	Install Cosign	2026-12-04T17:51:25.8170848Z ^[[1;32mINFO^[[0m: Downloading bootstrap version 'v3.1.5' of cosign to verify version to be installed...
+sign	Install Cosign	2026-12-04T17:51:25.8172020Z       https://github.com/sigstore/cosign/releases/download/v3.1.5/cosign-linux-amd64
+sign	Install Cosign	2026-12-04T17:51:26.6199552Z ^[[1;32mINFO^[[0m: Custom cosign version 'v3.1.6' requested
+sign	Install Cosign	2026-12-04T17:51:26.6200185Z ^[[1;32mINFO^[[0m: Downloading platform-specific version 'v3.1.6' of cosign...
+sign	Install Cosign	2026-12-04T17:51:26.6200714Z       https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64
+sign	Install Cosign	2026-12-04T17:51:27.8257292Z ^[[1;32mINFO^[[0m: Downloading cosign public key 'v3.1.6' of cosign...
+sign	Install Cosign	2026-12-04T17:51:27.8258188Z     https://raw.githubusercontent.com/sigstore/cosign/v3.1.6/release/release-cosign.pub
+sign	Install Cosign	2026-12-04T17:51:27.8259308Z ^[[1;32mINFO^[[0m: Verifying public key matches expected value
+sign	Install Cosign	2026-12-04T17:51:27.8764893Z ^[[1;32mINFO^[[0m: Downloading keyless verification bundle for platform-specific 'v3.1.6' of cosign...
+sign	Install Cosign	2026-12-04T17:51:27.8765938Z       https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64.sigstore.json
+sign	Install Cosign	2026-12-04T17:51:27.9486716Z ^[[1;32mINFO^[[0m: Using bootstrap cosign to verify keyless signature of desired cosign version
+sign	Install Cosign	2026-12-04T17:51:28.5784474Z Verified OK
+sign	Install Cosign	2026-12-04T17:51:28.5921546Z ^[[1;32mINFO^[[0m: Downloading KMS verification bundle for platform-specific 'v3.1.6' of cosign...
+sign	Install Cosign	2026-12-04T17:51:28.5922473Z       https://github.com/sigstore/cosign/releases/download/v3.1.6/cosign-linux-amd64-kms.sigstore.json
+sign	Install Cosign	2026-12-04T17:51:28.6838243Z ^[[1;32mINFO^[[0m: Using bootstrap cosign to verify signature of desired cosign version
+sign	Install Cosign	2026-12-04T17:51:29.1302941Z Verified OK
+sign	Install Cosign	2026-12-04T17:51:29.1635178Z ^[[1;32mINFO^[[0m: Installation complete!
+sign	Install Cosign	2026-12-04T17:51:29.1654135Z ##[end-action id=__sigstore_cosign-installer.__run;outcome=success;conclusion=success;duration_ms=3412]
+sign	Install Cosign	2026-12-04T17:51:29.1660182Z ##[start-action display=Run envsubst <<<"${input_install_dir}" >> "$GITHUB_PATH";id=__sigstore_cosign-installer.__run_2]
+sign	Install Cosign	2026-12-04T17:51:29.1696422Z ##[group]Run envsubst <<<"${input_install_dir}" >> "$GITHUB_PATH"
+sign	Install Cosign	2026-12-04T17:51:29.1696788Z ^[[36;1menvsubst <<<"${input_install_dir}" >> "$GITHUB_PATH"^[[0m
+sign	Install Cosign	2026-12-04T17:51:29.1736089Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Install Cosign	2026-12-04T17:51:29.1736381Z env:
+sign	Install Cosign	2026-12-04T17:51:29.1736626Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Install Cosign	2026-12-04T17:51:29.1736932Z   input_install_dir: $HOME/.cosign
+sign	Install Cosign	2026-12-04T17:51:29.1737151Z ##[endgroup]
+sign	Install Cosign	2026-12-04T17:51:29.1808124Z ##[end-action id=__sigstore_cosign-installer.__run_2;outcome=success;conclusion=success;duration_ms=14]
+sign	Install Cosign	2026-12-04T17:51:29.1811626Z ##[start-action display=Run $install_dir = $ExecutionContext.InvokeCommand.ExpandString("${env:input_install_dir}");id=__sigstore_cosign-installer.__run_3]
+sign	Install Cosign	2026-12-04T17:51:29.1816310Z ##[end-action id=__sigstore_cosign-installer.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+sign	Record Cosign version	´╗┐2026-12-04T17:51:29.1846238Z ##[group]Run set -euo pipefail
+sign	Record Cosign version	2026-12-04T17:51:29.1846497Z ^[[36;1mset -euo pipefail^[[0m
+sign	Record Cosign version	2026-12-04T17:51:29.1846715Z ^[[36;1mcosign version^[[0m
+sign	Record Cosign version	2026-12-04T17:51:29.1882589Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Record Cosign version	2026-12-04T17:51:29.1882881Z env:
+sign	Record Cosign version	2026-12-04T17:51:29.1883121Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Record Cosign version	2026-12-04T17:51:29.1883413Z ##[endgroup]
+sign	Record Cosign version	2026-12-04T17:51:29.2155127Z   ______   ______        _______. __    _______ .__   __.
+sign	Record Cosign version	2026-12-04T17:51:29.2160118Z  /      | /  __  \      /       ||  |  /  _____||  \ |  |
+sign	Record Cosign version	2026-12-04T17:51:29.2160587Z |  ,----'|  |  |  |    |   (----`|  | |  |  __  |   \|  |
+sign	Record Cosign version	2026-12-04T17:51:29.2160959Z |  |     |  |  |  |     \   \    |  | |  | |_ | |  . `  |
+sign	Record Cosign version	2026-12-04T17:51:29.2161485Z |  `----.|  `--'  | .----)   |   |  | |  |__| | |  |\   |
+sign	Record Cosign version	2026-12-04T17:51:29.2161927Z  \______| \______/  |_______/    |__|  \______| |__| \__|
+sign	Record Cosign version	2026-12-04T17:51:29.2162454Z cosign: A tool for Container Signing, Verification and Storage in an OCI registry
+sign	Record Cosign version	2026-12-04T17:51:29.2162918Z 
+sign	Record Cosign version	2026-12-04T17:51:29.2163063Z GitVersion:    v3.1.6
+sign	Record Cosign version	2026-12-04T17:51:29.2163405Z GitCommit:     252f10a80ba871152a12e5ee324ad1e02c85d079
+sign	Record Cosign version	2026-12-04T17:51:29.2163787Z GitTreeState:  clean
+sign	Record Cosign version	2026-12-04T17:51:29.2164083Z BuildDate:     2026-11-25T21:32:12Z
+sign	Record Cosign version	2026-12-04T17:51:29.2164400Z GoVersion:     go1.27.3
+sign	Record Cosign version	2026-12-04T17:51:29.2164669Z Compiler:      gc
+sign	Record Cosign version	2026-12-04T17:51:29.2164932Z Platform:      linux/amd64
+sign	Record Cosign version	2026-12-04T17:51:29.2165128Z 
+sign	Sign image by digest	´╗┐2026-12-04T17:51:29.2231375Z ##[group]Run set -euo pipefail
+sign	Sign image by digest	2026-12-04T17:51:29.2231652Z ^[[36;1mset -euo pipefail^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2231850Z ^[[36;1m^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2232043Z ^[[36;1mIMAGE_REF="${IMAGE_NAME}@${IMAGE_DIGEST}"^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2232280Z ^[[36;1m^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2232448Z ^[[36;1mecho "Signing image: $IMAGE_REF"^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2232672Z ^[[36;1m^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2232836Z ^[[36;1mcosign sign --yes "$IMAGE_REF"^[[0m
+sign	Sign image by digest	2026-12-04T17:51:29.2273173Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Sign image by digest	2026-12-04T17:51:29.2273466Z env:
+sign	Sign image by digest	2026-12-04T17:51:29.2273713Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Sign image by digest	2026-12-04T17:51:29.2274129Z   IMAGE_DIGEST: sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Sign image by digest	2026-12-04T17:51:29.2274457Z ##[endgroup]
+sign	Sign image by digest	2026-12-04T17:51:29.2332702Z Signing image: ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Sign image by digest	2026-12-04T17:51:29.6149911Z 
+sign	Sign image by digest	2026-12-04T17:51:29.6151357Z 	The sigstore service, hosted by sigstore a Series of LF Projects, LLC, is provided pursuant to the Hosted Project Tools Terms of Use, available at https://lfprojects.org/policies/hosted-project-tools-terms-of-use/.
+sign	Sign image by digest	2026-12-04T17:51:29.6152750Z 	Note that if your submission includes personal data associated with this signed artifact, it will be part of an immutable record.
+sign	Sign image by digest	2026-12-04T17:51:29.6153622Z 	This may include the email address associated with the account with which you authenticate your contractual Agreement.
+sign	Sign image by digest	2026-12-04T17:51:29.6154648Z 	This information will be used for signing this artifact and will be stored in public transparency logs and cannot be removed later, and is subject to the Immutable Record notice at https://lfprojects.org/policies/hosted-project-tools-immutable-records/.
+sign	Sign image by digest	2026-12-04T17:51:29.6155570Z 
+sign	Sign image by digest	2026-12-04T17:51:29.6156266Z By typing 'y', you attest that (1) you are not submitting the personal data of any other person; and (2) you understand and agree to the statement and the Agreement terms at the URLs listed above.
+sign	Sign image by digest	2026-12-04T17:51:29.6156999Z Generating ephemeral keys...
+sign	Sign image by digest	2026-12-04T17:51:29.7089261Z Signing artifact...
+sign	Sign image by digest	2026-12-04T17:51:30.7637936Z Pushing signature to: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Verify image signature	´╗┐2026-12-04T17:51:34.0516598Z ##[group]Run set -euo pipefail
+sign	Verify image signature	2026-12-04T17:51:34.0517039Z ^[[36;1mset -euo pipefail^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0517233Z ^[[36;1m^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0517416Z ^[[36;1mIMAGE_REF="${IMAGE_NAME}@${IMAGE_DIGEST}"^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0517741Z ^[[36;1mSIGNER_IDENTITY="https://github.com/${GITHUB_WORKFLOW_REF}"^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0518017Z ^[[36;1m^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0518183Z ^[[36;1mcosign verify \^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0518410Z ^[[36;1m  --certificate-identity="$SIGNER_IDENTITY" \^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0518779Z ^[[36;1m  --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0519118Z ^[[36;1m  "$IMAGE_REF"^[[0m
+sign	Verify image signature	2026-12-04T17:51:34.0557771Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Verify image signature	2026-12-04T17:51:34.0558050Z env:
+sign	Verify image signature	2026-12-04T17:51:34.0558288Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Verify image signature	2026-12-04T17:51:34.0558688Z   IMAGE_DIGEST: sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Verify image signature	2026-12-04T17:51:34.0559059Z ##[endgroup]
+sign	Verify image signature	2026-12-04T17:51:34.9026801Z 
+sign	Verify image signature	2026-12-04T17:51:34.9027603Z Verification for ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd --
+sign	Verify image signature	2026-12-04T17:51:34.9028217Z The following checks were performed on each of these signatures:
+sign	Verify image signature	2026-12-04T17:51:34.9028519Z   - The cosign claims were validated
+sign	Verify image signature	2026-12-04T17:51:34.9028820Z   - Existence of the claims in the transparency log was verified offline
+sign	Verify image signature	2026-12-04T17:51:34.9029246Z   - The code-signing certificate was verified using trusted certificate authority certificates
+sign	Verify image signature	2026-12-04T17:51:34.9029747Z 
+sign	Verify image signature	2026-12-04T17:51:34.9031237Z [{"critical":{"identity":{"docker-reference":"ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd"},"image":{"docker-manifest-digest":"sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd"},"type":"https://sigstore.dev/cosign/sign/v1"},"optional":{}}]
+sign	Record signing metadata	´╗┐2026-12-04T17:51:34.9094489Z ##[group]Run set -euo pipefail
+sign	Record signing metadata	2026-12-04T17:51:34.9094777Z ^[[36;1mset -euo pipefail^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9094958Z ^[[36;1m^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9095104Z ^[[36;1m{^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9095279Z ^[[36;1m  echo "## Trusted Signing Metadata"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9095508Z ^[[36;1m  echo ""^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9095689Z ^[[36;1m  echo "- Image: $IMAGE_NAME"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9095903Z ^[[36;1m  echo "- Digest: $IMAGE_DIGEST"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9096131Z ^[[36;1m  echo "- Signing commit: $GITHUB_SHA"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9096360Z ^[[36;1m  echo "- Ref: $GITHUB_REF"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9096579Z ^[[36;1m  echo "- Workflow: $GITHUB_WORKFLOW_REF"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9096904Z ^[[36;1m  echo "- Signer identity: https://github.com/${GITHUB_WORKFLOW_REF}"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9097287Z ^[[36;1m  echo "- OIDC issuer: https://token.actions.githubusercontent.com"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9097596Z ^[[36;1m  echo "- Run ID: $GITHUB_RUN_ID"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9097835Z ^[[36;1m  echo "- Run attempt: $GITHUB_RUN_ATTEMPT"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9098115Z ^[[36;1m  echo "- Cosign version: v3.1.6"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9098334Z ^[[36;1m} | tee -a "$GITHUB_STEP_SUMMARY"^[[0m
+sign	Record signing metadata	2026-12-04T17:51:34.9136332Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+sign	Record signing metadata	2026-12-04T17:51:34.9136612Z env:
+sign	Record signing metadata	2026-12-04T17:51:34.9136853Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Record signing metadata	2026-12-04T17:51:34.9137259Z   IMAGE_DIGEST: sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Record signing metadata	2026-12-04T17:51:34.9137579Z ##[endgroup]
+sign	Record signing metadata	2026-12-04T17:51:34.9200174Z ## Trusted Signing Metadata
+sign	Record signing metadata	2026-12-04T17:51:34.9200382Z 
+sign	Record signing metadata	2026-12-04T17:51:34.9200530Z - Image: ghcr.io/yusufcan65/container-trust-verification-lab
+sign	Record signing metadata	2026-12-04T17:51:34.9201002Z - Digest: sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd
+sign	Record signing metadata	2026-12-04T17:51:34.9201601Z - Signing commit: e49d979433bf7f1e09e3d2438f7946219edfd9fa
+sign	Record signing metadata	2026-12-04T17:51:34.9202000Z - Ref: refs/heads/main
+sign	Record signing metadata	2026-12-04T17:51:34.9202591Z - Workflow: yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main
+sign	Record signing metadata	2026-12-04T17:51:34.9203999Z - Signer identity: https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main
+sign	Record signing metadata	2026-12-04T17:51:34.9204582Z - OIDC issuer: https://token.actions.githubusercontent.com
+sign	Record signing metadata	2026-12-04T17:51:34.9204916Z - Run ID: 47391463381
+sign	Record signing metadata	2026-12-04T17:51:34.9205089Z - Run attempt: 1
+sign	Record signing metadata	2026-12-04T17:51:34.9205288Z - Cosign version: v3.1.6
+sign	Post Authenticate to GHCR	´╗┐2026-12-04T17:51:34.9275970Z Post job cleanup.
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1040976Z ##[group]Logout from ghcr.io
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1084008Z [command]/usr/bin/docker logout ghcr.io
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1260465Z Removing login credentials for ghcr.io
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1302972Z ##[endgroup]
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1303582Z ##[group]Post cache
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1303936Z State not set
+sign	Post Authenticate to GHCR	2026-12-04T17:51:35.1304312Z ##[endgroup]
+sign	Complete job	´╗┐2026-12-04T17:51:35.1490083Z Cleaning up orphan processes

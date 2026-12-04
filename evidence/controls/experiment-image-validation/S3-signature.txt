@@ -1,0 +1,16 @@
+﻿docker : 
+At line:21 char:15
++     $output = docker run --rm --pull never --platform linux/amd64 `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Verification for ghcr.io/yusufcan65/container-trust-verification-lab@sha256:d3dc10f1440865c4cec6bc2c
+f693d0bae91d6c4015c4d2f57e92922712b99d03 --
+The following checks were performed on each of these signatures:
+  - The cosign claims were validated
+  - Existence of the claims in the transparency log was verified offline
+  - The code-signing certificate was verified using trusted certificate authority certificates
+
+[{"critical":{"identity":{"docker-reference":"ghcr.io/yusufcan65/container-trust-verification-lab@sha256:d3dc10f1440865c4cec6bc2cf693d0bae91d6c4015c4d2f57e92922712b99d03"},"image":{"docker-manifest-digest":"sha256:d3dc10f1440865c4cec6bc2cf693d0bae91d6c4015c4d2f57e92922712b99d03"},"type":"https://sigstore.dev/cosign/sign/v1"},"optional":{}}]
+

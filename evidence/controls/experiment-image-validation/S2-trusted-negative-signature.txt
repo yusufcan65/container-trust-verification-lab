@@ -1,0 +1,25 @@
+﻿docker : Error: no matching attestations: failed to verify certificate identity: no matching Certifi
+cateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-ve
+rification-lab/.github/workflows/sign-trusted.yml@refs/heads/main", got "https://github.com/yusufcan
+65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+At line:21 char:15
++     $output = docker run --rm --pull never --platform linux/amd64 `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: no match...efs/heads/main":String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected S
+AN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trus
+ted.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.githu
+b/workflows/sign-alternative.yml@refs/heads/main"
+error during command execution: no matching attestations: failed to verify certificate identity: no 
+matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/co
+ntainer-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main", got "https://git
+hub.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/m
+ain"
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected S
+AN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trus
+ted.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.githu
+b/workflows/sign-alternative.yml@refs/heads/main"
+

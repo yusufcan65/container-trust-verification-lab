@@ -1,0 +1,1114 @@
+﻿build	Set up job	´╗┐2026-12-04T17:49:06.2378636Z Current runner version: '2.338.2'
+build	Set up job	2026-12-04T17:49:06.2396824Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-04T17:49:06.2397392Z Hosted Compute Agent
+build	Set up job	2026-12-04T17:49:06.2397741Z Version: 20261111.635
+build	Set up job	2026-12-04T17:49:06.2398184Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-04T17:49:06.2398631Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-04T17:49:06.2399098Z Worker ID: {1f1f2377-ed30-4e84-92c0-0bd2a992c095}
+build	Set up job	2026-12-04T17:49:06.2399542Z Region: southcentralus
+build	Set up job	2026-12-04T17:49:06.2399903Z Cloud: Azure
+build	Set up job	2026-12-04T17:49:06.2400282Z ##[endgroup]
+build	Set up job	2026-12-04T17:49:06.2401059Z ##[group]Operating System
+build	Set up job	2026-12-04T17:49:06.2401521Z Ubuntu
+build	Set up job	2026-12-04T17:49:06.2401857Z 24.04.5
+build	Set up job	2026-12-04T17:49:06.2402179Z LTS
+build	Set up job	2026-12-04T17:49:06.2402532Z ##[endgroup]
+build	Set up job	2026-12-04T17:49:06.2402871Z ##[group]Runner Image
+build	Set up job	2026-12-04T17:49:06.2403497Z Image: ubuntu-24.04
+build	Set up job	2026-12-04T17:49:06.2403893Z Version: 20261129.29.1
+build	Set up job	2026-12-04T17:49:06.2404508Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261129.29/images/ubuntu/Ubuntu2404-Readme.md
+build	Set up job	2026-12-04T17:49:06.2405804Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261129.29
+build	Set up job	2026-12-04T17:49:06.2406388Z ##[endgroup]
+build	Set up job	2026-12-04T17:49:06.2407242Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-04T17:49:06.2408747Z Attestations: write
+build	Set up job	2026-12-04T17:49:06.2409181Z Contents: read
+build	Set up job	2026-12-04T17:49:06.2409589Z Metadata: read
+build	Set up job	2026-12-04T17:49:06.2409967Z Packages: write
+build	Set up job	2026-12-04T17:49:06.2410317Z ##[endgroup]
+build	Set up job	2026-12-04T17:49:06.2411645Z Secret source: Actions
+build	Set up job	2026-12-04T17:49:06.2412239Z Cache mode: write
+build	Set up job	2026-12-04T17:49:06.2412709Z Prepare workflow directory
+build	Set up job	2026-12-04T17:49:06.2653366Z Prepare all required actions
+build	Set up job	2026-12-04T17:49:06.2715492Z Getting action download info
+build	Set up job	2026-12-04T17:49:06.5446833Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+build	Set up job	2026-12-04T17:49:06.6247592Z Download action repository 'docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069' (SHA:f87e5991a6d7451dcb8d9637bfbc97413f497069)
+build	Set up job	2026-12-04T17:49:07.1089151Z Download action repository 'docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550' (SHA:8aa5831fb8d48d8f76594c7ddde61ae58019f550)
+build	Set up job	2026-12-04T17:49:07.5670721Z Download action repository 'docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc' (SHA:c3c9e263c25d99ce0380d002d59b67737d91b0dc)
+build	Set up job	2026-12-04T17:49:08.0494384Z Download action repository 'actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6' (SHA:1e69f48acb82d1966a394da916b4c1698aa569d6)
+build	Set up job	2026-12-04T17:49:08.5468544Z Complete job name: build
+build	Validate build input	´╗┐2026-12-04T17:49:08.6004076Z ##[group]Run set -euo pipefail
+build	Validate build input	2026-12-04T17:49:08.6004818Z ^[[36;1mset -euo pipefail^[[0m
+build	Validate build input	2026-12-04T17:49:08.6005485Z ^[[36;1m^[[0m
+build	Validate build input	2026-12-04T17:49:08.6006080Z ^[[36;1mif [[ ! "$APP_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then^[[0m
+build	Validate build input	2026-12-04T17:49:08.6006890Z ^[[36;1m  echo "Invalid application version"^[[0m
+build	Validate build input	2026-12-04T17:49:08.6007550Z ^[[36;1m  exit 1^[[0m
+build	Validate build input	2026-12-04T17:49:08.6008039Z ^[[36;1mfi^[[0m
+build	Validate build input	2026-12-04T17:49:08.6049131Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Validate build input	2026-12-04T17:49:08.6049975Z env:
+build	Validate build input	2026-12-04T17:49:08.6050595Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Validate build input	2026-12-04T17:49:08.6051377Z   APP_VERSION: 1.0.0
+build	Validate build input	2026-12-04T17:49:08.6051871Z ##[endgroup]
+build	Checkout source	´╗┐2026-12-04T17:49:08.6323708Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+build	Checkout source	2026-12-04T17:49:08.6324511Z with:
+build	Checkout source	2026-12-04T17:49:08.6324959Z   persist-credentials: false
+build	Checkout source	2026-12-04T17:49:08.6325811Z   repository: yusufcan65/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.6330306Z   token: ***
+build	Checkout source	2026-12-04T17:49:08.6330748Z   ssh-strict: true
+build	Checkout source	2026-12-04T17:49:08.6331200Z   ssh-user: git
+build	Checkout source	2026-12-04T17:49:08.6331631Z   clean: true
+build	Checkout source	2026-12-04T17:49:08.6332098Z   sparse-checkout-cone-mode: true
+build	Checkout source	2026-12-04T17:49:08.6332644Z   fetch-depth: 1
+build	Checkout source	2026-12-04T17:49:08.6333094Z   fetch-tags: false
+build	Checkout source	2026-12-04T17:49:08.6333551Z   show-progress: true
+build	Checkout source	2026-12-04T17:49:08.6334215Z   lfs: false
+build	Checkout source	2026-12-04T17:49:08.6334644Z   submodules: false
+build	Checkout source	2026-12-04T17:49:08.6335128Z   set-safe-directory: true
+build	Checkout source	2026-12-04T17:49:08.6335789Z   allow-unsafe-pr-checkout: false
+build	Checkout source	2026-12-04T17:49:08.6336325Z env:
+build	Checkout source	2026-12-04T17:49:08.6336900Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.6337622Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.8174207Z Syncing repository: yusufcan65/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.8177149Z ##[group]Getting Git version info
+build	Checkout source	2026-12-04T17:49:08.8178265Z Working directory is '/home/runner/work/container-trust-verification-lab/container-trust-verification-lab'
+build	Checkout source	2026-12-04T17:49:08.8179737Z [command]/usr/bin/git version
+build	Checkout source	2026-12-04T17:49:08.8252438Z git version 2.56.1
+build	Checkout source	2026-12-04T17:49:08.8269590Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.8276812Z Temporarily overriding HOME='/home/runner/work/_temp/b7bfd2e8-9dba-4770-974c-329332355828' before making global git config changes
+build	Checkout source	2026-12-04T17:49:08.8279135Z Adding repository directory to the temporary git global config as a safe directory
+build	Checkout source	2026-12-04T17:49:08.8281881Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-trust-verification-lab/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.8326410Z Deleting the contents of '/home/runner/work/container-trust-verification-lab/container-trust-verification-lab'
+build	Checkout source	2026-12-04T17:49:08.8328811Z ##[group]Determining repository object format
+build	Checkout source	2026-12-04T17:49:08.8330145Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.8330920Z ##[group]Initializing the repository
+build	Checkout source	2026-12-04T17:49:08.8334676Z [command]/usr/bin/git init /home/runner/work/container-trust-verification-lab/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.8437825Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Checkout source	2026-12-04T17:49:08.8440076Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Checkout source	2026-12-04T17:49:08.8442207Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Checkout source	2026-12-04T17:49:08.8443822Z hint: call:
+build	Checkout source	2026-12-04T17:49:08.8444636Z hint:
+build	Checkout source	2026-12-04T17:49:08.8445815Z hint: 	git config --global init.defaultBranch <name>
+build	Checkout source	2026-12-04T17:49:08.8447160Z hint:
+build	Checkout source	2026-12-04T17:49:08.8448323Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Checkout source	2026-12-04T17:49:08.8450163Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Checkout source	2026-12-04T17:49:08.8451646Z hint:
+build	Checkout source	2026-12-04T17:49:08.8452494Z hint: 	git branch -m <name>
+build	Checkout source	2026-12-04T17:49:08.8453401Z hint:
+build	Checkout source	2026-12-04T17:49:08.8457754Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Checkout source	2026-12-04T17:49:08.8461719Z Initialized empty Git repository in /home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git/
+build	Checkout source	2026-12-04T17:49:08.8465504Z [command]/usr/bin/git remote add origin https://github.com/yusufcan65/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:08.8521955Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.8522815Z ##[group]Disabling automatic garbage collection
+build	Checkout source	2026-12-04T17:49:08.8525077Z [command]/usr/bin/git config --local gc.auto 0
+build	Checkout source	2026-12-04T17:49:08.8560769Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.8562044Z ##[group]Setting up auth
+build	Checkout source	2026-12-04T17:49:08.8562650Z Removing SSH command configuration
+build	Checkout source	2026-12-04T17:49:08.8567657Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Checkout source	2026-12-04T17:49:08.8611646Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Checkout source	2026-12-04T17:49:08.8931381Z Removing HTTP extra header
+build	Checkout source	2026-12-04T17:49:08.8936166Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Checkout source	2026-12-04T17:49:08.8977805Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Checkout source	2026-12-04T17:49:08.9167874Z Removing includeIf entries pointing to credentials config files
+build	Checkout source	2026-12-04T17:49:08.9172488Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Checkout source	2026-12-04T17:49:08.9211534Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Checkout source	2026-12-04T17:49:08.9408272Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Checkout source	2026-12-04T17:49:08.9451040Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git.path /home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:08.9489676Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:08.9527823Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:08.9565347Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:08.9600553Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:08.9601345Z ##[group]Fetching the repository
+build	Checkout source	2026-12-04T17:49:08.9605606Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +e49d979433bf7f1e09e3d2438f7946219edfd9fa:refs/remotes/origin/main
+build	Checkout source	2026-12-04T17:49:09.3879821Z From https://github.com/yusufcan65/container-trust-verification-lab
+build	Checkout source	2026-12-04T17:49:09.3880667Z  * [new ref]         e49d979433bf7f1e09e3d2438f7946219edfd9fa -> origin/main
+build	Checkout source	2026-12-04T17:49:09.3890175Z [command]/usr/bin/git branch --list --remote origin/main
+build	Checkout source	2026-12-04T17:49:09.3929619Z   origin/main
+build	Checkout source	2026-12-04T17:49:09.3936425Z [command]/usr/bin/git rev-parse refs/remotes/origin/main
+build	Checkout source	2026-12-04T17:49:09.3967794Z e49d979433bf7f1e09e3d2438f7946219edfd9fa
+build	Checkout source	2026-12-04T17:49:09.3970957Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:09.3971371Z ##[group]Determining the checkout info
+build	Checkout source	2026-12-04T17:49:09.3971854Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:09.3975346Z [command]/usr/bin/git sparse-checkout disable
+build	Checkout source	2026-12-04T17:49:09.4087771Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Checkout source	2026-12-04T17:49:09.4124686Z ##[group]Checking out the ref
+build	Checkout source	2026-12-04T17:49:09.4127456Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build	Checkout source	2026-12-04T17:49:09.4233009Z Switched to a new branch 'main'
+build	Checkout source	2026-12-04T17:49:09.4238040Z branch 'main' set up to track 'origin/main'.
+build	Checkout source	2026-12-04T17:49:09.4243367Z ##[endgroup]
+build	Checkout source	2026-12-04T17:49:09.4287314Z [command]/usr/bin/git log -1 --format=%H
+build	Checkout source	2026-12-04T17:49:09.4319303Z e49d979433bf7f1e09e3d2438f7946219edfd9fa
+build	Checkout source	2026-12-04T17:49:09.4329520Z ##[group]Removing auth
+build	Checkout source	2026-12-04T17:49:09.4329755Z Removing SSH command configuration
+build	Checkout source	2026-12-04T17:49:09.4330040Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Checkout source	2026-12-04T17:49:09.4367151Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Checkout source	2026-12-04T17:49:09.4559977Z Removing HTTP extra header
+build	Checkout source	2026-12-04T17:49:09.4562649Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Checkout source	2026-12-04T17:49:09.4600062Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Checkout source	2026-12-04T17:49:09.4800758Z Removing includeIf entries pointing to credentials config files
+build	Checkout source	2026-12-04T17:49:09.4807242Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Checkout source	2026-12-04T17:49:09.4845656Z includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git.path
+build	Checkout source	2026-12-04T17:49:09.4846376Z includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git/worktrees/*.path
+build	Checkout source	2026-12-04T17:49:09.4846783Z includeif.gitdir:/github/workspace/.git.path
+build	Checkout source	2026-12-04T17:49:09.4848751Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Checkout source	2026-12-04T17:49:09.4853747Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git.path
+build	Checkout source	2026-12-04T17:49:09.4884900Z /home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:09.4892507Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-09e45e23\-544a\-4ed4\-a268\-57f9768ff723\.config
+build	Checkout source	2026-12-04T17:49:09.4933963Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git/worktrees/*.path
+build	Checkout source	2026-12-04T17:49:09.4973159Z /home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:09.4982756Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/container-trust-verification-lab/container-trust-verification-lab/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-09e45e23\-544a\-4ed4\-a268\-57f9768ff723\.config
+build	Checkout source	2026-12-04T17:49:09.5021731Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+build	Checkout source	2026-12-04T17:49:09.5052229Z /github/runner_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:09.5057854Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-09e45e23\-544a\-4ed4\-a268\-57f9768ff723\.config
+build	Checkout source	2026-12-04T17:49:09.5097233Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+build	Checkout source	2026-12-04T17:49:09.5126766Z /github/runner_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config
+build	Checkout source	2026-12-04T17:49:09.5132643Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-09e45e23\-544a\-4ed4\-a268\-57f9768ff723\.config
+build	Checkout source	2026-12-04T17:49:09.5171392Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Checkout source	2026-12-04T17:49:09.5359095Z Removing credentials config '/home/runner/work/_temp/git-credentials-09e45e23-544a-4ed4-a268-57f9768ff723.config'
+build	Checkout source	2026-12-04T17:49:09.5370097Z ##[endgroup]
+build	Set up Docker Buildx	´╗┐2026-12-04T17:49:09.5508848Z ##[group]Run docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509140Z with:
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509284Z   driver: docker-container
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509441Z   use: true
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509577Z   keep-state: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509722Z   cache-binary: true
+build	Set up Docker Buildx	2026-12-04T17:49:09.5509867Z   cleanup: true
+build	Set up Docker Buildx	2026-12-04T17:49:09.5510006Z env:
+build	Set up Docker Buildx	2026-12-04T17:49:09.5510191Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Set up Docker Buildx	2026-12-04T17:49:09.5510411Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:09.6736766Z ##[group]Docker info
+build	Set up Docker Buildx	2026-12-04T17:49:09.6751340Z [command]/usr/bin/docker version
+build	Set up Docker Buildx	2026-12-04T17:49:09.7493771Z Client: Docker Engine - Community
+build	Set up Docker Buildx	2026-12-04T17:49:09.7495803Z  Version:           28.0.4
+build	Set up Docker Buildx	2026-12-04T17:49:09.7496149Z  API version:       1.48
+build	Set up Docker Buildx	2026-12-04T17:49:09.7496407Z  Go version:        go1.23.7
+build	Set up Docker Buildx	2026-12-04T17:49:09.7496673Z  Git commit:        b8034c0
+build	Set up Docker Buildx	2026-12-04T17:49:09.7496951Z  Built:             Tue Mar 25 15:07:16 2025
+build	Set up Docker Buildx	2026-12-04T17:49:09.7497344Z  OS/Arch:           linux/amd64
+build	Set up Docker Buildx	2026-12-04T17:49:09.7497616Z  Context:           default
+build	Set up Docker Buildx	2026-12-04T17:49:09.7498139Z 
+build	Set up Docker Buildx	2026-12-04T17:49:09.7498271Z Server: Docker Engine - Community
+build	Set up Docker Buildx	2026-12-04T17:49:09.7498523Z  Engine:
+build	Set up Docker Buildx	2026-12-04T17:49:09.7498745Z   Version:          28.0.4
+build	Set up Docker Buildx	2026-12-04T17:49:09.7499032Z   API version:      1.48 (minimum version 1.24)
+build	Set up Docker Buildx	2026-12-04T17:49:09.7499359Z   Go version:       go1.23.7
+build	Set up Docker Buildx	2026-12-04T17:49:09.7499623Z   Git commit:       6430e49
+build	Set up Docker Buildx	2026-12-04T17:49:09.7499906Z   Built:            Tue Mar 25 15:07:16 2025
+build	Set up Docker Buildx	2026-12-04T17:49:09.7500211Z   OS/Arch:          linux/amd64
+build	Set up Docker Buildx	2026-12-04T17:49:09.7500480Z   Experimental:     false
+build	Set up Docker Buildx	2026-12-04T17:49:09.7500730Z  containerd:
+build	Set up Docker Buildx	2026-12-04T17:49:09.7500957Z   Version:          v2.4.2
+build	Set up Docker Buildx	2026-12-04T17:49:09.7501566Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build	Set up Docker Buildx	2026-12-04T17:49:09.7501886Z  runc:
+build	Set up Docker Buildx	2026-12-04T17:49:09.7502106Z   Version:          1.5.3
+build	Set up Docker Buildx	2026-12-04T17:49:09.7502454Z   GitCommit:        v1.5.3-0-g46365c62
+build	Set up Docker Buildx	2026-12-04T17:49:09.7502807Z  docker-init:
+build	Set up Docker Buildx	2026-12-04T17:49:09.7503080Z   Version:          0.19.0
+build	Set up Docker Buildx	2026-12-04T17:49:09.7503390Z   GitCommit:        de40ad0
+build	Set up Docker Buildx	2026-12-04T17:49:09.7554540Z [command]/usr/bin/docker info
+build	Set up Docker Buildx	2026-12-04T17:49:09.9332361Z Client: Docker Engine - Community
+build	Set up Docker Buildx	2026-12-04T17:49:09.9350751Z  Version:    28.0.4
+build	Set up Docker Buildx	2026-12-04T17:49:09.9353276Z  Context:    default
+build	Set up Docker Buildx	2026-12-04T17:49:09.9353669Z  Debug Mode: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9353870Z  Plugins:
+build	Set up Docker Buildx	2026-12-04T17:49:09.9354078Z   buildx: Docker Buildx (Docker Inc.)
+build	Set up Docker Buildx	2026-12-04T17:49:09.9354383Z     Version:  v0.39.1
+build	Set up Docker Buildx	2026-12-04T17:49:09.9354672Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build	Set up Docker Buildx	2026-12-04T17:49:09.9355031Z   compose: Docker Compose (Docker Inc.)
+build	Set up Docker Buildx	2026-12-04T17:49:09.9355419Z     Version:  v2.38.2
+build	Set up Docker Buildx	2026-12-04T17:49:09.9355852Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build	Set up Docker Buildx	2026-12-04T17:49:09.9356064Z 
+build	Set up Docker Buildx	2026-12-04T17:49:09.9356202Z Server:
+build	Set up Docker Buildx	2026-12-04T17:49:09.9356381Z  Containers: 0
+build	Set up Docker Buildx	2026-12-04T17:49:09.9356554Z   Running: 0
+build	Set up Docker Buildx	2026-12-04T17:49:09.9356851Z   Paused: 0
+build	Set up Docker Buildx	2026-12-04T17:49:09.9357029Z   Stopped: 0
+build	Set up Docker Buildx	2026-12-04T17:49:09.9357216Z  Images: 6
+build	Set up Docker Buildx	2026-12-04T17:49:09.9357402Z  Server Version: 28.0.4
+build	Set up Docker Buildx	2026-12-04T17:49:09.9357602Z  Storage Driver: overlay2
+build	Set up Docker Buildx	2026-12-04T17:49:09.9357813Z   Backing Filesystem: extfs
+build	Set up Docker Buildx	2026-12-04T17:49:09.9358029Z   Supports d_type: true
+build	Set up Docker Buildx	2026-12-04T17:49:09.9358232Z   Using metacopy: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9358445Z   Native Overlay Diff: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9358656Z   userxattr: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9358858Z  Logging Driver: json-file
+build	Set up Docker Buildx	2026-12-04T17:49:09.9359071Z  Cgroup Driver: systemd
+build	Set up Docker Buildx	2026-12-04T17:49:09.9359273Z  Cgroup Version: 2
+build	Set up Docker Buildx	2026-12-04T17:49:09.9359449Z  Plugins:
+build	Set up Docker Buildx	2026-12-04T17:49:09.9359621Z   Volume: local
+build	Set up Docker Buildx	2026-12-04T17:49:09.9359873Z   Network: bridge host ipvlan macvlan null overlay
+build	Set up Docker Buildx	2026-12-04T17:49:09.9360254Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build	Set up Docker Buildx	2026-12-04T17:49:09.9360576Z  Swarm: inactive
+build	Set up Docker Buildx	2026-12-04T17:49:09.9360787Z  Runtimes: io.containerd.runc.v2 runc
+build	Set up Docker Buildx	2026-12-04T17:49:09.9361549Z  Default Runtime: runc
+build	Set up Docker Buildx	2026-12-04T17:49:09.9361762Z  Init Binary: docker-init
+build	Set up Docker Buildx	2026-12-04T17:49:09.9362064Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build	Set up Docker Buildx	2026-12-04T17:49:09.9362390Z  runc version: v1.5.3-0-g46365c62
+build	Set up Docker Buildx	2026-12-04T17:49:09.9362641Z  init version: de40ad0
+build	Set up Docker Buildx	2026-12-04T17:49:09.9362972Z  Security Options:
+build	Set up Docker Buildx	2026-12-04T17:49:09.9363174Z   apparmor
+build	Set up Docker Buildx	2026-12-04T17:49:09.9363346Z   seccomp
+build	Set up Docker Buildx	2026-12-04T17:49:09.9363535Z    Profile: builtin
+build	Set up Docker Buildx	2026-12-04T17:49:09.9363727Z   cgroupns
+build	Set up Docker Buildx	2026-12-04T17:49:09.9363933Z  Kernel Version: 7.0.0-1020-azure
+build	Set up Docker Buildx	2026-12-04T17:49:09.9364204Z  Operating System: Ubuntu 24.04.5 LTS
+build	Set up Docker Buildx	2026-12-04T17:49:09.9364467Z  OSType: linux
+build	Set up Docker Buildx	2026-12-04T17:49:09.9364662Z  Architecture: x86_64
+build	Set up Docker Buildx	2026-12-04T17:49:09.9364850Z  CPUs: 4
+build	Set up Docker Buildx	2026-12-04T17:49:09.9365020Z  Total Memory: 15.61GiB
+build	Set up Docker Buildx	2026-12-04T17:49:09.9365593Z  Name: runnervmdxvd2
+build	Set up Docker Buildx	2026-12-04T17:49:09.9365845Z  ID: f5c8a4f0-e844-4a68-8e0e-aef6d6f4d520
+build	Set up Docker Buildx	2026-12-04T17:49:09.9366127Z  Docker Root Dir: /var/lib/docker
+build	Set up Docker Buildx	2026-12-04T17:49:09.9366386Z  Debug Mode: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9366802Z  Username: githubactions
+build	Set up Docker Buildx	2026-12-04T17:49:09.9367042Z  Experimental: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9367248Z  Insecure Registries:
+build	Set up Docker Buildx	2026-12-04T17:49:09.9370582Z   ::1/128
+build	Set up Docker Buildx	2026-12-04T17:49:09.9370802Z   127.0.0.0/8
+build	Set up Docker Buildx	2026-12-04T17:49:09.9371000Z  Live Restore Enabled: false
+build	Set up Docker Buildx	2026-12-04T17:49:09.9371146Z 
+build	Set up Docker Buildx	2026-12-04T17:49:09.9371704Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:09.9916904Z ##[group]Buildx version
+build	Set up Docker Buildx	2026-12-04T17:49:09.9931381Z [command]/usr/bin/docker buildx version
+build	Set up Docker Buildx	2026-12-04T17:49:10.0363188Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build	Set up Docker Buildx	2026-12-04T17:49:10.0396844Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:10.0538545Z ##[group]Inspecting default docker context
+build	Set up Docker Buildx	2026-12-04T17:49:10.0666588Z [
+build	Set up Docker Buildx	2026-12-04T17:49:10.0666816Z   {
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667004Z     "Name": "default",
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667252Z     "Metadata": {},
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667450Z     "Endpoints": {
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667575Z       "docker": {
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667769Z         "Host": "unix:///var/run/docker.sock",
+build	Set up Docker Buildx	2026-12-04T17:49:10.0667963Z         "SkipTLSVerify": false
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668103Z       }
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668205Z     },
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668321Z     "TLSMaterial": {},
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668460Z     "Storage": {
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668638Z       "MetadataPath": "<IN MEMORY>",
+build	Set up Docker Buildx	2026-12-04T17:49:10.0668880Z       "TLSPath": "<IN MEMORY>"
+build	Set up Docker Buildx	2026-12-04T17:49:10.0669010Z     }
+build	Set up Docker Buildx	2026-12-04T17:49:10.0669119Z   }
+build	Set up Docker Buildx	2026-12-04T17:49:10.0669240Z ]
+build	Set up Docker Buildx	2026-12-04T17:49:10.0669585Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:10.1176764Z ##[group]Pulling BuildKit image(s)
+build	Set up Docker Buildx	2026-12-04T17:49:10.1196267Z [command]/usr/bin/docker pull moby/buildkit:buildx-stable-1
+build	Set up Docker Buildx	2026-12-04T17:49:10.7613384Z buildx-stable-1: Pulling from moby/buildkit
+build	Set up Docker Buildx	2026-12-04T17:49:10.9472800Z 881fc932939e: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9473256Z f38beb44996e: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9473481Z b00df0a8296e: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9473715Z 861e3ecba141: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9473924Z 48124e8335c1: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474075Z 68eab75b32f8: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474209Z 7ecbe013a2a5: Pulling fs layer
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474339Z 48124e8335c1: Waiting
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474460Z 68eab75b32f8: Waiting
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474578Z 861e3ecba141: Waiting
+build	Set up Docker Buildx	2026-12-04T17:49:10.9474701Z 7ecbe013a2a5: Waiting
+build	Set up Docker Buildx	2026-12-04T17:49:11.1493394Z b00df0a8296e: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.1493840Z b00df0a8296e: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.2370260Z 881fc932939e: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.2371013Z 881fc932939e: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.2744409Z f38beb44996e: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.2745737Z f38beb44996e: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.3428263Z 861e3ecba141: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.4334170Z 881fc932939e: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.4396131Z 68eab75b32f8: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.4396531Z 68eab75b32f8: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.5728038Z 7ecbe013a2a5: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.5734225Z 7ecbe013a2a5: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:11.7613652Z 48124e8335c1: Verifying Checksum
+build	Set up Docker Buildx	2026-12-04T17:49:11.7614028Z 48124e8335c1: Download complete
+build	Set up Docker Buildx	2026-12-04T17:49:13.2980036Z f38beb44996e: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:13.3279392Z b00df0a8296e: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:13.3387764Z 861e3ecba141: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:14.9813095Z 48124e8335c1: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:14.9954488Z 68eab75b32f8: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:15.0033123Z 7ecbe013a2a5: Pull complete
+build	Set up Docker Buildx	2026-12-04T17:49:15.0065710Z Digest: sha256:baf6138eb8c37644800c7c913fba051e840ebb9ba13eaf92d92ef9a1712d0b4c
+build	Set up Docker Buildx	2026-12-04T17:49:15.0078081Z Status: Downloaded newer image for moby/buildkit:buildx-stable-1
+build	Set up Docker Buildx	2026-12-04T17:49:15.0086693Z docker.io/moby/buildkit:buildx-stable-1
+build	Set up Docker Buildx	2026-12-04T17:49:15.0107572Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:15.0107975Z ##[group]Creating a new builder instance
+build	Set up Docker Buildx	2026-12-04T17:49:15.0648281Z [command]/usr/bin/docker buildx create --name builder-33d3609a-8d54-4aa9-b325-4363a153149d --driver docker-container --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+build	Set up Docker Buildx	2026-12-04T17:49:15.1158053Z builder-33d3609a-8d54-4aa9-b325-4363a153149d
+build	Set up Docker Buildx	2026-12-04T17:49:15.1200397Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:15.1200877Z ##[group]Booting builder
+build	Set up Docker Buildx	2026-12-04T17:49:15.1219775Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-33d3609a-8d54-4aa9-b325-4363a153149d
+build	Set up Docker Buildx	2026-12-04T17:49:15.1677135Z #1 [internal] booting buildkit
+build	Set up Docker Buildx	2026-12-04T17:49:15.3180889Z #1 pulling image moby/buildkit:buildx-stable-1
+build	Set up Docker Buildx	2026-12-04T17:49:15.6525844Z #1 pulling image moby/buildkit:buildx-stable-1 0.5s done
+build	Set up Docker Buildx	2026-12-04T17:49:15.8034715Z #1 creating container buildx_buildkit_builder-33d3609a-8d54-4aa9-b325-4363a153149d0
+build	Set up Docker Buildx	2026-12-04T17:49:15.8901020Z #1 creating container buildx_buildkit_builder-33d3609a-8d54-4aa9-b325-4363a153149d0 0.2s done
+build	Set up Docker Buildx	2026-12-04T17:49:15.9155629Z #1 DONE 0.7s
+build	Set up Docker Buildx	2026-12-04T17:49:15.9412464Z Name:          builder-33d3609a-8d54-4aa9-b325-4363a153149d
+build	Set up Docker Buildx	2026-12-04T17:49:15.9413008Z Driver:        docker-container
+build	Set up Docker Buildx	2026-12-04T17:49:15.9413320Z Last Activity: 2026-12-04 17:49:15 +0000 UTC
+build	Set up Docker Buildx	2026-12-04T17:49:15.9413490Z 
+build	Set up Docker Buildx	2026-12-04T17:49:15.9413558Z Nodes:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9413794Z Name:                  builder-33d3609a-8d54-4aa9-b325-4363a153149d0
+build	Set up Docker Buildx	2026-12-04T17:49:15.9414117Z Endpoint:              unix:///var/run/docker.sock
+build	Set up Docker Buildx	2026-12-04T17:49:15.9414377Z Status:                running
+build	Set up Docker Buildx	2026-12-04T17:49:15.9414830Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+build	Set up Docker Buildx	2026-12-04T17:49:15.9415448Z BuildKit version:      v0.35.1
+build	Set up Docker Buildx	2026-12-04T17:49:15.9415759Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/amd64/v4, linux/386
+build	Set up Docker Buildx	2026-12-04T17:49:15.9416082Z Labels:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9416297Z  org.mobyproject.buildkit.worker.executor:         oci
+build	Set up Docker Buildx	2026-12-04T17:49:15.9416632Z  org.mobyproject.buildkit.worker.hostname:         6888c47553d3
+build	Set up Docker Buildx	2026-12-04T17:49:15.9416992Z  org.mobyproject.buildkit.worker.network:          host
+build	Set up Docker Buildx	2026-12-04T17:49:15.9417345Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+build	Set up Docker Buildx	2026-12-04T17:49:15.9417689Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+build	Set up Docker Buildx	2026-12-04T17:49:15.9418049Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+build	Set up Docker Buildx	2026-12-04T17:49:15.9418341Z GC Policy rule#0:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9418519Z  All:            false
+build	Set up Docker Buildx	2026-12-04T17:49:15.9418810Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+build	Set up Docker Buildx	2026-12-04T17:49:15.9419145Z  Keep Duration:  48h0m0s
+build	Set up Docker Buildx	2026-12-04T17:49:15.9419340Z  Max Used Space: 488.3MiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9419535Z GC Policy rule#1:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9419703Z  All:            false
+build	Set up Docker Buildx	2026-12-04T17:49:15.9419884Z  Keep Duration:  1440h0m0s
+build	Set up Docker Buildx	2026-12-04T17:49:15.9420080Z  Reserved Space: 9.313GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9420266Z  Max Used Space: 93.13GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9420453Z  Min Free Space: 27.01GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9420999Z GC Policy rule#2:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9421172Z  All:            false
+build	Set up Docker Buildx	2026-12-04T17:49:15.9421363Z  Reserved Space: 9.313GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9421555Z  Max Used Space: 93.13GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9421747Z  Min Free Space: 27.01GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9421932Z GC Policy rule#3:
+build	Set up Docker Buildx	2026-12-04T17:49:15.9422234Z  All:            true
+build	Set up Docker Buildx	2026-12-04T17:49:15.9422417Z  Reserved Space: 9.313GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9422639Z  Max Used Space: 93.13GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9422831Z  Min Free Space: 27.01GiB
+build	Set up Docker Buildx	2026-12-04T17:49:15.9475539Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:16.0294388Z ##[group]Inspect builder
+build	Set up Docker Buildx	2026-12-04T17:49:16.0329442Z {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0329664Z   "nodes": [
+build	Set up Docker Buildx	2026-12-04T17:49:16.0329851Z     {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0330091Z       "name": "builder-33d3609a-8d54-4aa9-b325-4363a153149d0",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0330415Z       "endpoint": "unix:///var/run/docker.sock",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0330676Z       "status": "running",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0331126Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0331908Z       "buildkit": "v0.35.1",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0332245Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0332588Z       "features": {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0332864Z         "Automatically load images to the Docker Engine image store": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0333198Z         "Cache export": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0333414Z         "Direct push": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0333623Z         "Docker exporter": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0333845Z         "Multi-platform build": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0334065Z         "OCI exporter": true
+build	Set up Docker Buildx	2026-12-04T17:49:16.0334254Z       },
+build	Set up Docker Buildx	2026-12-04T17:49:16.0334407Z       "labels": {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0334630Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0334973Z         "org.mobyproject.buildkit.worker.hostname": "6888c47553d3",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0335558Z         "org.mobyproject.buildkit.worker.network": "host",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0335930Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0336320Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0336689Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337001Z       },
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337156Z       "gcPolicy": [
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337322Z         {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337515Z           "all": false,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337696Z           "filter": [
+build	Set up Docker Buildx	2026-12-04T17:49:16.0337985Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0338294Z           ],
+build	Set up Docker Buildx	2026-12-04T17:49:16.0338458Z           "keepDuration": "48h0m0s",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0338670Z           "maxUsedSpace": "488.3MiB"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0338877Z         },
+build	Set up Docker Buildx	2026-12-04T17:49:16.0339056Z         {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0339216Z           "all": false,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0339408Z           "keepDuration": "1440h0m0s",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0339637Z           "reservedSpace": "9.313GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0339861Z           "maxUsedSpace": "93.13GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0340083Z           "minFreeSpace": "27.01GiB"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0340285Z         },
+build	Set up Docker Buildx	2026-12-04T17:49:16.0340433Z         {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0340589Z           "all": false,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0340808Z           "reservedSpace": "9.313GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0341040Z           "maxUsedSpace": "93.13GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0341287Z           "minFreeSpace": "27.01GiB"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0341493Z         },
+build	Set up Docker Buildx	2026-12-04T17:49:16.0341670Z         {
+build	Set up Docker Buildx	2026-12-04T17:49:16.0341827Z           "all": true,
+build	Set up Docker Buildx	2026-12-04T17:49:16.0342018Z           "reservedSpace": "9.313GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0366589Z           "maxUsedSpace": "93.13GiB",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0366873Z           "minFreeSpace": "27.01GiB"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0367110Z         }
+build	Set up Docker Buildx	2026-12-04T17:49:16.0367272Z       ]
+build	Set up Docker Buildx	2026-12-04T17:49:16.0367443Z     }
+build	Set up Docker Buildx	2026-12-04T17:49:16.0367870Z   ],
+build	Set up Docker Buildx	2026-12-04T17:49:16.0368103Z   "name": "builder-33d3609a-8d54-4aa9-b325-4363a153149d",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0368429Z   "driver": "docker-container",
+build	Set up Docker Buildx	2026-12-04T17:49:16.0368689Z   "lastActivity": "2026-12-04T17:49:15.000Z"
+build	Set up Docker Buildx	2026-12-04T17:49:16.0368941Z }
+build	Set up Docker Buildx	2026-12-04T17:49:16.0369392Z ##[endgroup]
+build	Set up Docker Buildx	2026-12-04T17:49:16.0369772Z ##[group]BuildKit version
+build	Set up Docker Buildx	2026-12-04T17:49:16.0370051Z builder-33d3609a-8d54-4aa9-b325-4363a153149d0: v0.35.1
+build	Set up Docker Buildx	2026-12-04T17:49:16.0370474Z ##[endgroup]
+build	Authenticate to GHCR	´╗┐2026-12-04T17:49:16.0477518Z ##[group]Run docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550
+build	Authenticate to GHCR	2026-12-04T17:49:16.0477746Z with:
+build	Authenticate to GHCR	2026-12-04T17:49:16.0477866Z   registry: ghcr.io
+build	Authenticate to GHCR	2026-12-04T17:49:16.0477988Z   username: yusufcan65
+build	Authenticate to GHCR	2026-12-04T17:49:16.0479405Z   password: ***
+build	Authenticate to GHCR	2026-12-04T17:49:16.0479523Z   logout: true
+build	Authenticate to GHCR	2026-12-04T17:49:16.0479634Z env:
+build	Authenticate to GHCR	2026-12-04T17:49:16.0479795Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Authenticate to GHCR	2026-12-04T17:49:16.0479994Z ##[endgroup]
+build	Authenticate to GHCR	2026-12-04T17:49:16.1867324Z Logging into ghcr.io...
+build	Authenticate to GHCR	2026-12-04T17:49:16.7634763Z Login Succeeded!
+build	Build and push image	´╗┐2026-12-04T17:49:16.7798746Z ##[group]Run docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc
+build	Build and push image	2026-12-04T17:49:16.7798992Z with:
+build	Build and push image	2026-12-04T17:49:16.7799102Z   context: .
+build	Build and push image	2026-12-04T17:49:16.7799212Z   file: ./Dockerfile
+build	Build and push image	2026-12-04T17:49:16.7799338Z   platforms: linux/amd64
+build	Build and push image	2026-12-04T17:49:16.7799461Z   push: true
+build	Build and push image	2026-12-04T17:49:16.7799572Z   provenance: false
+build	Build and push image	2026-12-04T17:49:16.7799684Z   sbom: false
+build	Build and push image	2026-12-04T17:49:16.7799801Z   build-args: APP_VERSION=1.0.0
+build	Build and push image	
+build	Build and push image	2026-12-04T17:49:16.7800032Z   tags: ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47391052556-1
+build	Build and push image	
+build	Build and push image	2026-12-04T17:49:16.7800535Z   labels: org.opencontainers.image.revision=e49d979433bf7f1e09e3d2438f7946219edfd9fa
+build	Build and push image	lab.build.workflow=build-trusted.yml
+build	Build and push image	lab.build.run-id=47391052556
+build	Build and push image	lab.build.run-attempt=1
+build	Build and push image	
+build	Build and push image	2026-12-04T17:49:16.7800943Z   load: false
+build	Build and push image	2026-12-04T17:49:16.7801052Z   no-cache: false
+build	Build and push image	2026-12-04T17:49:16.7801163Z   pull: false
+build	Build and push image	2026-12-04T17:49:16.7802421Z   github-token: ***
+build	Build and push image	2026-12-04T17:49:16.7802547Z env:
+build	Build and push image	2026-12-04T17:49:16.7802719Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Build and push image	2026-12-04T17:49:16.7802933Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:16.9357752Z ##[group]GitHub Actions runtime token ACs
+build	Build and push image	2026-12-04T17:49:16.9365091Z refs/heads/main: read/write
+build	Build and push image	2026-12-04T17:49:16.9366063Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:16.9366464Z ##[group]Docker info
+build	Build and push image	2026-12-04T17:49:16.9402368Z [command]/usr/bin/docker version
+build	Build and push image	2026-12-04T17:49:16.9627491Z Client: Docker Engine - Community
+build	Build and push image	2026-12-04T17:49:16.9628044Z  Version:           28.0.4
+build	Build and push image	2026-12-04T17:49:16.9628277Z  API version:       1.48
+build	Build and push image	2026-12-04T17:49:16.9629531Z  Go version:        go1.23.7
+build	Build and push image	2026-12-04T17:49:16.9629757Z  Git commit:        b8034c0
+build	Build and push image	2026-12-04T17:49:16.9630056Z  Built:             Tue Mar 25 15:07:16 2025
+build	Build and push image	2026-12-04T17:49:16.9630309Z  OS/Arch:           linux/amd64
+build	Build and push image	2026-12-04T17:49:16.9630593Z  Context:           default
+build	Build and push image	2026-12-04T17:49:16.9630731Z 
+build	Build and push image	2026-12-04T17:49:16.9630845Z Server: Docker Engine - Community
+build	Build and push image	2026-12-04T17:49:16.9631068Z  Engine:
+build	Build and push image	2026-12-04T17:49:16.9631318Z   Version:          28.0.4
+build	Build and push image	2026-12-04T17:49:16.9631571Z   API version:      1.48 (minimum version 1.24)
+build	Build and push image	2026-12-04T17:49:16.9631883Z   Go version:       go1.23.7
+build	Build and push image	2026-12-04T17:49:16.9632113Z   Git commit:       6430e49
+build	Build and push image	2026-12-04T17:49:16.9632365Z   Built:            Tue Mar 25 15:07:16 2025
+build	Build and push image	2026-12-04T17:49:16.9632662Z   OS/Arch:          linux/amd64
+build	Build and push image	2026-12-04T17:49:16.9632878Z   Experimental:     false
+build	Build and push image	2026-12-04T17:49:16.9633116Z  containerd:
+build	Build and push image	2026-12-04T17:49:16.9633768Z   Version:          v2.4.2
+build	Build and push image	2026-12-04T17:49:16.9635685Z   GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+build	Build and push image	2026-12-04T17:49:16.9635973Z  runc:
+build	Build and push image	2026-12-04T17:49:16.9636191Z   Version:          1.5.3
+build	Build and push image	2026-12-04T17:49:16.9636406Z   GitCommit:        v1.5.3-0-g46365c62
+build	Build and push image	2026-12-04T17:49:16.9636680Z  docker-init:
+build	Build and push image	2026-12-04T17:49:16.9636863Z   Version:          0.19.0
+build	Build and push image	2026-12-04T17:49:16.9637112Z   GitCommit:        de40ad0
+build	Build and push image	2026-12-04T17:49:16.9661456Z [command]/usr/bin/docker info
+build	Build and push image	2026-12-04T17:49:17.0178780Z Client: Docker Engine - Community
+build	Build and push image	2026-12-04T17:49:17.0179360Z  Version:    28.0.4
+build	Build and push image	2026-12-04T17:49:17.0179620Z  Context:    default
+build	Build and push image	2026-12-04T17:49:17.0179918Z  Debug Mode: false
+build	Build and push image	2026-12-04T17:49:17.0180164Z  Plugins:
+build	Build and push image	2026-12-04T17:49:17.0180411Z   buildx: Docker Buildx (Docker Inc.)
+build	Build and push image	2026-12-04T17:49:17.0180708Z     Version:  v0.39.1
+build	Build and push image	2026-12-04T17:49:17.0181023Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+build	Build and push image	2026-12-04T17:49:17.0181383Z   compose: Docker Compose (Docker Inc.)
+build	Build and push image	2026-12-04T17:49:17.0181675Z     Version:  v2.38.2
+build	Build and push image	2026-12-04T17:49:17.0181981Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+build	Build and push image	2026-12-04T17:49:17.0182255Z 
+build	Build and push image	2026-12-04T17:49:17.0182396Z Server:
+build	Build and push image	2026-12-04T17:49:17.0182617Z  Containers: 1
+build	Build and push image	2026-12-04T17:49:17.0182851Z   Running: 1
+build	Build and push image	2026-12-04T17:49:17.0183079Z   Paused: 0
+build	Build and push image	2026-12-04T17:49:17.0183310Z   Stopped: 0
+build	Build and push image	2026-12-04T17:49:17.0183539Z  Images: 7
+build	Build and push image	2026-12-04T17:49:17.0183772Z  Server Version: 28.0.4
+build	Build and push image	2026-12-04T17:49:17.0184033Z  Storage Driver: overlay2
+build	Build and push image	2026-12-04T17:49:17.0185010Z   Backing Filesystem: extfs
+build	Build and push image	2026-12-04T17:49:17.0185487Z   Supports d_type: true
+build	Build and push image	2026-12-04T17:49:17.0185773Z   Using metacopy: false
+build	Build and push image	2026-12-04T17:49:17.0185989Z   Native Overlay Diff: false
+build	Build and push image	2026-12-04T17:49:17.0186186Z   userxattr: false
+build	Build and push image	2026-12-04T17:49:17.0186372Z  Logging Driver: json-file
+build	Build and push image	2026-12-04T17:49:17.0186571Z  Cgroup Driver: systemd
+build	Build and push image	2026-12-04T17:49:17.0186756Z  Cgroup Version: 2
+build	Build and push image	2026-12-04T17:49:17.0186925Z  Plugins:
+build	Build and push image	2026-12-04T17:49:17.0187088Z   Volume: local
+build	Build and push image	2026-12-04T17:49:17.0187229Z   Network: bridge host ipvlan macvlan null overlay
+build	Build and push image	2026-12-04T17:49:17.0187453Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+build	Build and push image	2026-12-04T17:49:17.0187659Z  Swarm: inactive
+build	Build and push image	2026-12-04T17:49:17.0187790Z  Runtimes: io.containerd.runc.v2 runc
+build	Build and push image	2026-12-04T17:49:17.0187944Z  Default Runtime: runc
+build	Build and push image	2026-12-04T17:49:17.0188075Z  Init Binary: docker-init
+build	Build and push image	2026-12-04T17:49:17.0188247Z  containerd version: b7a25261e029d68978bbf290df0a62fc819b3c51
+build	Build and push image	2026-12-04T17:49:17.0188440Z  runc version: v1.5.3-0-g46365c62
+build	Build and push image	2026-12-04T17:49:17.0188595Z  init version: de40ad0
+build	Build and push image	2026-12-04T17:49:17.0188717Z  Security Options:
+build	Build and push image	2026-12-04T17:49:17.0188828Z   apparmor
+build	Build and push image	2026-12-04T17:49:17.0188932Z   seccomp
+build	Build and push image	2026-12-04T17:49:17.0189036Z    Profile: builtin
+build	Build and push image	2026-12-04T17:49:17.0189150Z   cgroupns
+build	Build and push image	2026-12-04T17:49:17.0189266Z  Kernel Version: 7.0.0-1020-azure
+build	Build and push image	2026-12-04T17:49:17.0189414Z  Operating System: Ubuntu 24.04.5 LTS
+build	Build and push image	2026-12-04T17:49:17.0189554Z  OSType: linux
+build	Build and push image	2026-12-04T17:49:17.0189666Z  Architecture: x86_64
+build	Build and push image	2026-12-04T17:49:17.0189783Z  CPUs: 4
+build	Build and push image	2026-12-04T17:49:17.0189890Z  Total Memory: 15.61GiB
+build	Build and push image	2026-12-04T17:49:17.0190012Z  Name: runnervmdxvd2
+build	Build and push image	2026-12-04T17:49:17.0190143Z  ID: f5c8a4f0-e844-4a68-8e0e-aef6d6f4d520
+build	Build and push image	2026-12-04T17:49:17.0190301Z  Docker Root Dir: /var/lib/docker
+build	Build and push image	2026-12-04T17:49:17.0190437Z  Debug Mode: false
+build	Build and push image	2026-12-04T17:49:17.0190556Z  Username: githubactions
+build	Build and push image	2026-12-04T17:49:17.0190681Z  Experimental: false
+build	Build and push image	2026-12-04T17:49:17.0190806Z  Insecure Registries:
+build	Build and push image	2026-12-04T17:49:17.0190997Z   ::1/128
+build	Build and push image	2026-12-04T17:49:17.0191098Z   127.0.0.0/8
+build	Build and push image	2026-12-04T17:49:17.0191212Z  Live Restore Enabled: false
+build	Build and push image	2026-12-04T17:49:17.0191297Z 
+build	Build and push image	2026-12-04T17:49:17.0206440Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:17.0210232Z ##[group]Proxy configuration
+build	Build and push image	2026-12-04T17:49:17.0210550Z No proxy configuration found
+build	Build and push image	2026-12-04T17:49:17.0210986Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:17.0714391Z ##[group]Buildx version
+build	Build and push image	2026-12-04T17:49:17.0729161Z [command]/usr/bin/docker buildx version
+build	Build and push image	2026-12-04T17:49:17.1182498Z github.com/docker/buildx v0.39.1 334b63fe2bb0f0e89a8fd067704a0d113f57ec25
+build	Build and push image	2026-12-04T17:49:17.1221426Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:17.1221770Z ##[group]Builder info
+build	Build and push image	2026-12-04T17:49:17.2005399Z {
+build	Build and push image	2026-12-04T17:49:17.2005611Z   "nodes": [
+build	Build and push image	2026-12-04T17:49:17.2005745Z     {
+build	Build and push image	2026-12-04T17:49:17.2006001Z       "name": "builder-33d3609a-8d54-4aa9-b325-4363a153149d0",
+build	Build and push image	2026-12-04T17:49:17.2006331Z       "endpoint": "unix:///var/run/docker.sock",
+build	Build and push image	2026-12-04T17:49:17.2006588Z       "status": "running",
+build	Build and push image	2026-12-04T17:49:17.2007035Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+build	Build and push image	2026-12-04T17:49:17.2007404Z       "buildkit": "v0.35.1",
+build	Build and push image	2026-12-04T17:49:17.2007621Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/amd64/v4,linux/386",
+build	Build and push image	2026-12-04T17:49:17.2007843Z       "features": {
+build	Build and push image	2026-12-04T17:49:17.2008036Z         "Automatically load images to the Docker Engine image store": true,
+build	Build and push image	2026-12-04T17:49:17.2008244Z         "Cache export": true,
+build	Build and push image	2026-12-04T17:49:17.2008384Z         "Direct push": true,
+build	Build and push image	2026-12-04T17:49:17.2008534Z         "Docker exporter": true,
+build	Build and push image	2026-12-04T17:49:17.2008683Z         "Multi-platform build": true,
+build	Build and push image	2026-12-04T17:49:17.2008831Z         "OCI exporter": true
+build	Build and push image	2026-12-04T17:49:17.2008955Z       },
+build	Build and push image	2026-12-04T17:49:17.2009058Z       "labels": {
+build	Build and push image	2026-12-04T17:49:17.2009207Z         "org.mobyproject.buildkit.worker.executor": "oci",
+build	Build and push image	2026-12-04T17:49:17.2009435Z         "org.mobyproject.buildkit.worker.hostname": "6888c47553d3",
+build	Build and push image	2026-12-04T17:49:17.2010040Z         "org.mobyproject.buildkit.worker.network": "host",
+build	Build and push image	2026-12-04T17:49:17.2010274Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+build	Build and push image	2026-12-04T17:49:17.2010525Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+build	Build and push image	2026-12-04T17:49:17.2010767Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+build	Build and push image	2026-12-04T17:49:17.2011029Z       },
+build	Build and push image	2026-12-04T17:49:17.2011178Z       "gcPolicy": [
+build	Build and push image	2026-12-04T17:49:17.2011364Z         {
+build	Build and push image	2026-12-04T17:49:17.2011519Z           "all": false,
+build	Build and push image	2026-12-04T17:49:17.2011719Z           "filter": [
+build	Build and push image	2026-12-04T17:49:17.2012013Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+build	Build and push image	2026-12-04T17:49:17.2012353Z           ],
+build	Build and push image	2026-12-04T17:49:17.2012522Z           "keepDuration": "48h0m0s",
+build	Build and push image	2026-12-04T17:49:17.2012706Z           "maxUsedSpace": "488.3MiB"
+build	Build and push image	2026-12-04T17:49:17.2012854Z         },
+build	Build and push image	2026-12-04T17:49:17.2012953Z         {
+build	Build and push image	2026-12-04T17:49:17.2013066Z           "all": false,
+build	Build and push image	2026-12-04T17:49:17.2013211Z           "keepDuration": "1440h0m0s",
+build	Build and push image	2026-12-04T17:49:17.2013370Z           "reservedSpace": "9.313GiB",
+build	Build and push image	2026-12-04T17:49:17.2013531Z           "maxUsedSpace": "93.13GiB",
+build	Build and push image	2026-12-04T17:49:17.2013674Z           "minFreeSpace": "27.01GiB"
+build	Build and push image	2026-12-04T17:49:17.2013827Z         },
+build	Build and push image	2026-12-04T17:49:17.2013927Z         {
+build	Build and push image	2026-12-04T17:49:17.2014029Z           "all": false,
+build	Build and push image	2026-12-04T17:49:17.2014165Z           "reservedSpace": "9.313GiB",
+build	Build and push image	2026-12-04T17:49:17.2014322Z           "maxUsedSpace": "93.13GiB",
+build	Build and push image	2026-12-04T17:49:17.2014464Z           "minFreeSpace": "27.01GiB"
+build	Build and push image	2026-12-04T17:49:17.2014614Z         },
+build	Build and push image	2026-12-04T17:49:17.2014712Z         {
+build	Build and push image	2026-12-04T17:49:17.2014814Z           "all": true,
+build	Build and push image	2026-12-04T17:49:17.2014958Z           "reservedSpace": "9.313GiB",
+build	Build and push image	2026-12-04T17:49:17.2015112Z           "maxUsedSpace": "93.13GiB",
+build	Build and push image	2026-12-04T17:49:17.2016109Z           "minFreeSpace": "27.01GiB"
+build	Build and push image	2026-12-04T17:49:17.2016346Z         }
+build	Build and push image	2026-12-04T17:49:17.2016500Z       ]
+build	Build and push image	2026-12-04T17:49:17.2016763Z     }
+build	Build and push image	2026-12-04T17:49:17.2016927Z   ],
+build	Build and push image	2026-12-04T17:49:17.2017110Z   "name": "builder-33d3609a-8d54-4aa9-b325-4363a153149d",
+build	Build and push image	2026-12-04T17:49:17.2017318Z   "driver": "docker-container",
+build	Build and push image	2026-12-04T17:49:17.2017469Z   "lastActivity": "2026-12-04T17:49:15.000Z"
+build	Build and push image	2026-12-04T17:49:17.2017612Z }
+build	Build and push image	2026-12-04T17:49:17.2018020Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:17.2557775Z [command]/usr/bin/docker buildx build --build-arg APP_VERSION=1.0.0 --file ./Dockerfile --iidfile /home/runner/work/_temp/docker-actions-toolkit-qGYPwJ/build-iidfile-3358b27d74.txt --label org.opencontainers.image.revision=e49d979433bf7f1e09e3d2438f7946219edfd9fa --label lab.build.workflow=build-trusted.yml --label lab.build.run-id=47391052556 --label lab.build.run-attempt=1 --platform linux/amd64 --attest type=provenance,disabled=true --attest type=sbom,disabled=true --tag ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47391052556-1 --metadata-file /home/runner/work/_temp/docker-actions-toolkit-qGYPwJ/build-metadata-0c80ccfeeb.json --push .
+build	Build and push image	2026-12-04T17:49:17.5130166Z #0 building with "builder-33d3609a-8d54-4aa9-b325-4363a153149d" instance using docker-container driver
+build	Build and push image	2026-12-04T17:49:17.5130660Z 
+build	Build and push image	2026-12-04T17:49:17.5130771Z #1 [internal] load build definition from Dockerfile
+build	Build and push image	2026-12-04T17:49:17.5131044Z #1 transferring dockerfile: 605B done
+build	Build and push image	2026-12-04T17:49:17.5131272Z #1 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:17.5131371Z 
+build	Build and push image	2026-12-04T17:49:17.5131504Z #2 [auth] library/python:pull token for registry-1.docker.io
+build	Build and push image	2026-12-04T17:49:17.6638779Z #2 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:17.6638985Z 
+build	Build and push image	2026-12-04T17:49:17.6639425Z #3 [internal] load metadata for docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+build	Build and push image	2026-12-04T17:49:17.9355350Z #3 DONE 0.6s
+build	Build and push image	2026-12-04T17:49:18.1105865Z 
+build	Build and push image	2026-12-04T17:49:18.1106283Z #4 [internal] load .dockerignore
+build	Build and push image	2026-12-04T17:49:18.1106595Z #4 transferring context: 89B done
+build	Build and push image	2026-12-04T17:49:18.1106845Z #4 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:18.1106946Z 
+build	Build and push image	2026-12-04T17:49:18.1107499Z #5 [internal] load build context
+build	Build and push image	2026-12-04T17:49:18.1107871Z #5 transferring context: 1.58kB done
+build	Build and push image	2026-12-04T17:49:18.1108088Z #5 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:18.1108186Z 
+build	Build and push image	2026-12-04T17:49:18.1108514Z #6 [1/3] FROM docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+build	Build and push image	2026-12-04T17:49:18.1109912Z #6 resolve docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7 done
+build	Build and push image	2026-12-04T17:49:18.1110542Z #6 sha256:b83fa8e4dee39a3198704bc54184a177c88e40a821cb24d55437776d8cfdf85a 249B / 249B 0.1s done
+build	Build and push image	2026-12-04T17:49:18.1111018Z #6 sha256:99500e0cbdb98ad73639044dd5113029e40bdab38b4ea5fe594532bb79cbe57f 0B / 12.33MB 0.2s
+build	Build and push image	2026-12-04T17:49:18.2201458Z #6 sha256:99500e0cbdb98ad73639044dd5113029e40bdab38b4ea5fe594532bb79cbe57f 12.33MB / 12.33MB 0.3s done
+build	Build and push image	2026-12-04T17:49:18.2202230Z #6 sha256:dcf23796d1e8ae9b05eee16765fcf83722d2c0fdda9a27d09d25610a7ed9a0a0 0B / 1.29MB 0.2s
+build	Build and push image	2026-12-04T17:49:18.2202837Z #6 sha256:5b4d6ff92fc4e14e911b7753c954fac965d48c40fe1075758d284148ccace970 0B / 29.78MB 0.2s
+build	Build and push image	2026-12-04T17:49:18.4133128Z #6 sha256:dcf23796d1e8ae9b05eee16765fcf83722d2c0fdda9a27d09d25610a7ed9a0a0 1.29MB / 1.29MB 0.3s done
+build	Build and push image	2026-12-04T17:49:18.4136388Z #6 sha256:5b4d6ff92fc4e14e911b7753c954fac965d48c40fe1075758d284148ccace970 29.78MB / 29.78MB 0.5s
+build	Build and push image	2026-12-04T17:49:18.5918481Z #6 sha256:5b4d6ff92fc4e14e911b7753c954fac965d48c40fe1075758d284148ccace970 29.78MB / 29.78MB 0.5s done
+build	Build and push image	2026-12-04T17:49:18.5919169Z #6 extracting sha256:5b4d6ff92fc4e14e911b7753c954fac965d48c40fe1075758d284148ccace970
+build	Build and push image	2026-12-04T17:49:18.8891961Z #6 extracting sha256:5b4d6ff92fc4e14e911b7753c954fac965d48c40fe1075758d284148ccace970 0.4s done
+build	Build and push image	2026-12-04T17:49:18.8892369Z #6 DONE 0.9s
+build	Build and push image	2026-12-04T17:49:19.0898474Z 
+build	Build and push image	2026-12-04T17:49:19.0899366Z #6 [1/3] FROM docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+build	Build and push image	2026-12-04T17:49:19.0900061Z #6 extracting sha256:dcf23796d1e8ae9b05eee16765fcf83722d2c0fdda9a27d09d25610a7ed9a0a0 0.1s done
+build	Build and push image	2026-12-04T17:49:19.0900661Z #6 extracting sha256:99500e0cbdb98ad73639044dd5113029e40bdab38b4ea5fe594532bb79cbe57f
+build	Build and push image	2026-12-04T17:49:19.1798291Z #6 extracting sha256:99500e0cbdb98ad73639044dd5113029e40bdab38b4ea5fe594532bb79cbe57f 0.2s done
+build	Build and push image	2026-12-04T17:49:19.1798736Z #6 DONE 1.2s
+build	Build and push image	2026-12-04T17:49:19.3335053Z 
+build	Build and push image	2026-12-04T17:49:19.3335712Z #6 [1/3] FROM docker.io/library/python:3.14.5-slim@sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7
+build	Build and push image	2026-12-04T17:49:19.3336379Z #6 extracting sha256:b83fa8e4dee39a3198704bc54184a177c88e40a821cb24d55437776d8cfdf85a done
+build	Build and push image	2026-12-04T17:49:19.3336757Z #6 DONE 1.2s
+build	Build and push image	2026-12-04T17:49:19.3336862Z 
+build	Build and push image	2026-12-04T17:49:19.3336925Z #7 [2/3] WORKDIR /app
+build	Build and push image	2026-12-04T17:49:20.0096428Z #7 DONE 0.8s
+build	Build and push image	2026-12-04T17:49:20.1964019Z 
+build	Build and push image	2026-12-04T17:49:20.1965099Z #8 [3/3] COPY app/main.py /app/main.py
+build	Build and push image	2026-12-04T17:49:20.1965556Z #8 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:20.1965656Z 
+build	Build and push image	2026-12-04T17:49:20.1965886Z #9 [auth] yusufcan65/container-trust-verification-lab:pull,push token for ghcr.io
+build	Build and push image	2026-12-04T17:49:20.3468701Z #9 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:20.3468938Z 
+build	Build and push image	2026-12-04T17:49:20.3469022Z #10 exporting to image
+build	Build and push image	2026-12-04T17:49:20.3469196Z #10 exporting layers 0.0s done
+build	Build and push image	2026-12-04T17:49:20.3469474Z #10 exporting manifest sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436 done
+build	Build and push image	2026-12-04T17:49:20.3469864Z #10 exporting config sha256:e1d276eea67ac313ad2abcb319dec6f93934ef77758995ac8db389aaf775b1af done
+build	Build and push image	2026-12-04T17:49:20.3470123Z #10 pushing layers
+build	Build and push image	2026-12-04T17:49:22.3623712Z #10 pushing layers 2.3s done
+build	Build and push image	2026-12-04T17:49:22.3624584Z #10 pushing manifest for ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47391052556-1@sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Build and push image	2026-12-04T17:49:23.0719458Z #10 pushing manifest for ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47391052556-1@sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436 0.7s done
+build	Build and push image	2026-12-04T17:49:23.0722372Z #10 DONE 3.1s
+build	Build and push image	2026-12-04T17:49:23.0861224Z 
+build	Build and push image	2026-12-04T17:49:23.0861433Z #11 resolving provenance for metadata file
+build	Build and push image	2026-12-04T17:49:23.0861707Z #11 DONE 0.0s
+build	Build and push image	2026-12-04T17:49:23.0956898Z ##[group]ImageID
+build	Build and push image	2026-12-04T17:49:23.0957151Z sha256:e1d276eea67ac313ad2abcb319dec6f93934ef77758995ac8db389aaf775b1af
+build	Build and push image	2026-12-04T17:49:23.0957741Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:23.0958056Z ##[group]Digest
+build	Build and push image	2026-12-04T17:49:23.0958331Z sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Build and push image	2026-12-04T17:49:23.0958752Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:23.0958948Z ##[group]Metadata
+build	Build and push image	2026-12-04T17:49:23.0963359Z ::stop-commands::***
+build	Build and push image	2026-12-04T17:49:23.0963500Z {
+build	Build and push image	2026-12-04T17:49:23.0963624Z   "buildx.build.provenance": {
+build	Build and push image	2026-12-04T17:49:23.0963773Z     "builder": {
+build	Build and push image	2026-12-04T17:49:23.0963887Z       "id": ""
+build	Build and push image	2026-12-04T17:49:23.0963993Z     },
+build	Build and push image	2026-12-04T17:49:23.0964211Z     "buildType": "https://mobyproject.org/buildkit@v1",
+build	Build and push image	2026-12-04T17:49:23.0964394Z     "materials": [
+build	Build and push image	2026-12-04T17:49:23.0964506Z       {
+build	Build and push image	2026-12-04T17:49:23.0964873Z         "uri": "pkg:docker/python@3.14.5-slim?digest=sha256:7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7&platform=linux%2Famd64",
+build	Build and push image	2026-12-04T17:49:23.0965388Z         "digest": {
+build	Build and push image	2026-12-04T17:49:23.0965728Z           "sha256": "7d8de339aa8619f9b25e7d474d687ae4f6ef9704adad90a136af0f485adeccb7"
+build	Build and push image	2026-12-04T17:49:23.0966077Z         }
+build	Build and push image	2026-12-04T17:49:23.0966232Z       }
+build	Build and push image	2026-12-04T17:49:23.0966382Z     ],
+build	Build and push image	2026-12-04T17:49:23.0966568Z     "invocation": {
+build	Build and push image	2026-12-04T17:49:23.0966708Z       "configSource": {
+build	Build and push image	2026-12-04T17:49:23.0966844Z         "entryPoint": "Dockerfile"
+build	Build and push image	2026-12-04T17:49:23.0966988Z       },
+build	Build and push image	2026-12-04T17:49:23.0967096Z       "parameters": {
+build	Build and push image	2026-12-04T17:49:23.0967229Z         "frontend": "dockerfile.v0",
+build	Build and push image	2026-12-04T17:49:23.0967372Z         "args": {
+build	Build and push image	2026-12-04T17:49:23.0967501Z           "build-arg:APP_VERSION": "1.0.0",
+build	Build and push image	2026-12-04T17:49:23.0967669Z           "label:lab.build.run-attempt": "1",
+build	Build and push image	2026-12-04T17:49:23.0967857Z           "label:lab.build.run-id": "47391052556",
+build	Build and push image	2026-12-04T17:49:23.0968060Z           "label:lab.build.workflow": "build-trusted.yml",
+build	Build and push image	2026-12-04T17:49:23.0968347Z           "label:org.opencontainers.image.revision": "e49d979433bf7f1e09e3d2438f7946219edfd9fa"
+build	Build and push image	2026-12-04T17:49:23.0968600Z         },
+build	Build and push image	2026-12-04T17:49:23.0968707Z         "locals": [
+build	Build and push image	2026-12-04T17:49:23.0968819Z           {
+build	Build and push image	2026-12-04T17:49:23.0968934Z             "name": "context"
+build	Build and push image	2026-12-04T17:49:23.0969063Z           },
+build	Build and push image	2026-12-04T17:49:23.0969166Z           {
+build	Build and push image	2026-12-04T17:49:23.0969277Z             "name": "dockerfile"
+build	Build and push image	2026-12-04T17:49:23.0969408Z           }
+build	Build and push image	2026-12-04T17:49:23.0969508Z         ],
+build	Build and push image	2026-12-04T17:49:23.0969609Z         "root": {
+build	Build and push image	2026-12-04T17:49:23.0969732Z           "configSource": {
+build	Build and push image	2026-12-04T17:49:23.0969886Z             "path": "Dockerfile"
+build	Build and push image	2026-12-04T17:49:23.0970018Z           },
+build	Build and push image	2026-12-04T17:49:23.0970126Z           "request": {
+build	Build and push image	2026-12-04T17:49:23.0970261Z             "args": {
+build	Build and push image	2026-12-04T17:49:23.0970415Z               "build-arg:APP_VERSION": "1.0.0",
+build	Build and push image	2026-12-04T17:49:23.0970620Z               "label:lab.build.run-attempt": "1",
+build	Build and push image	2026-12-04T17:49:23.0970817Z               "label:lab.build.run-id": "47391052556",
+build	Build and push image	2026-12-04T17:49:23.0971014Z               "label:lab.build.workflow": "build-trusted.yml",
+build	Build and push image	2026-12-04T17:49:23.0971305Z               "label:org.opencontainers.image.revision": "e49d979433bf7f1e09e3d2438f7946219edfd9fa",
+build	Build and push image	2026-12-04T17:49:23.0971592Z               "vcs:localdir:context": ".",
+build	Build and push image	2026-12-04T17:49:23.0971767Z               "vcs:localdir:dockerfile": ".",
+build	Build and push image	2026-12-04T17:49:23.0971961Z               "vcs:revision": "e49d979433bf7f1e09e3d2438f7946219edfd9fa",
+build	Build and push image	2026-12-04T17:49:23.0972252Z               "vcs:source": "https://github.com/yusufcan65/container-trust-verification-lab"
+build	Build and push image	2026-12-04T17:49:23.0972492Z             }
+build	Build and push image	2026-12-04T17:49:23.0972597Z           }
+build	Build and push image	2026-12-04T17:49:23.0972713Z         },
+build	Build and push image	2026-12-04T17:49:23.0972832Z         "compatibilityVersion": 30
+build	Build and push image	2026-12-04T17:49:23.0972988Z       },
+build	Build and push image	2026-12-04T17:49:23.0973364Z       "environment": {
+build	Build and push image	2026-12-04T17:49:23.0973613Z         "dockerfileVersion": "1.29.0",
+build	Build and push image	2026-12-04T17:49:23.0973770Z         "github_actor": "yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.0973952Z         "github_actor_id": "100339851",
+build	Build and push image	2026-12-04T17:49:23.0984127Z         "github_event_name": "workflow_dispatch",
+build	Build and push image	2026-12-04T17:49:23.0984415Z         "github_event_payload": {
+build	Build and push image	2026-12-04T17:49:23.0984646Z           "inputs": {
+build	Build and push image	2026-12-04T17:49:23.0984839Z             "app_version": "1.0.0"
+build	Build and push image	2026-12-04T17:49:23.0984978Z           },
+build	Build and push image	2026-12-04T17:49:23.0985117Z           "ref": "refs/heads/main",
+build	Build and push image	2026-12-04T17:49:23.0985595Z           "repository": {
+build	Build and push image	2026-12-04T17:49:23.0985750Z             "allow_forking": true,
+build	Build and push image	2026-12-04T17:49:23.0986104Z             "archive_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/{archive_format}{/ref}",
+build	Build and push image	2026-12-04T17:49:23.0986470Z             "archived": false,
+build	Build and push image	2026-12-04T17:49:23.0986781Z             "assignees_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/assignees{/user}",
+build	Build and push image	2026-12-04T17:49:23.0987253Z             "blobs_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/git/blobs{/sha}",
+build	Build and push image	2026-12-04T17:49:23.0987680Z             "branches_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/branches{/branch}",
+build	Build and push image	2026-12-04T17:49:23.0988075Z             "clone_url": "https://github.com/yusufcan65/container-trust-verification-lab.git",
+build	Build and push image	2026-12-04T17:49:23.0988513Z             "collaborators_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/collaborators{/collaborator}",
+build	Build and push image	2026-12-04T17:49:23.0988995Z             "comments_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/comments{/number}",
+build	Build and push image	2026-12-04T17:49:23.0989435Z             "commits_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/commits{/sha}",
+build	Build and push image	2026-12-04T17:49:23.0989865Z             "compare_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/compare/{base}...{head}",
+build	Build and push image	2026-12-04T17:49:23.0990332Z             "contents_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/contents/{+path}",
+build	Build and push image	2026-12-04T17:49:23.0990784Z             "contributors_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/contributors",
+build	Build and push image	2026-12-04T17:49:23.0991097Z             "created_at": "2026-12-04T14:09:25Z",
+build	Build and push image	2026-12-04T17:49:23.0991284Z             "default_branch": "main",
+build	Build and push image	2026-12-04T17:49:23.0991581Z             "deployments_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/deployments",
+build	Build and push image	2026-12-04T17:49:23.0992120Z             "description": "Experimental evaluation of container image signature, signer identity, and SLSA provenance verification against software supply chain attacks.",
+build	Build and push image	2026-12-04T17:49:23.0992521Z             "disabled": false,
+build	Build and push image	2026-12-04T17:49:23.0992799Z             "downloads_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/downloads",
+build	Build and push image	2026-12-04T17:49:23.0993205Z             "events_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/events",
+build	Build and push image	2026-12-04T17:49:23.0993488Z             "fork": false,
+build	Build and push image	2026-12-04T17:49:23.0993635Z             "forks": 0,
+build	Build and push image	2026-12-04T17:49:23.0993769Z             "forks_count": 0,
+build	Build and push image	2026-12-04T17:49:23.0994030Z             "forks_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/forks",
+build	Build and push image	2026-12-04T17:49:23.0994354Z             "full_name": "yusufcan65/container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.0994722Z             "git_commits_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/git/commits{/sha}",
+build	Build and push image	2026-12-04T17:49:23.0995158Z             "git_refs_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/git/refs{/sha}",
+build	Build and push image	2026-12-04T17:49:23.0995811Z             "git_tags_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/git/tags{/sha}",
+build	Build and push image	2026-12-04T17:49:23.0996441Z             "git_url": "git://github.com/yusufcan65/container-trust-verification-lab.git",
+build	Build and push image	2026-12-04T17:49:23.0996697Z             "has_discussions": false,
+build	Build and push image	2026-12-04T17:49:23.0996862Z             "has_downloads": false,
+build	Build and push image	2026-12-04T17:49:23.0997016Z             "has_issues": true,
+build	Build and push image	2026-12-04T17:49:23.0997176Z             "has_pages": false,
+build	Build and push image	2026-12-04T17:49:23.0997318Z             "has_projects": true,
+build	Build and push image	2026-12-04T17:49:23.0997484Z             "has_pull_requests": true,
+build	Build and push image	2026-12-04T17:49:23.0997648Z             "has_wiki": true,
+build	Build and push image	2026-12-04T17:49:23.0997786Z             "homepage": null,
+build	Build and push image	2026-12-04T17:49:23.0998048Z             "hooks_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/hooks",
+build	Build and push image	2026-12-04T17:49:23.0998405Z             "html_url": "https://github.com/yusufcan65/container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.0998648Z             "id": 1483585338,
+build	Build and push image	2026-12-04T17:49:23.0998800Z             "is_template": false,
+build	Build and push image	2026-12-04T17:49:23.0999127Z             "issue_comment_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/issues/comments{/number}",
+build	Build and push image	2026-12-04T17:49:23.0999618Z             "issue_events_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/issues/events{/number}",
+build	Build and push image	2026-12-04T17:49:23.1000082Z             "issues_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/issues{/number}",
+build	Build and push image	2026-12-04T17:49:23.1000508Z             "keys_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/keys{/key_id}",
+build	Build and push image	2026-12-04T17:49:23.1000916Z             "labels_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/labels{/name}",
+build	Build and push image	2026-12-04T17:49:23.1001207Z             "language": "Python",
+build	Build and push image	2026-12-04T17:49:23.1001486Z             "languages_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/languages",
+build	Build and push image	2026-12-04T17:49:23.1001788Z             "license": null,
+build	Build and push image	2026-12-04T17:49:23.1002061Z             "merges_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/merges",
+build	Build and push image	2026-12-04T17:49:23.1002479Z             "milestones_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/milestones{/number}",
+build	Build and push image	2026-12-04T17:49:23.1002787Z             "mirror_url": null,
+build	Build and push image	2026-12-04T17:49:23.1002974Z             "name": "container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.1003175Z             "node_id": "R_kgDOWG23Og",
+build	Build and push image	2026-12-04T17:49:23.1003532Z             "notifications_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/notifications{?since,all,participating}",
+build	Build and push image	2026-12-04T17:49:23.1003906Z             "open_issues": 0,
+build	Build and push image	2026-12-04T17:49:23.1004049Z             "open_issues_count": 0,
+build	Build and push image	2026-12-04T17:49:23.1004208Z             "owner": {
+build	Build and push image	2026-12-04T17:49:23.1004420Z               "avatar_url": "https://avatars.githubusercontent.com/u/100339851?v=4",
+build	Build and push image	2026-12-04T17:49:23.1004723Z               "events_url": "https://api.github.com/users/yusufcan65/events{/privacy}",
+build	Build and push image	2026-12-04T17:49:23.1005039Z               "followers_url": "https://api.github.com/users/yusufcan65/followers",
+build	Build and push image	2026-12-04T17:49:23.1005480Z               "following_url": "https://api.github.com/users/yusufcan65/following{/other_user}",
+build	Build and push image	2026-12-04T17:49:23.1005784Z               "gists_url": "https://api.github.com/users/yusufcan65/gists{/gist_id}",
+build	Build and push image	2026-12-04T17:49:23.1005998Z               "gravatar_id": "",
+build	Build and push image	2026-12-04T17:49:23.1006185Z               "html_url": "https://github.com/yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1006384Z               "id": 100339851,
+build	Build and push image	2026-12-04T17:49:23.1006543Z               "login": "yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1006712Z               "node_id": "U_kgDOBfsQiw",
+build	Build and push image	2026-12-04T17:49:23.1006964Z               "organizations_url": "https://api.github.com/users/yusufcan65/orgs",
+build	Build and push image	2026-12-04T17:49:23.1007255Z               "received_events_url": "https://api.github.com/users/yusufcan65/received_events",
+build	Build and push image	2026-12-04T17:49:23.1007640Z               "repos_url": "https://api.github.com/users/yusufcan65/repos",
+build	Build and push image	2026-12-04T17:49:23.1007941Z               "site_admin": false,
+build	Build and push image	2026-12-04T17:49:23.1008166Z               "starred_url": "https://api.github.com/users/yusufcan65/starred{/owner}{/repo}",
+build	Build and push image	2026-12-04T17:49:23.1008485Z               "subscriptions_url": "https://api.github.com/users/yusufcan65/subscriptions",
+build	Build and push image	2026-12-04T17:49:23.1008709Z               "type": "User",
+build	Build and push image	2026-12-04T17:49:23.1008878Z               "url": "https://api.github.com/users/yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1009066Z               "user_view_type": "public"
+build	Build and push image	2026-12-04T17:49:23.1009229Z             },
+build	Build and push image	2026-12-04T17:49:23.1009347Z             "private": false,
+build	Build and push image	2026-12-04T17:49:23.1009500Z             "pull_request_creation_policy": "all",
+build	Build and push image	2026-12-04T17:49:23.1009851Z             "pulls_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/pulls{/number}",
+build	Build and push image	2026-12-04T17:49:23.1010331Z             "pushed_at": "2026-12-04T17:48:28Z",
+build	Build and push image	2026-12-04T17:49:23.1010786Z             "releases_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/releases{/id}",
+build	Build and push image	2026-12-04T17:49:23.1011168Z             "size": 14,
+build	Build and push image	2026-12-04T17:49:23.1011371Z             "ssh_url": "git@github.com:yusufcan65/container-trust-verification-lab.git",
+build	Build and push image	2026-12-04T17:49:23.1011598Z             "stargazers_count": 0,
+build	Build and push image	2026-12-04T17:49:23.1011864Z             "stargazers_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/stargazers",
+build	Build and push image	2026-12-04T17:49:23.1012268Z             "statuses_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/statuses/{sha}",
+build	Build and push image	2026-12-04T17:49:23.1012669Z             "subscribers_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/subscribers",
+build	Build and push image	2026-12-04T17:49:23.1013077Z             "subscription_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/subscription",
+build	Build and push image	2026-12-04T17:49:23.1013431Z             "svn_url": "https://github.com/yusufcan65/container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.1013758Z             "tags_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/tags",
+build	Build and push image	2026-12-04T17:49:23.1014113Z             "teams_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/teams",
+build	Build and push image	2026-12-04T17:49:23.1014366Z             "topics": [],
+build	Build and push image	2026-12-04T17:49:23.1014616Z             "trees_url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab/git/trees{/sha}",
+build	Build and push image	2026-12-04T17:49:23.1014898Z             "updated_at": "2026-12-04T15:02:34Z",
+build	Build and push image	2026-12-04T17:49:23.1015140Z             "url": "https://api.github.com/repos/yusufcan65/container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.1016350Z             "visibility": "public",
+build	Build and push image	2026-12-04T17:49:23.1016503Z             "watchers": 0,
+build	Build and push image	2026-12-04T17:49:23.1016650Z             "watchers_count": 0,
+build	Build and push image	2026-12-04T17:49:23.1016817Z             "web_commit_signoff_required": false
+build	Build and push image	2026-12-04T17:49:23.1016994Z           },
+build	Build and push image	2026-12-04T17:49:23.1017111Z           "sender": {
+build	Build and push image	2026-12-04T17:49:23.1017305Z             "avatar_url": "https://avatars.githubusercontent.com/u/100339851?v=4",
+build	Build and push image	2026-12-04T17:49:23.1017583Z             "events_url": "https://api.github.com/users/yusufcan65/events{/privacy}",
+build	Build and push image	2026-12-04T17:49:23.1017857Z             "followers_url": "https://api.github.com/users/yusufcan65/followers",
+build	Build and push image	2026-12-04T17:49:23.1018141Z             "following_url": "https://api.github.com/users/yusufcan65/following{/other_user}",
+build	Build and push image	2026-12-04T17:49:23.1018427Z             "gists_url": "https://api.github.com/users/yusufcan65/gists{/gist_id}",
+build	Build and push image	2026-12-04T17:49:23.1018640Z             "gravatar_id": "",
+build	Build and push image	2026-12-04T17:49:23.1018802Z             "html_url": "https://github.com/yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1018969Z             "id": 100339851,
+build	Build and push image	2026-12-04T17:49:23.1019105Z             "login": "yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1019253Z             "node_id": "U_kgDOBfsQiw",
+build	Build and push image	2026-12-04T17:49:23.1019456Z             "organizations_url": "https://api.github.com/users/yusufcan65/orgs",
+build	Build and push image	2026-12-04T17:49:23.1019980Z             "received_events_url": "https://api.github.com/users/yusufcan65/received_events",
+build	Build and push image	2026-12-04T17:49:23.1020255Z             "repos_url": "https://api.github.com/users/yusufcan65/repos",
+build	Build and push image	2026-12-04T17:49:23.1020452Z             "site_admin": false,
+build	Build and push image	2026-12-04T17:49:23.1020664Z             "starred_url": "https://api.github.com/users/yusufcan65/starred{/owner}{/repo}",
+build	Build and push image	2026-12-04T17:49:23.1020958Z             "subscriptions_url": "https://api.github.com/users/yusufcan65/subscriptions",
+build	Build and push image	2026-12-04T17:49:23.1021177Z             "type": "User",
+build	Build and push image	2026-12-04T17:49:23.1021346Z             "url": "https://api.github.com/users/yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1021527Z             "user_view_type": "public"
+build	Build and push image	2026-12-04T17:49:23.1021669Z           },
+build	Build and push image	2026-12-04T17:49:23.1021811Z           "workflow": ".github/workflows/build-trusted.yml"
+build	Build and push image	2026-12-04T17:49:23.1021981Z         },
+build	Build and push image	2026-12-04T17:49:23.1022096Z         "github_job": "build",
+build	Build and push image	2026-12-04T17:49:23.1022248Z         "github_ref": "refs/heads/main",
+build	Build and push image	2026-12-04T17:49:23.1022403Z         "github_ref_name": "main",
+build	Build and push image	2026-12-04T17:49:23.1022547Z         "github_ref_protected": "false",
+build	Build and push image	2026-12-04T17:49:23.1022704Z         "github_ref_type": "branch",
+build	Build and push image	2026-12-04T17:49:23.1022907Z         "github_repository": "yusufcan65/container-trust-verification-lab",
+build	Build and push image	2026-12-04T17:49:23.1023124Z         "github_repository_id": "1483585338",
+build	Build and push image	2026-12-04T17:49:23.1023293Z         "github_repository_owner": "yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1023468Z         "github_repository_owner_id": "100339851",
+build	Build and push image	2026-12-04T17:49:23.1023628Z         "github_run_attempt": "1",
+build	Build and push image	2026-12-04T17:49:23.1023774Z         "github_run_id": "47391052556",
+build	Build and push image	2026-12-04T17:49:23.1023921Z         "github_run_number": "4",
+build	Build and push image	2026-12-04T17:49:23.1024063Z         "github_runner_arch": "X64",
+build	Build and push image	2026-12-04T17:49:23.1024233Z         "github_runner_environment": "github-hosted",
+build	Build and push image	2026-12-04T17:49:23.1024407Z         "github_runner_image_os": "ubuntu24",
+build	Build and push image	2026-12-04T17:49:23.1024591Z         "github_runner_image_version": "20261129.29.1",
+build	Build and push image	2026-12-04T17:49:23.1024777Z         "github_runner_name": "GitHub Actions 1000000031",
+build	Build and push image	2026-12-04T17:49:23.1024948Z         "github_runner_os": "Linux",
+build	Build and push image	2026-12-04T17:49:23.1025154Z         "github_runner_tracking_id": "github_f21aaa41-7a81-40b0-94d9-69c2e0ec4e9d",
+build	Build and push image	2026-12-04T17:49:23.1025561Z         "github_server_url": "https://github.com",
+build	Build and push image	2026-12-04T17:49:23.1025735Z         "github_triggering_actor": "yusufcan65",
+build	Build and push image	2026-12-04T17:49:23.1025906Z         "github_workflow": "Trusted Image Build",
+build	Build and push image	2026-12-04T17:49:23.1026226Z         "github_workflow_ref": "yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main",
+build	Build and push image	2026-12-04T17:49:23.1026577Z         "github_workflow_sha": "e49d979433bf7f1e09e3d2438f7946219edfd9fa",
+build	Build and push image	2026-12-04T17:49:23.1026780Z         "platform": "linux/amd64"
+build	Build and push image	2026-12-04T17:49:23.1026915Z       }
+build	Build and push image	2026-12-04T17:49:23.1027015Z     }
+build	Build and push image	2026-12-04T17:49:23.1027122Z   },
+build	Build and push image	2026-12-04T17:49:23.1027427Z   "buildx.build.ref": "builder-33d3609a-8d54-4aa9-b325-4363a153149d/builder-33d3609a-8d54-4aa9-b325-4363a153149d0/0dzs0nobna2w7rlpt7pt9pcwi",
+build	Build and push image	2026-12-04T17:49:23.1027902Z   "containerimage.config.digest": "sha256:e1d276eea67ac313ad2abcb319dec6f93934ef77758995ac8db389aaf775b1af",
+build	Build and push image	2026-12-04T17:49:23.1028193Z   "containerimage.descriptor": {
+build	Build and push image	2026-12-04T17:49:23.1028385Z     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+build	Build and push image	2026-12-04T17:49:23.1028656Z     "digest": "sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436",
+build	Build and push image	2026-12-04T17:49:23.1028886Z     "size": 1430,
+build	Build and push image	2026-12-04T17:49:23.1029001Z     "platform": {
+build	Build and push image	2026-12-04T17:49:23.1029120Z       "architecture": "amd64",
+build	Build and push image	2026-12-04T17:49:23.1029254Z       "os": "linux"
+build	Build and push image	2026-12-04T17:49:23.1029363Z     }
+build	Build and push image	2026-12-04T17:49:23.1029461Z   },
+build	Build and push image	2026-12-04T17:49:23.1029675Z   "containerimage.digest": "sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436",
+build	Build and push image	2026-12-04T17:49:23.1030141Z   "image.name": "ghcr.io/yusufcan65/container-trust-verification-lab:trusted-47391052556-1"
+build	Build and push image	2026-12-04T17:49:23.1030476Z }
+build	Build and push image	2026-12-04T17:49:23.1030818Z ::***::
+build	Build and push image	2026-12-04T17:49:23.1031035Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:23.1031232Z ##[group]Reference
+build	Build and push image	2026-12-04T17:49:23.1031509Z builder-33d3609a-8d54-4aa9-b325-4363a153149d/builder-33d3609a-8d54-4aa9-b325-4363a153149d0/0dzs0nobna2w7rlpt7pt9pcwi
+build	Build and push image	2026-12-04T17:49:23.1032124Z ##[endgroup]
+build	Build and push image	2026-12-04T17:49:23.1032442Z ##[group]Check build summary support
+build	Build and push image	2026-12-04T17:49:23.1032811Z Build summary supported!
+build	Build and push image	2026-12-04T17:49:23.1033131Z ##[endgroup]
+build	Generate signed build provenance	´╗┐2026-12-04T17:49:23.1132686Z ##[group]Run actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
+build	Generate signed build provenance	2026-12-04T17:49:23.1132896Z with:
+build	Generate signed build provenance	2026-12-04T17:49:23.1133078Z   subject-name: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Generate signed build provenance	2026-12-04T17:49:23.1133379Z   subject-digest: sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Generate signed build provenance	2026-12-04T17:49:23.1133683Z   push-to-registry: true
+build	Generate signed build provenance	2026-12-04T17:49:23.1133867Z   create-storage-record: false
+build	Generate signed build provenance	2026-12-04T17:49:23.1134011Z   show-summary: true
+build	Generate signed build provenance	2026-12-04T17:49:23.1135453Z   github-token: ***
+build	Generate signed build provenance	2026-12-04T17:49:23.1135575Z env:
+build	Generate signed build provenance	2026-12-04T17:49:23.1135734Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Generate signed build provenance	2026-12-04T17:49:23.1135931Z ##[endgroup]
+build	Generate signed build provenance	2026-12-04T17:49:23.2228315Z Attestation type: Build Provenance
+build	Generate signed build provenance	2026-12-04T17:49:29.1345876Z Attestation created for ghcr.io/yusufcan65/container-trust-verification-lab@sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Generate signed build provenance	2026-12-04T17:49:29.1347376Z ##[group]^[[36mAttestation signed using certificate from Public Good Sigstore instance^[[39m
+build	Generate signed build provenance	2026-12-04T17:49:29.1347850Z -----BEGIN CERTIFICATE-----
+build	Generate signed build provenance	2026-12-04T17:49:29.1348185Z MIIHzDCCB1KgAwIBAgIUEoyxgmnLXqpsL30O8t44y0lj61QwCgYIKoZIzj0EAwMw
+build	Generate signed build provenance	2026-12-04T17:49:29.1348633Z NzEVMBMGA1UEChMMc2lnc3RvcmUuZGV2MR4wHAYDVQQDExVzaWdzdG9yZS1pbnRl
+build	Generate signed build provenance	2026-12-04T17:49:29.1349065Z cm1lZGlhdGUwHhcNMjYxMjA0MTc0OTI0WhcNMjYxMjA0MTc1OTI0WjAAMFkwEwYH
+build	Generate signed build provenance	2026-12-04T17:49:29.1349354Z KoZIzj0CAQYIKoZIzj0DAQcDQgAEvVo/mo8rewhwRwLD3pSRoSrg6vhcnCwaMU6n
+build	Generate signed build provenance	2026-12-04T17:49:29.1349627Z HZzVi2jTzKO3aAPylDEOCzOftqwyyRNFsdQOvs4OeZ6UIHIHxaOCBnEwggZtMA4G
+build	Generate signed build provenance	2026-12-04T17:49:29.1349903Z A1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDAzAfBgNVHSMEGDAWgBTf
+build	Generate signed build provenance	2026-12-04T17:49:29.1350167Z 0+nPViQRlvmo2OkoVaLGLhhkPzCBgAYDVR0RAQH/BHYwdIZyaHR0cHM6Ly9naXRo
+build	Generate signed build provenance	2026-12-04T17:49:29.1350442Z dWIuY29tL3l1c3VmY2FuNjUvY29udGFpbmVyLXRydXN0LXZlcmlmaWNhdGlvbi1s
+build	Generate signed build provenance	2026-12-04T17:49:29.1350712Z YWIvLmdpdGh1Yi93b3JrZmxvd3MvYnVpbGQtdHJ1c3RlZC55bWxAcmVmcy9oZWFk
+build	Generate signed build provenance	2026-12-04T17:49:29.1350984Z cy9tYWluMDkGCisGAQQBg78wAQEEK2h0dHBzOi8vdG9rZW4uYWN0aW9ucy5naXRo
+build	Generate signed build provenance	2026-12-04T17:49:29.1351253Z dWJ1c2VyY29udGVudC5jb20wHwYKKwYBBAGDvzABAgQRd29ya2Zsb3dfZGlzcGF0
+build	Generate signed build provenance	2026-12-04T17:49:29.1351522Z Y2gwNgYKKwYBBAGDvzABAwQoZTQ5ZDk3OTQzM2JmN2YxZTA5ZTNkMjQzOGY3OTQ2
+build	Generate signed build provenance	2026-12-04T17:49:29.1351906Z MjE5ZWRmZDlmYTAhBgorBgEEAYO/MAEEBBNUcnVzdGVkIEltYWdlIEJ1aWxkMDkG
+build	Generate signed build provenance	2026-12-04T17:49:29.1352306Z CisGAQQBg78wAQUEK3l1c3VmY2FuNjUvY29udGFpbmVyLXRydXN0LXZlcmlmaWNh
+build	Generate signed build provenance	2026-12-04T17:49:29.1352630Z dGlvbi1sYWIwHQYKKwYBBAGDvzABBgQPcmVmcy9oZWFkcy9tYWluMDsGCisGAQQB
+build	Generate signed build provenance	2026-12-04T17:49:29.1352902Z g78wAQgELQwraHR0cHM6Ly90b2tlbi5hY3Rpb25zLmdpdGh1YnVzZXJjb250ZW50
+build	Generate signed build provenance	2026-12-04T17:49:29.1353173Z LmNvbTCBggYKKwYBBAGDvzABCQR0DHJodHRwczovL2dpdGh1Yi5jb20veXVzdWZj
+build	Generate signed build provenance	2026-12-04T17:49:29.1353438Z YW42NS9jb250YWluZXItdHJ1c3QtdmVyaWZpY2F0aW9uLWxhYi8uZ2l0aHViL3dv
+build	Generate signed build provenance	2026-12-04T17:49:29.1353764Z cmtmbG93cy9idWlsZC10cnVzdGVkLnltbEByZWZzL2hlYWRzL21haW4wOAYKKwYB
+build	Generate signed build provenance	2026-12-04T17:49:29.1354201Z BAGDvzABCgQqDChlNDlkOTc5NDMzYmY3ZjFlMDllM2QyNDM4Zjc5NDYyMTllZGZk
+build	Generate signed build provenance	2026-12-04T17:49:29.1354638Z OWZhMB0GCisGAQQBg78wAQsEDwwNZ2l0aHViLWhvc3RlZDBOBgorBgEEAYO/MAEM
+build	Generate signed build provenance	2026-12-04T17:49:29.1354911Z BEAMPmh0dHBzOi8vZ2l0aHViLmNvbS95dXN1ZmNhbjY1L2NvbnRhaW5lci10cnVz
+build	Generate signed build provenance	2026-12-04T17:49:29.1355176Z dC12ZXJpZmljYXRpb24tbGFiMDgGCisGAQQBg78wAQ0EKgwoZTQ5ZDk3OTQzM2Jm
+build	Generate signed build provenance	2026-12-04T17:49:29.1355683Z N2YxZTA5ZTNkMjQzOGY3OTQ2MjE5ZWRmZDlmYTAfBgorBgEEAYO/MAEOBBEMD3Jl
+build	Generate signed build provenance	2026-12-04T17:49:29.1355940Z ZnMvaGVhZHMvbWFpbjAaBgorBgEEAYO/MAEPBAwMCjE0ODM1ODUzMzgwLQYKKwYB
+build	Generate signed build provenance	2026-12-04T17:49:29.1356689Z BAGDvzABEAQfDB1odHRwczovL2dpdGh1Yi5jb20veXVzdWZjYW42NTAZBgorBgEE
+build	Generate signed build provenance	2026-12-04T17:49:29.1357080Z AYO/MAERBAsMCTEwMDMzOTg1MTCBggYKKwYBBAGDvzABEgR0DHJodHRwczovL2dp
+build	Generate signed build provenance	2026-12-04T17:49:29.1357471Z dGh1Yi5jb20veXVzdWZjYW42NS9jb250YWluZXItdHJ1c3QtdmVyaWZpY2F0aW9u
+build	Generate signed build provenance	2026-12-04T17:49:29.1357876Z LWxhYi8uZ2l0aHViL3dvcmtmbG93cy9idWlsZC10cnVzdGVkLnltbEByZWZzL2hl
+build	Generate signed build provenance	2026-12-04T17:49:29.1358293Z YWRzL21haW4wOAYKKwYBBAGDvzABEwQqDChlNDlkOTc5NDMzYmY3ZjFlMDllM2Qy
+build	Generate signed build provenance	2026-12-04T17:49:29.1358712Z NDM4Zjc5NDYyMTllZGZkOWZhMCEGCisGAQQBg78wARQEEwwRd29ya2Zsb3dfZGlz
+build	Generate signed build provenance	2026-12-04T17:49:29.1359136Z cGF0Y2gwcgYKKwYBBAGDvzABFQRkDGJodHRwczovL2dpdGh1Yi5jb20veXVzdWZj
+build	Generate signed build provenance	2026-12-04T17:49:29.1359748Z YW42NS9jb250YWluZXItdHJ1c3QtdmVyaWZpY2F0aW9uLWxhYi9hY3Rpb25zL3J1
+build	Generate signed build provenance	2026-12-04T17:49:29.1360145Z bnMvNDczOTEwNTI1NTYvYXR0ZW1wdHMvMTAWBgorBgEEAYO/MAEWBAgMBnB1Ymxp
+build	Generate signed build provenance	2026-12-04T17:49:29.1360546Z YzBpBgorBgEEAYO/MAEYBFsMWXJlcG86eXVzdWZjYW42NUAxMDAzMzk4NTEvY29u
+build	Generate signed build provenance	2026-12-04T17:49:29.1360956Z dGFpbmVyLXRydXN0LXZlcmlmaWNhdGlvbi1sYWJAMTQ4MzU4NTMzODpyZWY6cmVm
+build	Generate signed build provenance	2026-12-04T17:49:29.1361444Z cy9oZWFkcy9tYWluMIGLBgorBgEEAdZ5AgQCBH0EewB5AHcA3T0wasbHETJjGR4c
+build	Generate signed build provenance	2026-12-04T17:49:29.1361846Z mWc3AqJKXrjePK3/h4pygC8p7o4AAAGiQizVzAAABAMASDBGAiEAzJlYP8q6xd+6
+build	Generate signed build provenance	2026-12-04T17:49:29.1362227Z I1hFM7R1e9KClMJlZD572xrqI/nVtf0CIQCthZ83UjPx8h3DUrgglxQzBVmP3UYw
+build	Generate signed build provenance	2026-12-04T17:49:29.1362727Z X/dyxV6Mb95+jTAKBggqhkjOPQQDAwNoADBlAjAmXE4gY3w5hBNcQ9HcuGPnGXoJ
+build	Generate signed build provenance	2026-12-04T17:49:29.1363136Z EAk8zaUDnDtX9Z8HhTapV81bAR3yqf4ePMBEwl0CMQDEVjN5d53qTk8O+Z6mg0/O
+build	Generate signed build provenance	2026-12-04T17:49:29.1363371Z NjPAi6jE5J8RF6JutiUo3JjJ/UNFLMVaMICkUAYUFIM=
+build	Generate signed build provenance	2026-12-04T17:49:29.1363547Z -----END CERTIFICATE-----
+build	Generate signed build provenance	2026-12-04T17:49:29.1363647Z 
+build	Generate signed build provenance	2026-12-04T17:49:29.1363830Z ##[endgroup]
+build	Generate signed build provenance	2026-12-04T17:49:29.1364076Z ^[[36mAttestation signature uploaded to Rekor transparency log^[[39m
+build	Generate signed build provenance	2026-12-04T17:49:29.1364321Z https://search.sigstore.dev?logIndex=4254280329
+build	Generate signed build provenance	2026-12-04T17:49:29.1364538Z ^[[36mAttestation uploaded to repository^[[39m
+build	Generate signed build provenance	2026-12-04T17:49:29.1364792Z https://github.com/yusufcan65/container-trust-verification-lab/attestations/76502905
+build	Generate signed build provenance	2026-12-04T17:49:29.1365071Z ^[[36mAttestation uploaded to registry^[[39m
+build	Generate signed build provenance	2026-12-04T17:49:29.1365677Z ghcr.io/yusufcan65/container-trust-verification-lab@sha256:fc2451b9ba8f73319ba00689e4051a929bcebcb3514348ec447072504889e59a
+build	Record build metadata	´╗┐2026-12-04T17:49:29.1495711Z ##[group]Run set -euo pipefail
+build	Record build metadata	2026-12-04T17:49:29.1495930Z ^[[36;1mset -euo pipefail^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496063Z ^[[36;1m^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496167Z ^[[36;1m{^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496292Z ^[[36;1m  echo "## Trusted Build Metadata"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496451Z ^[[36;1m  echo ""^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496579Z ^[[36;1m  echo "- Image: $IMAGE_NAME"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496735Z ^[[36;1m  echo "- Digest: $IMAGE_DIGEST"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1496896Z ^[[36;1m  echo "- Version: $APP_VERSION"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497056Z ^[[36;1m  echo "- Commit: $GITHUB_SHA"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497211Z ^[[36;1m  echo "- Ref: $GITHUB_REF"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497375Z ^[[36;1m  echo "- Workflow: $GITHUB_WORKFLOW_REF"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497560Z ^[[36;1m  echo "- Run ID: $GITHUB_RUN_ID"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497733Z ^[[36;1m  echo "- Run attempt: $GITHUB_RUN_ATTEMPT"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1497931Z ^[[36;1m} | tee -a "$GITHUB_STEP_SUMMARY"^[[0m
+build	Record build metadata	2026-12-04T17:49:29.1531920Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+build	Record build metadata	2026-12-04T17:49:29.1532130Z env:
+build	Record build metadata	2026-12-04T17:49:29.1532296Z   IMAGE_NAME: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Record build metadata	2026-12-04T17:49:29.1532492Z   APP_VERSION: 1.0.0
+build	Record build metadata	2026-12-04T17:49:29.1532707Z   IMAGE_DIGEST: sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Record build metadata	2026-12-04T17:49:29.1532947Z ##[endgroup]
+build	Record build metadata	2026-12-04T17:49:29.1588438Z ## Trusted Build Metadata
+build	Record build metadata	2026-12-04T17:49:29.1588585Z 
+build	Record build metadata	2026-12-04T17:49:29.1588738Z - Image: ghcr.io/yusufcan65/container-trust-verification-lab
+build	Record build metadata	2026-12-04T17:49:29.1589160Z - Digest: sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436
+build	Record build metadata	2026-12-04T17:49:29.1589420Z - Version: 1.0.0
+build	Record build metadata	2026-12-04T17:49:29.1589566Z - Commit: e49d979433bf7f1e09e3d2438f7946219edfd9fa
+build	Record build metadata	2026-12-04T17:49:29.1589890Z - Ref: refs/heads/main
+build	Record build metadata	2026-12-04T17:49:29.1590156Z - Workflow: yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main
+build	Record build metadata	2026-12-04T17:49:29.1590439Z - Run ID: 47391052556
+build	Record build metadata	2026-12-04T17:49:29.1590569Z - Run attempt: 1
+build	Post Build and push image	´╗┐2026-12-04T17:49:29.1652534Z Post job cleanup.
+build	Post Build and push image	2026-12-04T17:49:29.3164658Z ##[group]Generating build summary
+build	Post Build and push image	2026-12-04T17:49:29.3930587Z exporting build record to /home/runner/work/_temp/docker-actions-toolkit-CyHDda/export
+build	Post Build and push image	2026-12-04T17:49:29.4812603Z [command]/usr/bin/docker buildx history export --builder builder-33d3609a-8d54-4aa9-b325-4363a153149d --output /home/runner/work/_temp/docker-actions-toolkit-CyHDda/export/yusufcan65~container-trust-verification-lab~0DZS0N.dockerbuild 0dzs0nobna2w7rlpt7pt9pcwi --finalize
+build	Post Build and push image	2026-12-04T17:49:29.6202273Z Build record written to /home/runner/work/_temp/docker-actions-toolkit-CyHDda/export/yusufcan65~container-trust-verification-lab~0DZS0N.dockerbuild (32.14 KB)
+build	Post Build and push image	2026-12-04T17:49:29.6203293Z Uploading yusufcan65~container-trust-verification-lab~0DZS0N.dockerbuild as an artifact
+build	Post Build and push image	2026-12-04T17:49:29.6215799Z Artifact name is valid!
+build	Post Build and push image	2026-12-04T17:49:29.6225950Z Root directory input is valid!
+build	Post Build and push image	2026-12-04T17:49:29.9287314Z Uploading artifact: yusufcan65~container-trust-verification-lab~0DZS0N.dockerbuild
+build	Post Build and push image	2026-12-04T17:49:29.9311018Z Beginning upload of artifact content to blob storage
+build	Post Build and push image	2026-12-04T17:49:30.1423224Z Uploaded bytes 32908
+build	Post Build and push image	2026-12-04T17:49:30.1878432Z Finished uploading artifact content to blob storage!
+build	Post Build and push image	2026-12-04T17:49:30.1879215Z SHA256 digest of uploaded artifact is 5950fb208112780e5416660d92a2f6196c7977faffb772a614bd843d033c46ba
+build	Post Build and push image	2026-12-04T17:49:30.1879634Z Finalizing artifact upload
+build	Post Build and push image	2026-12-04T17:49:30.6445812Z Artifact yusufcan65~container-trust-verification-lab~0DZS0N.dockerbuild successfully finalized. Artifact ID 15870722414
+build	Post Build and push image	2026-12-04T17:49:30.6446841Z Artifact download URL: https://github.com/yusufcan65/container-trust-verification-lab/actions/runs/47391052556/artifacts/15870722414
+build	Post Build and push image	2026-12-04T17:49:30.6470862Z Writing summary
+build	Post Build and push image	2026-12-04T17:49:30.6480430Z ##[endgroup]
+build	Post Build and push image	2026-12-04T17:49:30.6480881Z ##[group]Removing temp folder /home/runner/work/_temp/docker-actions-toolkit-qGYPwJ
+build	Post Build and push image	2026-12-04T17:49:30.6484764Z ##[endgroup]
+build	Post Build and push image	2026-12-04T17:49:30.6485064Z ##[group]Post cache
+build	Post Build and push image	2026-12-04T17:49:30.6485838Z State not set
+build	Post Build and push image	2026-12-04T17:49:30.6486131Z ##[endgroup]
+build	Post Authenticate to GHCR	´╗┐2026-12-04T17:49:30.6648429Z Post job cleanup.
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8207170Z ##[group]Logout from ghcr.io
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8240402Z [command]/usr/bin/docker logout ghcr.io
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8405911Z Removing login credentials for ghcr.io
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8447745Z ##[endgroup]
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8448025Z ##[group]Post cache
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8448285Z State not set
+build	Post Authenticate to GHCR	2026-12-04T17:49:30.8448618Z ##[endgroup]
+build	Post Set up Docker Buildx	´╗┐2026-12-04T17:49:30.8642738Z Post job cleanup.
+build	Post Set up Docker Buildx	2026-12-04T17:49:30.9950931Z ##[group]Removing builder
+build	Post Set up Docker Buildx	2026-12-04T17:49:31.0962111Z [command]/usr/bin/docker buildx rm builder-33d3609a-8d54-4aa9-b325-4363a153149d
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0816444Z builder-33d3609a-8d54-4aa9-b325-4363a153149d removed
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0862356Z ##[endgroup]
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0862753Z ##[group]Cleaning up certificates
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0865344Z ##[endgroup]
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0866233Z ##[group]Post cache
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0866473Z State not set
+build	Post Set up Docker Buildx	2026-12-04T17:49:32.0866740Z ##[endgroup]
+build	Post Checkout source	´╗┐2026-12-04T17:49:32.1034319Z Post job cleanup.
+build	Post Checkout source	2026-12-04T17:49:32.1663215Z [command]/usr/bin/git version
+build	Post Checkout source	2026-12-04T17:49:32.1704112Z git version 2.56.1
+build	Post Checkout source	2026-12-04T17:49:32.1736072Z Temporarily overriding HOME='/home/runner/work/_temp/89b356bf-9b31-4abc-a6d3-7bcb21bc03c4' before making global git config changes
+build	Post Checkout source	2026-12-04T17:49:32.1737047Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Checkout source	2026-12-04T17:49:32.1738022Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/container-trust-verification-lab/container-trust-verification-lab
+build	Post Checkout source	2026-12-04T17:49:32.1771912Z Removing SSH command configuration
+build	Post Checkout source	2026-12-04T17:49:32.1777335Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Checkout source	2026-12-04T17:49:32.1814573Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Checkout source	2026-12-04T17:49:32.2046491Z Removing HTTP extra header
+build	Post Checkout source	2026-12-04T17:49:32.2051952Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Checkout source	2026-12-04T17:49:32.2088413Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Checkout source	2026-12-04T17:49:32.2307983Z Removing includeIf entries pointing to credentials config files
+build	Post Checkout source	2026-12-04T17:49:32.2315789Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Checkout source	2026-12-04T17:49:32.2364137Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	´╗┐2026-12-04T17:49:32.2690205Z Cleaning up orphan processes

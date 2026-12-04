@@ -1,0 +1,10 @@
+﻿docker : Error: no matching signatures exist
+At line:21 char:15
++     $output = docker run --rm --pull never --platform linux/amd64 `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: no matching signatures exist:String) [], Remote 
+   Exception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+error during command execution: no matching signatures exist
+
