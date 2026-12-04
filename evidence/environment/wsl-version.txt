@@ -1,0 +1,7 @@
+WSL sürümü: 3.0.5.0
+Çekirdek sürümü: 6.18.58.1-1
+WSLg sürümü: 1.0.79
+MSRDC sürümü: 1.2.7391
+Direct3D sürümü: 1.611.1-81528511
+DXCore sürümü: 10.0.26100.1-240331-1435.ge-release
+Windows sürümü: 10.0.26200.9974

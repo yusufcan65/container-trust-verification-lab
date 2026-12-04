@@ -1,0 +1,160 @@
+=== ENVIRONMENT INVENTORY ===
+Collected at: 2026-12-04T17:43:41.7306840+03:00
+
+=== OPERATING SYSTEM ===
+
+
+Caption        : Microsoft Windows 11 Pro
+Version        : 10.0.26200
+BuildNumber    : 26200
+OSArchitecture : 64 bit
+
+
+
+
+
+=== CPU ===
+
+
+Name                      : Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz
+NumberOfCores             : 4
+NumberOfLogicalProcessors : 8
+
+
+
+
+
+=== RAM ===
+
+
+TotalRAM_GiB : 15,87
+
+
+
+
+
+=== DISK ===
+
+
+Name     : C
+Used_GiB : 147,81
+Free_GiB : 316,92
+
+
+
+
+
+=== HYPERVISOR ===
+
+
+HypervisorPresent : True
+
+
+
+
+
+=== POWERSHELL ===
+5.1.26100.9818
+
+=== WSL ===
+WSL s³r³m³: 3.0.5.0
+
+Ãekirdek s³r³m³: 6.18.58.1-1
+
+WSLg s³r³m³: 1.0.79
+
+MSRDC s³r³m³: 1.2.7391
+
+Direct3D s³r³m³: 1.611.1-81528511
+
+DXCore s³r³m³: 10.0.26100.1-240331-1435.ge-release
+
+Windows s³r³m³: 10.0.26200.9974
+
+
+
+=== GIT ===
+git version 2.56.0.windows.2
+
+=== DOCKER ===
+Client:
+ Version:           29.9.2
+ API version:       1.56
+ Go version:        go1.26.10
+ Git commit:        a82e528
+ Built:             Tue Oct 20 19:44:07 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.98.0 (245422)
+ Engine:
+  Version:          29.9.2
+  API version:      1.56 (minimum version 1.40)
+  Go version:       go1.26.10
+  Git commit:       0367cbe
+  Built:            Tue Oct 20 18:45:02 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.2
+  GitCommit:        v1.5.2-0-g29dd3dc2
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+
+=== DOCKER RESOURCES ===
+CPUs=8 MemoryBytes=8258224128 OSType=linux Architecture=x86_64
+
+=== DOCKER BUILDX ===
+github.com/docker/buildx v0.38.1 0dbe87f36ed472fe36b6796c3f70b4210a731fc5
+
+=== PYTHON ===
+Python 3.14.5
+
+=== KIND ===
+kind v0.33.0 go1.26.7 windows/amd64
+
+=== KUBECTL ===
+clientVersion:
+  buildDate: "2026-10-22T11:08:16Z"
+  compiler: gc
+  gitCommit: 756939600b9a7180fc2df6550a4585b638875e67
+  gitTreeState: clean
+  gitVersion: v1.36.1
+  goVersion: go1.27.3
+  major: "1"
+  minor: "36"
+  platform: windows/amd64
+kustomizeVersion: v5.8.1
+
+
+=== HELM ===
+version.BuildInfo{Version:"v4.3.2", GitCommit:"8346aaa55e7161f7c547212d0a87f01367976727", GitTreeState:"clean", GoVersion:"go1.27.4", KubeClientVersion:"v1.37"}
+
+=== COSIGN ===
+  ______   ______        _______. __    _______ .__   __.
+ /      | /  __  \      /       ||  |  /  _____||  \ |  |
+|  ,----'|  |  |  |    |   (----`|  | |  |  __  |   \|  |
+|  |     |  |  |  |     \   \    |  | |  | |_ | |  . `  |
+|  `----.|  `--'  | .----)   |   |  | |  |__| | |  |\   |
+ \______| \______/  |_______/    |__|  \______| |__| \__|
+cosign: A tool for Container Signing, Verification and Storage in an OCI registry
+
+GitVersion:    v3.1.4
+GitCommit:     0e48502cf5ef34e2e60bbd3617aa19945712f705
+GitTreeState:  clean
+BuildDate:     2026-10-20T17:33:02Z
+GoVersion:     go1.27.3
+Compiler:      gc
+Platform:      windows/amd64
+
+
+=== GITHUB CLI ===
+gh version 2.106.0 (2026-11-25)
+https://github.com/cli/cli/releases/tag/v2.106.0
+
+=== KIND NODE IMAGE DIGEST ===
+["kindest/node@sha256:a1ed56cfb0e7b93589bdf97c8cd566405a265939e3620fc4f5de89adff580ae5"]
