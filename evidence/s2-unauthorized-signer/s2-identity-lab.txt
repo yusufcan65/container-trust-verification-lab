@@ -1,0 +1,20 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-identit
+y-lab-l2-authorized-signer" denied the request: Policy l2-authorized-signer failed: L2: Authorized s
+igner verification failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verifica
+tion-lab@sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436", attestor "signatu
+re": failed to verify cosign signatures: no matching attestations: failed to verify certificate iden
+tity: no matching CertificateIdentity found, last error: expected SAN value "https://github.com/yusu
+fcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main", got "ht
+tps://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-alternative.yml@
+refs/heads/main"
+At line:15 char:15
++     $output = kubectl --context $labContext run s2-test `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...efs/heads/main":String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected S
+AN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trus
+ted.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.githu
+b/workflows/build-trusted.yml@refs/heads/main"
