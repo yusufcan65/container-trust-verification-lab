@@ -1,0 +1,12 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-provena
+nce-lab-l3-provenance" denied the request: Policy l3-provenance failed: L3: Authorized signer verifi
+cation failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verification-lab@sha
+256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d", attestor "signature": failed 
+to verify cosign signatures: no signatures found
+At line:17 char:15
++     $output = kubectl --context $labContext run $test.Name `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...ignatures found:String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
