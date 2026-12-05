@@ -1,0 +1,4 @@
+﻿"Scenario","Namespace","Image","TargetDigest","Expected","Observed","ExitCode","Passed"
+"S4","signature-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","ACCEPT","ACCEPT","0","True"
+"S4","identity-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","ACCEPT","ACCEPT","0","True"
+"S4","provenance-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","ACCEPT","ACCEPT","0","True"

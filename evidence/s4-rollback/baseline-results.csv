@@ -1,0 +1,4 @@
+﻿"Namespace","Image","ExitCode","Observed"
+"signature-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd","0","ACCEPT"
+"identity-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd","0","ACCEPT"
+"provenance-lab","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd","0","ACCEPT"

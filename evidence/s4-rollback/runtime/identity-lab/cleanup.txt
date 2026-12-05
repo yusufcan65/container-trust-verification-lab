@@ -1,0 +1,1 @@
+﻿deployment.apps "s4-runtime" deleted from identity-lab namespace
