@@ -1,0 +1,35 @@
+apiVersion: policies.kyverno.io/v1
+kind: NamespacedImageValidatingPolicy
+metadata:
+  name: l2-authorized-signer
+  namespace: identity-lab
+spec:
+  validationActions: [Deny]
+  failurePolicy: Fail
+  webhookConfiguration:
+    timeoutSeconds: 30
+  evaluation:
+    background:
+      enabled: false
+  matchConstraints:
+    resourceRules:
+      - apiGroups: [""]
+        apiVersions: ["v1"]
+        resources: ["pods"]
+        operations: ["CREATE", "UPDATE"]
+  matchImageReferences:
+    - glob: "ghcr.io/yusufcan65/container-trust-verification-lab*"
+  attestors:
+    - name: signature
+      cosign:
+        keyless:
+          identities:
+            - issuer: "https://token.actions.githubusercontent.com"
+              subject: "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+  validations:
+    - expression: >-
+        images.containers.map(image,
+        verifyImageSignatures(image, [attestors.signature]))
+        .all(result, result > 0)
+      message: "L2: Authorized signer verification failed."
+

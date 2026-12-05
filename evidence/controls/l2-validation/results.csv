@@ -1,0 +1,7 @@
+﻿"Test","Image","Expected","Observed","ExitCode","Passed"
+"l2-trusted-v1","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87","ACCEPT","ACCEPT","0","True"
+"l2-trusted-v2","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:e9c3798971fcdb3baf268f9761e03b21219f1de2ab95d9203a229572094090fd","ACCEPT","ACCEPT","0","True"
+"l2-unsigned","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:aee83eaea2b4665390c004e5ae854e2d59872d9fcb65a14bbd000d30c0b72cb0","REJECT","REJECT","1","True"
+"l2-alternative-signer","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:a25ee35da903ee6ae0aaf6c5fa86e87a87d48441c42da09706e5b76de700c436","REJECT","REJECT","1","True"
+"l2-alternative-build","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:d3dc10f1440865c4cec6bc2cf693d0bae91d6c4015c4d2f57e92922712b99d03","ACCEPT","ACCEPT","0","True"
+"l2-diagnostic-unsigned","ghcr.io/yusufcan65/container-trust-verification-lab@sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d","REJECT","REJECT","1","True"
