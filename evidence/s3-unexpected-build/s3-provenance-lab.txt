@@ -1,0 +1,20 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-provena
+nce-lab-l3-provenance" denied the request: Policy l3-provenance failed: L3: Trusted provenance verif
+ication failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verification-lab@sh
+a256:d3dc10f1440865c4cec6bc2cf693d0bae91d6c4015c4d2f57e92922712b99d03", attestor "builder", attestat
+ion "provenance": failed to verify cosign signatures: no matching attestations: failed to verify cer
+tificate identity: no matching CertificateIdentity found, last error: expected SAN value "https://gi
+thub.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/
+main", got "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-a
+lternative.yml@refs/heads/main"
+At line:44 char:19
++         $output = kubectl --context $labContext run s3-test `
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...efs/heads/main":String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+failed to verify certificate identity: no matching CertificateIdentity found, last error: expected S
+AN value "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-tru
+sted.yml@refs/heads/main", got "https://github.com/yusufcan65/container-trust-verification-lab/.gith
+ub/workflows/sign-trusted.yml@refs/heads/main"
