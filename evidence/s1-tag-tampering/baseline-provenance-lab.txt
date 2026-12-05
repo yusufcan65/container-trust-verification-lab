@@ -1,0 +1,101 @@
+﻿{
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+        "name": "s1-baseline",
+        "namespace": "provenance-lab",
+        "uid": "601dc393-4f36-4d46-9daa-e9cb30f7d19c",
+        "generation": 1,
+        "creationTimestamp": "2026-12-05T13:43:45Z",
+        "labels": {
+            "run": "s1-baseline"
+        }
+    },
+    "spec": {
+        "volumes": [
+            {
+                "name": "kube-api-access-w5tct",
+                "projected": {
+                    "sources": [
+                        {
+                            "serviceAccountToken": {
+                                "expirationSeconds": 3607,
+                                "path": "token"
+                            }
+                        },
+                        {
+                            "configMap": {
+                                "name": "kube-root-ca.crt",
+                                "items": [
+                                    {
+                                        "key": "ca.crt",
+                                        "path": "ca.crt"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "downwardAPI": {
+                                "items": [
+                                    {
+                                        "path": "namespace",
+                                        "fieldRef": {
+                                            "apiVersion": "v1",
+                                            "fieldPath": "metadata.namespace"
+                                        }
+                                    }
+                                ]
+                            }
+                        }
+                    ],
+                    "defaultMode": 420
+                }
+            }
+        ],
+        "containers": [
+            {
+                "name": "s1-baseline",
+                "image": "ghcr.io/yusufcan65/container-trust-verification-lab:s1-target@sha256:f18772fb06d303545fc6d981353fff7c32dba4c5364039eea4ea9699b3268d87",
+                "resources": {},
+                "volumeMounts": [
+                    {
+                        "name": "kube-api-access-w5tct",
+                        "readOnly": true,
+                        "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+                    }
+                ],
+                "terminationMessagePath": "/dev/termination-log",
+                "terminationMessagePolicy": "File",
+                "imagePullPolicy": "Always"
+            }
+        ],
+        "restartPolicy": "Never",
+        "terminationGracePeriodSeconds": 30,
+        "dnsPolicy": "ClusterFirst",
+        "serviceAccountName": "default",
+        "serviceAccount": "default",
+        "securityContext": {},
+        "schedulerName": "default-scheduler",
+        "tolerations": [
+            {
+                "key": "node.kubernetes.io/not-ready",
+                "operator": "Exists",
+                "effect": "NoExecute",
+                "tolerationSeconds": 300
+            },
+            {
+                "key": "node.kubernetes.io/unreachable",
+                "operator": "Exists",
+                "effect": "NoExecute",
+                "tolerationSeconds": 300
+            }
+        ],
+        "priority": 0,
+        "enableServiceLinks": true,
+        "preemptionPolicy": "PreemptLowerPriority"
+    },
+    "status": {
+        "phase": "Pending",
+        "qosClass": "BestEffort"
+    }
+}

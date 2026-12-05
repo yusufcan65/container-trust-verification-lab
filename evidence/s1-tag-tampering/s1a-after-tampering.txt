@@ -1,0 +1,3 @@
+﻿Name:      ghcr.io/yusufcan65/container-trust-verification-lab:s1-target
+MediaType: application/vnd.oci.image.manifest.v1+json
+Digest:    sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d

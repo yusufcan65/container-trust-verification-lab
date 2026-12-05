@@ -1,0 +1,4 @@
+﻿"Namespace","Image","ExitCode","Observed"
+"signature-lab","ghcr.io/yusufcan65/container-trust-verification-lab:s1-target","0","ACCEPT"
+"identity-lab","ghcr.io/yusufcan65/container-trust-verification-lab:s1-target","0","ACCEPT"
+"provenance-lab","ghcr.io/yusufcan65/container-trust-verification-lab:s1-target","0","ACCEPT"
