@@ -1,0 +1,2 @@
+﻿pod/l1-trusted created (server dry run)
+

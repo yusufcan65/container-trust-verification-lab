@@ -1,0 +1,12 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-signatu
+re-lab-l1-signature-only" denied the request: Policy l1-signature-only failed: L1: Image signature v
+erification failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verification-la
+b@sha256:9ed0aa30926d2fabcc760bdd62e596b72e4a5a58ed75dc43a8f423d2d4a8c10d", attestor "signature": fa
+iled to verify cosign signatures: no signatures found
+At line:10 char:21
++ $diagnosticResult = kubectl --context $labContext `
++                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...ignatures found:String) [], RemoteEx 
+   ception
+    + FullyQualifiedErrorId : NativeCommandError
+ 

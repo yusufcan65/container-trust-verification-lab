@@ -1,0 +1,4 @@
+﻿"Test","Expected","Actual","Passed"
+"l1-trusted","0","0","True"
+"l1-unsigned","1","0","False"
+"l1-alternative-signer","0","0","True"
