@@ -1,0 +1,295 @@
+﻿{
+    "apiVersion":  "policies.kyverno.io/v1",
+    "kind":  "NamespacedImageValidatingPolicy",
+    "metadata":  {
+                     "annotations":  {
+                                         "kubectl.kubernetes.io/last-applied-configuration":  "{\"apiVersion\":\"policies.kyverno.io/v1\",\"kind\":\"NamespacedImageValidatingPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"l2-authorized-signer\",\"namespace\":\"identity-lab\"},\"spec\":{\"attestors\":[{\"cosign\":{\"keyless\":{\"identities\":[{\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main\"}]}},\"name\":\"signature\"}],\"evaluation\":{\"background\":{\"enabled\":false}},\"failurePolicy\":\"Fail\",\"matchConstraints\":{\"resourceRules\":[{\"apiGroups\":[\"\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"pods\"]}]},\"matchImageReferences\":[{\"glob\":\"ghcr.io/yusufcan65/container-trust-verification-lab*\"}],\"validationActions\":[\"Deny\"],\"validations\":[{\"expression\":\"images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \\u003e 0)\",\"message\":\"L2: Authorized signer verification failed.\"}],\"webhookConfiguration\":{\"timeoutSeconds\":30}}}\n"
+                                     },
+                     "creationTimestamp":  "2026-12-05T13:32:01Z",
+                     "generation":  1,
+                     "name":  "l2-authorized-signer",
+                     "namespace":  "identity-lab",
+                     "resourceVersion":  "5019",
+                     "uid":  "25dc67ea-f01f-4ffd-9809-46d3b3d24ad1"
+                 },
+    "spec":  {
+                 "attestors":  [
+                                   {
+                                       "cosign":  {
+                                                      "keyless":  {
+                                                                      "identities":  [
+                                                                                         {
+                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                         }
+                                                                                     ]
+                                                                  }
+                                                  },
+                                       "name":  "signature"
+                                   }
+                               ],
+                 "evaluation":  {
+                                    "background":  {
+                                                       "enabled":  false
+                                                   }
+                                },
+                 "failurePolicy":  "Fail",
+                 "matchConstraints":  {
+                                          "resourceRules":  [
+                                                                {
+                                                                    "apiGroups":  [
+                                                                                      ""
+                                                                                  ],
+                                                                    "apiVersions":  [
+                                                                                        "v1"
+                                                                                    ],
+                                                                    "operations":  [
+                                                                                       "CREATE",
+                                                                                       "UPDATE"
+                                                                                   ],
+                                                                    "resources":  [
+                                                                                      "pods"
+                                                                                  ]
+                                                                }
+                                                            ]
+                                      },
+                 "matchImageReferences":  [
+                                              {
+                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                              }
+                                          ],
+                 "validationActions":  [
+                                           "Deny"
+                                       ],
+                 "validationConfigurations":  {
+                                                  "mutateDigest":  true,
+                                                  "required":  true,
+                                                  "verifyDigest":  true
+                                              },
+                 "validations":  [
+                                     {
+                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                         "message":  "L2: Authorized signer verification failed."
+                                     }
+                                 ],
+                 "webhookConfiguration":  {
+                                              "timeoutSeconds":  30
+                                          }
+             },
+    "status":  {
+                   "autogen":  {
+                                   "configs":  {
+                                                   "cronjobs":  {
+                                                                    "spec":  {
+                                                                                 "attestors":  [
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "signature"
+                                                                                                   }
+                                                                                               ],
+                                                                                 "evaluation":  {
+                                                                                                    "background":  {
+                                                                                                                       "enabled":  false
+                                                                                                                   }
+                                                                                                },
+                                                                                 "failurePolicy":  "Fail",
+                                                                                 "matchConstraints":  {
+                                                                                                          "resourceRules":  [
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "batch"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "cronjobs"
+                                                                                                                                                  ]
+                                                                                                                                }
+                                                                                                                            ]
+                                                                                                      },
+                                                                                 "matchImageReferences":  [
+                                                                                                              {
+                                                                                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                                                                                              }
+                                                                                                          ],
+                                                                                 "validationActions":  [
+                                                                                                           "Deny"
+                                                                                                       ],
+                                                                                 "validationConfigurations":  {
+                                                                                                                  "mutateDigest":  true,
+                                                                                                                  "required":  true,
+                                                                                                                  "verifyDigest":  true
+                                                                                                              },
+                                                                                 "validations":  [
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L2: Authorized signer verification failed."
+                                                                                                     }
+                                                                                                 ],
+                                                                                 "webhookConfiguration":  {
+                                                                                                              "timeoutSeconds":  30
+                                                                                                          }
+                                                                             },
+                                                                    "targets":  [
+                                                                                    {
+                                                                                        "group":  "batch",
+                                                                                        "kind":  "CronJob",
+                                                                                        "resource":  "cronjobs",
+                                                                                        "version":  "v1"
+                                                                                    }
+                                                                                ]
+                                                                },
+                                                   "defaults":  {
+                                                                    "spec":  {
+                                                                                 "attestors":  [
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "signature"
+                                                                                                   }
+                                                                                               ],
+                                                                                 "evaluation":  {
+                                                                                                    "background":  {
+                                                                                                                       "enabled":  false
+                                                                                                                   }
+                                                                                                },
+                                                                                 "failurePolicy":  "Fail",
+                                                                                 "matchConstraints":  {
+                                                                                                          "resourceRules":  [
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "apps"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "daemonsets",
+                                                                                                                                                      "deployments",
+                                                                                                                                                      "replicasets",
+                                                                                                                                                      "statefulsets"
+                                                                                                                                                  ]
+                                                                                                                                },
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "batch"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "jobs"
+                                                                                                                                                  ]
+                                                                                                                                }
+                                                                                                                            ]
+                                                                                                      },
+                                                                                 "matchImageReferences":  [
+                                                                                                              {
+                                                                                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                                                                                              }
+                                                                                                          ],
+                                                                                 "validationActions":  [
+                                                                                                           "Deny"
+                                                                                                       ],
+                                                                                 "validationConfigurations":  {
+                                                                                                                  "mutateDigest":  true,
+                                                                                                                  "required":  true,
+                                                                                                                  "verifyDigest":  true
+                                                                                                              },
+                                                                                 "validations":  [
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L2: Authorized signer verification failed."
+                                                                                                     }
+                                                                                                 ],
+                                                                                 "webhookConfiguration":  {
+                                                                                                              "timeoutSeconds":  30
+                                                                                                          }
+                                                                             },
+                                                                    "targets":  [
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "DaemonSet",
+                                                                                        "resource":  "daemonsets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "Deployment",
+                                                                                        "resource":  "deployments",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "ReplicaSet",
+                                                                                        "resource":  "replicasets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "StatefulSet",
+                                                                                        "resource":  "statefulsets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "batch",
+                                                                                        "kind":  "Job",
+                                                                                        "resource":  "jobs",
+                                                                                        "version":  "v1"
+                                                                                    }
+                                                                                ]
+                                                                }
+                                               }
+                               },
+                   "conditionStatus":  {
+                                           "conditions":  [
+                                                              {
+                                                                  "lastTransitionTime":  "2026-12-05T13:32:01Z",
+                                                                  "message":  "Webhook configured.",
+                                                                  "reason":  "Succeeded",
+                                                                  "status":  "True",
+                                                                  "type":  "WebhookConfigured"
+                                                              },
+                                                              {
+                                                                  "lastTransitionTime":  "2026-12-05T13:32:01Z",
+                                                                  "message":  "Background scanning disabled; reporting permissions not required.",
+                                                                  "reason":  "Succeeded",
+                                                                  "status":  "True",
+                                                                  "type":  "RBACPermissionsGranted"
+                                                              }
+                                                          ],
+                                           "message":  "",
+                                           "ready":  true
+                                       }
+               }
+}

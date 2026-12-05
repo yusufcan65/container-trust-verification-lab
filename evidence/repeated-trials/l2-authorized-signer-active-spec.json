@@ -1,0 +1,64 @@
+﻿{
+    "attestors":  [
+                      {
+                          "cosign":  {
+                                         "keyless":  {
+                                                         "identities":  [
+                                                                            {
+                                                                                "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                            }
+                                                                        ]
+                                                     }
+                                     },
+                          "name":  "signature"
+                      }
+                  ],
+    "evaluation":  {
+                       "background":  {
+                                          "enabled":  false
+                                      }
+                   },
+    "failurePolicy":  "Fail",
+    "matchConstraints":  {
+                             "resourceRules":  [
+                                                   {
+                                                       "apiGroups":  [
+                                                                         ""
+                                                                     ],
+                                                       "apiVersions":  [
+                                                                           "v1"
+                                                                       ],
+                                                       "operations":  [
+                                                                          "CREATE",
+                                                                          "UPDATE"
+                                                                      ],
+                                                       "resources":  [
+                                                                         "pods"
+                                                                     ]
+                                                   }
+                                               ]
+                         },
+    "matchImageReferences":  [
+                                 {
+                                     "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                 }
+                             ],
+    "validationActions":  [
+                              "Deny"
+                          ],
+    "validationConfigurations":  {
+                                     "mutateDigest":  true,
+                                     "required":  true,
+                                     "verifyDigest":  true
+                                 },
+    "validations":  [
+                        {
+                            "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                            "message":  "L2: Authorized signer verification failed."
+                        }
+                    ],
+    "webhookConfiguration":  {
+                                 "timeoutSeconds":  30
+                             }
+}

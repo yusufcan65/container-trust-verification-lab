@@ -1,0 +1,15 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-identity-l
+ab-l2-authorized-signer" denied the request: Policy l2-authorized-signer failed: L2: Authorized signer 
+verification failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verification-lab@
+sha256:aee83eaea2b4665390c004e5ae854e2d59872d9fcb65a14bbd000d30c0b72cb0", attestor "signature": failed 
+to verify cosign signatures: no matching attestations: failed to verify certificate identity: no matchi
+ng CertificateIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-t
+rust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main", got "https://github.com/yusu
+fcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+At line:13 char:15
++     $output = kubectl --context $labContext `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...efs/heads/main":String) [], RemoteExcep 
+   tion
+    + FullyQualifiedErrorId : NativeCommandError
+ 

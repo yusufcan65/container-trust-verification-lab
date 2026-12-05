@@ -1,0 +1,15 @@
+﻿kubectl : Error from server: admission webhook "nivpol.validate.kyverno.svc-fail-finegrained-provenance
+-lab-l3-provenance" denied the request: Policy l3-provenance failed: L3: Authorized signer verification
+ failed.; verification details: image "ghcr.io/yusufcan65/container-trust-verification-lab@sha256:aee83
+eaea2b4665390c004e5ae854e2d59872d9fcb65a14bbd000d30c0b72cb0", attestor "signature": failed to verify co
+sign signatures: no matching attestations: failed to verify certificate identity: no matching Certifica
+teIdentity found, last error: expected SAN value "https://github.com/yusufcan65/container-trust-verific
+ation-lab/.github/workflows/sign-trusted.yml@refs/heads/main", got "https://github.com/yusufcan65/conta
+iner-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+At line:13 char:15
++     $output = kubectl --context $labContext `
++               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error from serv...efs/heads/main":String) [], RemoteExcep 
+   tion
+    + FullyQualifiedErrorId : NativeCommandError
+ 

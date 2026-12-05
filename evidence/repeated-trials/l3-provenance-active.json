@@ -1,0 +1,382 @@
+﻿{
+    "apiVersion":  "policies.kyverno.io/v1",
+    "kind":  "NamespacedImageValidatingPolicy",
+    "metadata":  {
+                     "annotations":  {
+                                         "kubectl.kubernetes.io/last-applied-configuration":  "{\"apiVersion\":\"policies.kyverno.io/v1\",\"kind\":\"NamespacedImageValidatingPolicy\",\"metadata\":{\"annotations\":{},\"name\":\"l3-provenance\",\"namespace\":\"provenance-lab\"},\"spec\":{\"attestations\":[{\"intoto\":{\"type\":\"https://slsa.dev/provenance/v1\"},\"name\":\"provenance\"}],\"attestors\":[{\"cosign\":{\"keyless\":{\"identities\":[{\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main\"}]}},\"name\":\"signature\"},{\"cosign\":{\"keyless\":{\"identities\":[{\"issuer\":\"https://token.actions.githubusercontent.com\",\"subject\":\"https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main\"}]}},\"name\":\"builder\"}],\"evaluation\":{\"background\":{\"enabled\":false}},\"failurePolicy\":\"Fail\",\"matchConstraints\":{\"resourceRules\":[{\"apiGroups\":[\"\"],\"apiVersions\":[\"v1\"],\"operations\":[\"CREATE\",\"UPDATE\"],\"resources\":[\"pods\"]}]},\"matchImageReferences\":[{\"glob\":\"ghcr.io/yusufcan65/container-trust-verification-lab*\"}],\"validationActions\":[\"Deny\"],\"validations\":[{\"expression\":\"images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \\u003e 0)\",\"message\":\"L3: Authorized signer verification failed.\"},{\"expression\":\"images.containers.map(image, verifyAttestationSignatures(image, attestations.provenance, [attestors.builder])) .all(result, result \\u003e 0)\",\"message\":\"L3: Trusted provenance verification failed.\"},{\"expression\":\"images.containers.all(image, extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.repository == \\\"https://github.com/yusufcan65/container-trust-verification-lab\\\" \\u0026\\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.ref == \\\"refs/heads/main\\\" \\u0026\\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.path == \\\".github/workflows/build-trusted.yml\\\")\",\"message\":\"L3: Unexpected source repository, branch or build workflow.\"}],\"webhookConfiguration\":{\"timeoutSeconds\":30}}}\n"
+                                     },
+                     "creationTimestamp":  "2026-12-05T13:37:09Z",
+                     "generation":  1,
+                     "name":  "l3-provenance",
+                     "namespace":  "provenance-lab",
+                     "resourceVersion":  "6104",
+                     "uid":  "188e1906-178a-40ba-80a5-ffa56a03fe0d"
+                 },
+    "spec":  {
+                 "attestations":  [
+                                      {
+                                          "intoto":  {
+                                                         "type":  "https://slsa.dev/provenance/v1"
+                                                     },
+                                          "name":  "provenance"
+                                      }
+                                  ],
+                 "attestors":  [
+                                   {
+                                       "cosign":  {
+                                                      "keyless":  {
+                                                                      "identities":  [
+                                                                                         {
+                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                         }
+                                                                                     ]
+                                                                  }
+                                                  },
+                                       "name":  "signature"
+                                   },
+                                   {
+                                       "cosign":  {
+                                                      "keyless":  {
+                                                                      "identities":  [
+                                                                                         {
+                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+                                                                                         }
+                                                                                     ]
+                                                                  }
+                                                  },
+                                       "name":  "builder"
+                                   }
+                               ],
+                 "evaluation":  {
+                                    "background":  {
+                                                       "enabled":  false
+                                                   }
+                                },
+                 "failurePolicy":  "Fail",
+                 "matchConstraints":  {
+                                          "resourceRules":  [
+                                                                {
+                                                                    "apiGroups":  [
+                                                                                      ""
+                                                                                  ],
+                                                                    "apiVersions":  [
+                                                                                        "v1"
+                                                                                    ],
+                                                                    "operations":  [
+                                                                                       "CREATE",
+                                                                                       "UPDATE"
+                                                                                   ],
+                                                                    "resources":  [
+                                                                                      "pods"
+                                                                                  ]
+                                                                }
+                                                            ]
+                                      },
+                 "matchImageReferences":  [
+                                              {
+                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                              }
+                                          ],
+                 "validationActions":  [
+                                           "Deny"
+                                       ],
+                 "validationConfigurations":  {
+                                                  "mutateDigest":  true,
+                                                  "required":  true,
+                                                  "verifyDigest":  true
+                                              },
+                 "validations":  [
+                                     {
+                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                         "message":  "L3: Authorized signer verification failed."
+                                     },
+                                     {
+                                         "expression":  "images.containers.map(image, verifyAttestationSignatures(image, attestations.provenance, [attestors.builder])) .all(result, result \u003e 0)",
+                                         "message":  "L3: Trusted provenance verification failed."
+                                     },
+                                     {
+                                         "expression":  "images.containers.all(image, extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.repository == \"https://github.com/yusufcan65/container-trust-verification-lab\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.ref == \"refs/heads/main\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.path == \".github/workflows/build-trusted.yml\")",
+                                         "message":  "L3: Unexpected source repository, branch or build workflow."
+                                     }
+                                 ],
+                 "webhookConfiguration":  {
+                                              "timeoutSeconds":  30
+                                          }
+             },
+    "status":  {
+                   "autogen":  {
+                                   "configs":  {
+                                                   "cronjobs":  {
+                                                                    "spec":  {
+                                                                                 "attestations":  [
+                                                                                                      {
+                                                                                                          "intoto":  {
+                                                                                                                         "type":  "https://slsa.dev/provenance/v1"
+                                                                                                                     },
+                                                                                                          "name":  "provenance"
+                                                                                                      }
+                                                                                                  ],
+                                                                                 "attestors":  [
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "signature"
+                                                                                                   },
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "builder"
+                                                                                                   }
+                                                                                               ],
+                                                                                 "evaluation":  {
+                                                                                                    "background":  {
+                                                                                                                       "enabled":  false
+                                                                                                                   }
+                                                                                                },
+                                                                                 "failurePolicy":  "Fail",
+                                                                                 "matchConstraints":  {
+                                                                                                          "resourceRules":  [
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "batch"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "cronjobs"
+                                                                                                                                                  ]
+                                                                                                                                }
+                                                                                                                            ]
+                                                                                                      },
+                                                                                 "matchImageReferences":  [
+                                                                                                              {
+                                                                                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                                                                                              }
+                                                                                                          ],
+                                                                                 "validationActions":  [
+                                                                                                           "Deny"
+                                                                                                       ],
+                                                                                 "validationConfigurations":  {
+                                                                                                                  "mutateDigest":  true,
+                                                                                                                  "required":  true,
+                                                                                                                  "verifyDigest":  true
+                                                                                                              },
+                                                                                 "validations":  [
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L3: Authorized signer verification failed."
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyAttestationSignatures(image, attestations.provenance, [attestors.builder])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L3: Trusted provenance verification failed."
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.all(image, extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.repository == \"https://github.com/yusufcan65/container-trust-verification-lab\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.ref == \"refs/heads/main\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.path == \".github/workflows/build-trusted.yml\")",
+                                                                                                         "message":  "L3: Unexpected source repository, branch or build workflow."
+                                                                                                     }
+                                                                                                 ],
+                                                                                 "webhookConfiguration":  {
+                                                                                                              "timeoutSeconds":  30
+                                                                                                          }
+                                                                             },
+                                                                    "targets":  [
+                                                                                    {
+                                                                                        "group":  "batch",
+                                                                                        "kind":  "CronJob",
+                                                                                        "resource":  "cronjobs",
+                                                                                        "version":  "v1"
+                                                                                    }
+                                                                                ]
+                                                                },
+                                                   "defaults":  {
+                                                                    "spec":  {
+                                                                                 "attestations":  [
+                                                                                                      {
+                                                                                                          "intoto":  {
+                                                                                                                         "type":  "https://slsa.dev/provenance/v1"
+                                                                                                                     },
+                                                                                                          "name":  "provenance"
+                                                                                                      }
+                                                                                                  ],
+                                                                                 "attestors":  [
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/sign-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "signature"
+                                                                                                   },
+                                                                                                   {
+                                                                                                       "cosign":  {
+                                                                                                                      "keyless":  {
+                                                                                                                                      "identities":  [
+                                                                                                                                                         {
+                                                                                                                                                             "issuer":  "https://token.actions.githubusercontent.com",
+                                                                                                                                                             "subject":  "https://github.com/yusufcan65/container-trust-verification-lab/.github/workflows/build-trusted.yml@refs/heads/main"
+                                                                                                                                                         }
+                                                                                                                                                     ]
+                                                                                                                                  }
+                                                                                                                  },
+                                                                                                       "name":  "builder"
+                                                                                                   }
+                                                                                               ],
+                                                                                 "evaluation":  {
+                                                                                                    "background":  {
+                                                                                                                       "enabled":  false
+                                                                                                                   }
+                                                                                                },
+                                                                                 "failurePolicy":  "Fail",
+                                                                                 "matchConstraints":  {
+                                                                                                          "resourceRules":  [
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "apps"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "daemonsets",
+                                                                                                                                                      "deployments",
+                                                                                                                                                      "replicasets",
+                                                                                                                                                      "statefulsets"
+                                                                                                                                                  ]
+                                                                                                                                },
+                                                                                                                                {
+                                                                                                                                    "apiGroups":  [
+                                                                                                                                                      "batch"
+                                                                                                                                                  ],
+                                                                                                                                    "apiVersions":  [
+                                                                                                                                                        "v1"
+                                                                                                                                                    ],
+                                                                                                                                    "operations":  [
+                                                                                                                                                       "CREATE",
+                                                                                                                                                       "UPDATE"
+                                                                                                                                                   ],
+                                                                                                                                    "resources":  [
+                                                                                                                                                      "jobs"
+                                                                                                                                                  ]
+                                                                                                                                }
+                                                                                                                            ]
+                                                                                                      },
+                                                                                 "matchImageReferences":  [
+                                                                                                              {
+                                                                                                                  "glob":  "ghcr.io/yusufcan65/container-trust-verification-lab*"
+                                                                                                              }
+                                                                                                          ],
+                                                                                 "validationActions":  [
+                                                                                                           "Deny"
+                                                                                                       ],
+                                                                                 "validationConfigurations":  {
+                                                                                                                  "mutateDigest":  true,
+                                                                                                                  "required":  true,
+                                                                                                                  "verifyDigest":  true
+                                                                                                              },
+                                                                                 "validations":  [
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyImageSignatures(image, [attestors.signature])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L3: Authorized signer verification failed."
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.map(image, verifyAttestationSignatures(image, attestations.provenance, [attestors.builder])) .all(result, result \u003e 0)",
+                                                                                                         "message":  "L3: Trusted provenance verification failed."
+                                                                                                     },
+                                                                                                     {
+                                                                                                         "expression":  "images.containers.all(image, extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.repository == \"https://github.com/yusufcan65/container-trust-verification-lab\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.ref == \"refs/heads/main\" \u0026\u0026 extractPayload(image, attestations.provenance).predicate.buildDefinition.externalParameters.workflow.path == \".github/workflows/build-trusted.yml\")",
+                                                                                                         "message":  "L3: Unexpected source repository, branch or build workflow."
+                                                                                                     }
+                                                                                                 ],
+                                                                                 "webhookConfiguration":  {
+                                                                                                              "timeoutSeconds":  30
+                                                                                                          }
+                                                                             },
+                                                                    "targets":  [
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "DaemonSet",
+                                                                                        "resource":  "daemonsets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "Deployment",
+                                                                                        "resource":  "deployments",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "ReplicaSet",
+                                                                                        "resource":  "replicasets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "apps",
+                                                                                        "kind":  "StatefulSet",
+                                                                                        "resource":  "statefulsets",
+                                                                                        "version":  "v1"
+                                                                                    },
+                                                                                    {
+                                                                                        "group":  "batch",
+                                                                                        "kind":  "Job",
+                                                                                        "resource":  "jobs",
+                                                                                        "version":  "v1"
+                                                                                    }
+                                                                                ]
+                                                                }
+                                               }
+                               },
+                   "conditionStatus":  {
+                                           "conditions":  [
+                                                              {
+                                                                  "lastTransitionTime":  "2026-12-05T13:37:09Z",
+                                                                  "message":  "Webhook configured.",
+                                                                  "reason":  "Succeeded",
+                                                                  "status":  "True",
+                                                                  "type":  "WebhookConfigured"
+                                                              },
+                                                              {
+                                                                  "lastTransitionTime":  "2026-12-05T13:37:09Z",
+                                                                  "message":  "Background scanning disabled; reporting permissions not required.",
+                                                                  "reason":  "Succeeded",
+                                                                  "status":  "True",
+                                                                  "type":  "RBACPermissionsGranted"
+                                                              }
+                                                          ],
+                                           "message":  "",
+                                           "ready":  true
+                                       }
+               }
+}
